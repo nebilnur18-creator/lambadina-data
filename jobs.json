@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-10T13:28:41.929947Z",
+  "updated": "2026-12-10T13:29:03.495496Z",
   "jobs": [
+    {
+      "id": "075b900c7c372d1907dedc38f8bae5ff8c5d0cc549ba1281616ca7eb07c3729e",
+      "company": "AGI",
+      "about": "AGI is a private company operating in the legal and compliance sector in Ethiopia.",
+      "positions": [
+        "Compliance & Liaison Officer"
+      ],
+      "category": [
+        "Education"
+      ],
+      "deadline": "Jan 08, 2027",
+      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_589117",
+      "contact": "",
+      "application_method": "Open the vacancy on the job site",
+      "apply_type": "bot_link",
+      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_589117",
+      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_589117",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/075b900c7c372d1907dedc38f8bae5ff8c5d0cc549ba1281616ca7eb07c3729e.jpg",
+      "text": "🏷️ Private Sector\n\n🏢 Company: AGI\n🏬 About: AGI is a private company operating in the legal and compliance sector in Ethiopia.\n\n💼 Positions:\n1. Compliance & Liaison Officer\n   📍 Location: Bishoftu\n   🎓 Requirements:\n   - LLB Degree in Law from a recognized academic institution with 1–2 years relevant work experience; OR College Diploma in Law with at least 4 years relevant work experience.\n   - Strong understanding of labor laws, employment regulations, and industrial operations.\n   - Experience handling employee relations, disciplinary procedures, legal documentation, and labor-related matters (advantageous).\n   - Excellent speaking and writing proficiency in Afaan Oromo; reading proficiency in Afaan Oromo required.\n   - Good command of Amharic and English.\n   - Mid‑level experience (3–5 years).\n\n📊 Vacancy Count: 1\n📅 Deadline: Jan 08, 2027\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_589117",
+      "posted": "2026-12-10T13:29:01.511896Z"
+    },
     {
       "id": "e68e9e90c2363034d567d90716547c71167612bcd59957b875904db08719a28d",
       "company": "Yasbin Trading PLC",
@@ -7054,29 +7076,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/426f2d0c1803ffc9d05ea4767a73489c856c80d8e0c43ff4b8c2a40b7bd6c78e.jpg",
       "text": "🏷️ Banking & Finance | Executive\n\n🏢 Company: AGI\n🏬 About: AGI is a private company operating in the manufacturing and steel production sector in Ethiopia.\n\n💼 Positions:\n1. Treasury Manager\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree in Finance, Accounting, Economics, Banking or related field; Master’s degree (MBA/MSc) or professional treasury/finance certifications (e.g., CTP, ACCA, CPA, CFA) preferred.\n   - 8–12 years of progressive treasury and finance experience, with at least 3–5 years in a leadership or treasury managerial role within manufacturing, heavy industry, or steel production.\n   - Deep practical knowledge of trade finance, including letters of credit (LCs), bank guarantees (BGs), import/export documentation, foreign exchange management regulations, and cross‑border dividend repatriation.\n   - Established track record of managing banking networks and relationships.\n\n📊 Vacancy Count: 1\n💼 Employment Type: Senior Executive (C Level)\n📅 Deadline: Nov 28, 2026\n\n📝 Application Method: Apply via source job page\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15368",
       "posted": "2026-10-29T12:56:27.425479Z"
-    },
-    {
-      "id": "6bef2973d502aa9a06c67165be434e3df86db22173bd52bef1d46507e0dfea5c",
-      "company": "Nisir Micro Finance S.C",
-      "about": "Nisir Micro Finance S.C is a microfinance institution offering financial services and credit solutions in Ethiopia.",
-      "positions": [
-        "Senior Auxiliary and Integration Officer"
-      ],
-      "category": [
-        "Banking & Finance",
-        "Construction & Engineering"
-      ],
-      "deadline": "Nov 05, 2026",
-      "link": "https://t.me/ethiojobsofficial/15364",
-      "contact": "",
-      "application_method": "See the original vacancy announcement",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/ethiojobsofficial/15364",
-      "apply_href": "https://t.me/ethiojobsofficial/15364",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/6bef2973d502aa9a06c67165be434e3df86db22173bd52bef1d46507e0dfea5c.jpg",
-      "text": "🏷️ Technology & IT | Banking & Finance\n\n🏢 Company: Nisir Micro Finance S.C\n🏬 About: Nisir Micro Finance S.C is a microfinance institution offering financial services and credit solutions in Ethiopia.\n\n💼 Positions:\n1. Senior Auxiliary and Integration Officer\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree in Computer Science, Information Technology, Software Engineering, Computer Engineering, or a related field from a recognized university.\n   - 4-5 years of experience in application support, system integration, database management, or software development, preferably in the banking or financial services sector.\n   - Strong knowledge of Oracle Database 19c, SQL, and PL/SQL.\n   - Experience developing and integrating APIs using RESTful APIs, SOAP, JSON, and XML.\n   - Familiarity with Oracle Fusion Middleware, WebLogic Server, and application integration platforms.\n   - Experience integrating core banking systems.\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 05, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15364",
-      "posted": "2026-10-29T12:56:04.371322Z"
     }
   ]
 }
