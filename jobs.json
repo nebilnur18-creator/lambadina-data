@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-10T13:34:30.807899Z",
+  "updated": "2026-12-10T13:34:53.611484Z",
   "jobs": [
+    {
+      "id": "6240889ece6ab828a5f7c750474d66418ea40ee5c00fc30fe4c4647df7d524b4",
+      "company": "Holland Dairy P.L.C",
+      "about": "A leading dairy company in Ethiopia that produces a range of milk and dairy products.",
+      "positions": [
+        "Microbiologist"
+      ],
+      "category": [
+        "Private Sector"
+      ],
+      "deadline": "Jan 08, 2027",
+      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_589142",
+      "contact": "",
+      "application_method": "Open the vacancy on the job site",
+      "apply_type": "bot_link",
+      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_589142",
+      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_589142",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/6240889ece6ab828a5f7c750474d66418ea40ee5c00fc30fe4c4647df7d524b4.jpg",
+      "text": "🏷️ Private Sector\n\n🏢 Company: Holland Dairy P.L.C\n🏬 About: A leading dairy company in Ethiopia that produces a range of milk and dairy products.\n\n💼 Positions:\n1. Microbiologist\n   📍 Location: Bishoftu\n   🎓 Requirements:\n   - BSc in Microbiology, Biology, Biochemistry, Biotechnology, Food Science or related fields\n   - Minimum of 2 years of relevant experience\n   - Knowledge of HACCP, GMP, and GLP\n   - Energetic and passionate about continuous learning\n   - Women are encouraged to apply\n\n📊 Vacancy Count: 1\n📅 Deadline: Jan 08, 2027\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_589142",
+      "posted": "2026-12-10T13:34:51.092623Z"
+    },
     {
       "id": "a359556c09af36c0ced8bf91d12809b955d334f8462def5ae8e9d813f8e71d30",
       "company": "Taza Plc",
@@ -7050,28 +7072,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/37f2d0a842496544e2e9196bd5aba0ce285406e2351d9ba8a02334d80cb91b73.jpg",
       "text": "🏷️ Healthcare | NGO / International\n\n🏢 Company: Ethiopian Medical Association\n🏬 About: A professional association representing physicians in Ethiopia, dedicated to advancing medical education, standards, and health advocacy.\n\n💼 Positions:\n1. Woreda Human Resources for Health (HRH) Health System Strengthening Officer\n   📍 Location: Semera, Mekele, Bahir Dar, Jigjiga, Shashemene, Sodo\n   🎓 Requirements:\n   - Strong organizational skills\n   - Very good writing skills\n   - Team player\n   - Excellent written and oral communication skills with diverse groups\n   - Strong presentation skills\n   - Strong communication skills: developing communication products including success stories for HRH interventions\n   - Medical doctor with postgraduate studies in health professions education, public health, or a postgraduate degree in public health, international development, public administration, management, etc.\n\n📊 Vacancy Count: 6\n📅 Deadline: Nov 05, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15404",
       "posted": "2026-10-29T13:00:29.791070Z"
-    },
-    {
-      "id": "0a73b57b2cd0e8eca74b64d78bf7c6c6fc3045fe6f7b631f31563a0766974ff1",
-      "company": "Privatee",
-      "about": "A private employer operating in the personal transportation sector in Ethiopia.",
-      "positions": [
-        "Family Driver (Female Only)"
-      ],
-      "category": [
-        "Private Sector"
-      ],
-      "deadline": "Nov 02, 2026",
-      "link": "https://t.me/ethiojobsofficial/15403",
-      "contact": "",
-      "application_method": "See the original vacancy announcement",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/ethiojobsofficial/15403",
-      "apply_href": "https://t.me/ethiojobsofficial/15403",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/0a73b57b2cd0e8eca74b64d78bf7c6c6fc3045fe6f7b631f31563a0766974ff1.jpg",
-      "text": "🏷️ Logistics & Supply Chain | Private Sector\n\n🏢 Company: Privatee\n🏬 About: A private employer operating in the personal transportation sector in Ethiopia.\n\n💼 Positions:\n1. Family Driver (Female Only)\n   📍 Location: Addis Ababa around Mekanissa\n   🎓 Requirements:\n   - Female, age 23–55\n   - Valid driving license with at least 2 years of driving experience\n   - Previous experience as a family driver is an advantage\n   - Calm, respectful, and family‑oriented personality\n   - Ability to follow instructions and accept authority\n   - Basic English conversation skills\n   - Education level not required\n\n💰 Salary: Net 15,000 ETB per month\n📝 Description: Provides family transportation with a supportive and respectful working environment; no need to bring own car.\n📊 Vacancy Count: 1\n📅 Deadline: Nov 02, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15403",
-      "posted": "2026-10-29T13:00:03.428278Z"
     }
   ]
 }
