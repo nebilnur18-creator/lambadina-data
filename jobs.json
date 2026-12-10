@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-10T14:35:14.466040Z",
+  "updated": "2026-12-10T14:35:29.911208Z",
   "jobs": [
+    {
+      "id": "d3b446360140f0f0d0260a87fb7a5df550b7569f030e0e38ae2324877d8d5588",
+      "company": "Amba Dialysis Speciality Clinic",
+      "about": "A specialized dialysis clinic providing renal treatment services in Addis Ababa.",
+      "positions": [
+        "Dialysis Nurse"
+      ],
+      "category": [
+        "Healthcare"
+      ],
+      "deadline": "Jan 10, 2027",
+      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_589316",
+      "contact": "",
+      "application_method": "Open the vacancy on the job site",
+      "apply_type": "bot_link",
+      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_589316",
+      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_589316",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/d3b446360140f0f0d0260a87fb7a5df550b7569f030e0e38ae2324877d8d5588.jpg",
+      "text": "🏷️ Healthcare\n\n🏢 Company: Amba Dialysis Speciality Clinic\n🏬 About: A specialized dialysis clinic providing renal treatment services in Addis Ababa.\n\n💼 Positions:\n1. Dialysis Nurse\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Diploma or Bachelor’s Degree in Nursing (BSc Nursing) from a recognized institution\n   - Valid professional nursing license\n   - Minimum of 1 year of dialysis experience (mandatory)\n   - Strong clinical and dialysis-related knowledge\n   - Excellent teamwork and communication skills\n   - Compassionate, caring, and patient‑focused attitude\n   - Good organizational skills and attention to detail\n   - Ability to work efficiently in a fast‑paced clinical environment\n\n📅 Deadline: Jan 10, 2027\n📊 Vacancy Count: 1\n\n📝 Description: Attractive overtime pay; opportunity to work in a specialized and growing dialysis center with a supportive and professional work environment.\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_589316",
+      "posted": "2026-12-10T14:35:27.227345Z"
+    },
     {
       "id": "a02cf7dfe52729b97cc73d60d0e27e2cae7ea3e46515feae5a9ec4b02087725c",
       "company": "Di Yuan Ceramics PLC",
@@ -7075,29 +7097,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/b9bc3e4cb04dc1117eb12ba187fdb7a25b3dc8829410b1cf005e08ee0707760c.jpg",
       "text": "🏷️ NGO / International\n\n🏢 Company: Chura Abugida Artistic Association (CAAA)\n🏬 About: A cultural organization focused on artistic initiatives and community development in Ethiopia.\n\n💼 Positions:\n1. Consultant – Social Cohesion and Civic Participation\n   📍 Location: Eight selected bordering woredas across Tigray, Amhara, Afar and Somali regions\n   🎓 Requirements:\n   - Advanced university degree in Social Sciences, Peace and Conflict Studies, Political Science, Governance, International Development, Sociology, Anthropology or a closely related field\n   - Demonstrated experience conducting baseline assessments, evaluations, applied research or comparable studies\n   - Strong expertise in peacebuilding, conflict analysis, social cohesion, governance, civic engagement and/or civic‑space assessment\n   - Experience working in fragile, conflict‑affected contexts\n\n📍 Location: Eight selected bordering woredas across Tigray, Amhara, Afar and Somali regions\n📝 Description: Call for consultancy services to advance social cohesion and civic participation in post‑conflict Ethiopia through research, training and capacity‑building activities.\n📊 Vacancy Count: 1\n💼 Employment Type: Consultancy\n📅 Deadline: Nov 12, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15602",
       "posted": "2026-11-03T06:02:47.831899Z"
-    },
-    {
-      "id": "d25492f089c11d38d5231068b47e74c8b82c6cc50078dc4788129fa6d93ae62c",
-      "company": "Ethiopian Society of Obstetricians and Gynecologists (ESOG)",
-      "about": "A professional society dedicated to advancing obstetrics and gynecology practice and women's health in Ethiopia.",
-      "positions": [
-        "Field Project Officer"
-      ],
-      "category": [
-        "NGO / International",
-        "Healthcare"
-      ],
-      "deadline": "Nov 04, 2026",
-      "link": "https://t.me/ethiojobsofficial/15601",
-      "contact": "",
-      "application_method": "See the original vacancy announcement",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/ethiojobsofficial/15601",
-      "apply_href": "https://t.me/ethiojobsofficial/15601",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/d25492f089c11d38d5231068b47e74c8b82c6cc50078dc4788129fa6d93ae62c.jpg",
-      "text": "🏷️ Healthcare | NGO / International\n\n🏢 Company: Ethiopian Society of Obstetricians and Gynecologists (ESOG)\n🏬 About: A professional society dedicated to advancing obstetrics and gynecology practice and women's health in Ethiopia.\n\n💼 Positions:\n1. Field Project Officer\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - MPH preferably in Reproductive Health with a background in Medicine, Midwifery, Nursing, or Health Officer\n   - Minimum of five years of relevant work experience\n   - Proficiency in Microsoft Office\n   - Experience in similar roles; NGO experience is an advantage\n   - Experience in Ethiopian health care delivery system at management level or clinical practice\n   - Experience collaborating with multiple stakeholders\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 04, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15601",
-      "posted": "2026-11-03T06:02:10.700680Z"
     }
   ]
 }
