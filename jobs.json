@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-10T14:34:40.507043Z",
+  "updated": "2026-12-10T14:34:57.127434Z",
   "jobs": [
+    {
+      "id": "0d767f32dfb49e43af463626f4dd239bd54330d8964891b0def05c4514c92491",
+      "company": "Droga Pharma PLC",
+      "about": "A pharmaceutical manufacturing company operating in Ethiopia.",
+      "positions": [
+        "Senior General Service Officer"
+      ],
+      "category": [
+        "Healthcare",
+        "Logistics & Supply Chain"
+      ],
+      "deadline": "Dec 16, 2026",
+      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_589295",
+      "contact": "",
+      "application_method": "Open the vacancy on the job site",
+      "apply_type": "bot_link",
+      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_589295",
+      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_589295",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/0d767f32dfb49e43af463626f4dd239bd54330d8964891b0def05c4514c92491.jpg",
+      "text": "🏷️ Private Sector | Logistics & Supply Chain\n\n🏢 Company: Droga Pharma PLC\n🏬 About: A pharmaceutical manufacturing company operating in Ethiopia.\n\n💼 Positions:\n1. Senior General Service Officer\n   📍 Location: Debre Birhan, Ethiopia\n   🎓 Requirements:\n   - Bachelor’s degree in Business Administration, Management, Public Administration, Logistics & Supply Chain Management, or a related field.\n   - 3 to 5 years of relevant experience in general services, facility administration, or operations support, preferably within a manufacturing company; experience in pharmaceutical or FMCG manufacturing is a strong advantage.\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 16, 2026\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_589295",
+      "posted": "2026-12-10T14:34:52.964414Z"
+    },
     {
       "id": "b3de719a5a9e1ef8648050a3fba1efdcff5018a48a053e4eea05840368f4b651",
       "company": "Individual/Private Employer",
@@ -7075,29 +7098,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/fca922c34a6a15ac19903c5e42339a7fda9bb6da03395263510335f3b3c04a46.jpg",
       "text": "🏷️ NGO / International\n\n🏢 Company: Ethiopian Center for Development\n🏬 About: A development organization focused on socio-economic projects in Ethiopia.\n\n💼 Positions:\n1. Junior Accountant\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Minimum BA/Diploma in Accounting\n   - 2 years of work experience in related jobs; experience in civil society organizations preferred\n   - Good communication and presentation skills\n   - Well organized with professional and ethical conduct\n   - Proficiency in computer applications and accounting software\n   - Commitment to teamwork, gender equality, HIV/AIDS sensitivity, participatory approach, and sustainable development\n   - Competencies: respect, accountability, courage, excellence, integrity, analytical ability, stress tolerance, collaboration, interpersonal skill, customer focus\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 03, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15600",
       "posted": "2026-11-02T10:11:34.075620Z"
-    },
-    {
-      "id": "77c11f9c110e8309de2f810c66cd11263920fbcef64bcb7559d79e1d9af61694",
-      "company": "ETHDAN Resources Import and Export One Member PLC",
-      "about": "A private company engaged in import and export activities, focusing on agriculture and commodity trading in Ethiopia.",
-      "positions": [
-        "Senior Expert Finance and Accounts"
-      ],
-      "category": [
-        "Banking & Finance",
-        "Logistics & Supply Chain"
-      ],
-      "deadline": "Dec 03, 2026",
-      "link": "https://t.me/ethiojobsofficial/15599",
-      "contact": "",
-      "application_method": "See the original vacancy announcement",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/ethiojobsofficial/15599",
-      "apply_href": "https://t.me/ethiojobsofficial/15599",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/77c11f9c110e8309de2f810c66cd11263920fbcef64bcb7559d79e1d9af61694.jpg",
-      "text": "🏷️ Private Sector | Executive\n\n🏢 Company: ETHDAN Resources Import and Export One Member PLC\n🏬 About: A private company engaged in import and export activities, focusing on agriculture and commodity trading in Ethiopia.\n\n💼 Positions:\n1. Senior Expert Finance and Accounts\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree in Finance, Accounting, or a related field; Master’s degree is an advantage.\n   - Professional qualification such as Peachtree, CPA, ACCA, or equivalent preferred.\n   - 7–10 years of relevant finance and accounting experience, preferably in import/export, agriculture, commodity trading, or international trade.\n   - Practical experience in trade finance, banking documentation, LCs, CAD, foreign‑exchange transactions, cash‑flow management, and transaction costing.\n   - Strong knowledge of Ethiopian tax and financial requirements and familiarity with IFRS or other applicable accounting standards.\n   - Experience using accounting or financial systems such as QuickBooks, SAP, or similar.\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 03, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15599",
-      "posted": "2026-11-02T10:10:57.889553Z"
     }
   ]
 }
