@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-10T13:28:00.982173Z",
+  "updated": "2026-12-10T13:28:41.929947Z",
   "jobs": [
+    {
+      "id": "e68e9e90c2363034d567d90716547c71167612bcd59957b875904db08719a28d",
+      "company": "Yasbin Trading PLC",
+      "about": "Yasbin Trading PLC is a private trading company operating in Ethiopia, engaged in commercial and merchandising activities.",
+      "positions": [
+        "Junior Accountant"
+      ],
+      "category": [
+        "Technology & IT"
+      ],
+      "deadline": "Dec 17, 2026",
+      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_588933",
+      "contact": "",
+      "application_method": "Open the vacancy on the job site",
+      "apply_type": "bot_link",
+      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_588933",
+      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_588933",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/e68e9e90c2363034d567d90716547c71167612bcd59957b875904db08719a28d.jpg",
+      "text": "🏷️ Banking & Finance | Private Sector\n\n🏢 Company: Yasbin Trading PLC\n🏬 About: Yasbin Trading PLC is a private trading company operating in Ethiopia, engaged in commercial and merchandising activities.\n\n💼 Positions:\n1. Junior Accountant\n   📍 Location: Bole Woreda 03\n   🎓 Requirements:\n   - BA Degree or Diploma in Accounting and Finance\n   - 1-2 years experience in merchandising business or industry (preferred)\n   - Basic knowledge of accounting principles and financial procedures\n   - Good knowledge of Microsoft Excel\n   - Knowledge of accounting software (advantage)\n   - Strong organizational and communication skills\n   - Honesty, responsibility, and attention to detail\n\n📊 Vacancy Count: 2\n📅 Deadline: Dec 17, 2026\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_588933",
+      "posted": "2026-12-10T13:28:38.034641Z"
+    },
     {
       "id": "c2ad440e38e9af1c21a48142a330448b73358e6c58638a82dbec50b16c00fecd",
       "company": "Top Beverages Industries Trading",
@@ -7055,28 +7077,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/6bef2973d502aa9a06c67165be434e3df86db22173bd52bef1d46507e0dfea5c.jpg",
       "text": "🏷️ Technology & IT | Banking & Finance\n\n🏢 Company: Nisir Micro Finance S.C\n🏬 About: Nisir Micro Finance S.C is a microfinance institution offering financial services and credit solutions in Ethiopia.\n\n💼 Positions:\n1. Senior Auxiliary and Integration Officer\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree in Computer Science, Information Technology, Software Engineering, Computer Engineering, or a related field from a recognized university.\n   - 4-5 years of experience in application support, system integration, database management, or software development, preferably in the banking or financial services sector.\n   - Strong knowledge of Oracle Database 19c, SQL, and PL/SQL.\n   - Experience developing and integrating APIs using RESTful APIs, SOAP, JSON, and XML.\n   - Familiarity with Oracle Fusion Middleware, WebLogic Server, and application integration platforms.\n   - Experience integrating core banking systems.\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 05, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15364",
       "posted": "2026-10-29T12:56:04.371322Z"
-    },
-    {
-      "id": "43532d09886f6693b5c60fe39af70b9ab04011b5dd062bbd22d080f8a9acf9d8",
-      "company": "VSO Ethiopia",
-      "about": "VSO Ethiopia is the Ethiopian branch of Voluntary Service Overseas, an international development NGO that works with volunteers to address poverty and promote social change.",
-      "positions": [
-        "Project Officer - Gender and Safeguarding"
-      ],
-      "category": [
-        "NGO / International"
-      ],
-      "deadline": "Nov 06, 2026",
-      "link": "https://t.me/ethiojobsofficial/15361",
-      "contact": "",
-      "application_method": "See the original vacancy announcement",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/ethiojobsofficial/15361",
-      "apply_href": "https://t.me/ethiojobsofficial/15361",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/43532d09886f6693b5c60fe39af70b9ab04011b5dd062bbd22d080f8a9acf9d8.jpg",
-      "text": "🏷️ NGO / International\n\n🏢 Company: VSO Ethiopia\n🏬 About: VSO Ethiopia is the Ethiopian branch of Voluntary Service Overseas, an international development NGO that works with volunteers to address poverty and promote social change.\n\n💼 Positions:\n1. Project Officer - Gender and Safeguarding\n   📍 Location: Kombolcha\n   🎓 Requirements:\n   - Bachelor’s degree in a relevant social science field.\n   - Minimum 6 years of experience in gender, inclusion, and safeguarding.\n   - Strong experience working with NGOs or development programmes.\n   - Proven experience delivering trainings, conducting safeguarding risk assessments, handling sensitive cases confidentially, and working with diverse stakeholders.\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 06, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15361",
-      "posted": "2026-10-29T12:55:32.964305Z"
     }
   ]
 }
