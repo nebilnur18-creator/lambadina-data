@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-10T14:34:57.127434Z",
+  "updated": "2026-12-10T14:35:14.466040Z",
   "jobs": [
+    {
+      "id": "a02cf7dfe52729b97cc73d60d0e27e2cae7ea3e46515feae5a9ec4b02087725c",
+      "company": "Di Yuan Ceramics PLC",
+      "about": "A private company operating in the ceramics manufacturing sector in Ethiopia.",
+      "positions": [
+        "Cleaner (Female)"
+      ],
+      "category": [
+        "Private Sector"
+      ],
+      "deadline": "Jan 10, 2027",
+      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_589307",
+      "contact": "",
+      "application_method": "Open the vacancy on the job site",
+      "apply_type": "bot_link",
+      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_589307",
+      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_589307",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/a02cf7dfe52729b97cc73d60d0e27e2cae7ea3e46515feae5a9ec4b02087725c.jpg",
+      "text": "🏷️ Private Sector\n\n🏢 Company: Di Yuan Ceramics PLC\n🏬 About: A private company operating in the ceramics manufacturing sector in Ethiopia.\n\n💼 Positions:\n1. Cleaner (Female)\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Age below 25\n   - Previous cleaning experience is an advantage\n   - Good time management and attention to detail\n   - Ability to work independently and follow instructions\n   - Responsible attitude and willingness to maintain cleaning\n\n📊 Vacancy Count: 1\n📅 Deadline: Jan 10, 2027\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_589307",
+      "posted": "2026-12-10T14:35:10.524739Z"
+    },
     {
       "id": "0d767f32dfb49e43af463626f4dd239bd54330d8964891b0def05c4514c92491",
       "company": "Droga Pharma PLC",
@@ -7076,28 +7098,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/d25492f089c11d38d5231068b47e74c8b82c6cc50078dc4788129fa6d93ae62c.jpg",
       "text": "🏷️ Healthcare | NGO / International\n\n🏢 Company: Ethiopian Society of Obstetricians and Gynecologists (ESOG)\n🏬 About: A professional society dedicated to advancing obstetrics and gynecology practice and women's health in Ethiopia.\n\n💼 Positions:\n1. Field Project Officer\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - MPH preferably in Reproductive Health with a background in Medicine, Midwifery, Nursing, or Health Officer\n   - Minimum of five years of relevant work experience\n   - Proficiency in Microsoft Office\n   - Experience in similar roles; NGO experience is an advantage\n   - Experience in Ethiopian health care delivery system at management level or clinical practice\n   - Experience collaborating with multiple stakeholders\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 04, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15601",
       "posted": "2026-11-03T06:02:10.700680Z"
-    },
-    {
-      "id": "fca922c34a6a15ac19903c5e42339a7fda9bb6da03395263510335f3b3c04a46",
-      "company": "Ethiopian Center for Development",
-      "about": "A development organization focused on socio-economic projects in Ethiopia.",
-      "positions": [
-        "Junior Accountant"
-      ],
-      "category": [
-        "Technology & IT"
-      ],
-      "deadline": "Dec 03, 2026",
-      "link": "https://t.me/ethiojobsofficial/15600",
-      "contact": "",
-      "application_method": "See the original vacancy announcement",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/ethiojobsofficial/15600",
-      "apply_href": "https://t.me/ethiojobsofficial/15600",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/fca922c34a6a15ac19903c5e42339a7fda9bb6da03395263510335f3b3c04a46.jpg",
-      "text": "🏷️ NGO / International\n\n🏢 Company: Ethiopian Center for Development\n🏬 About: A development organization focused on socio-economic projects in Ethiopia.\n\n💼 Positions:\n1. Junior Accountant\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Minimum BA/Diploma in Accounting\n   - 2 years of work experience in related jobs; experience in civil society organizations preferred\n   - Good communication and presentation skills\n   - Well organized with professional and ethical conduct\n   - Proficiency in computer applications and accounting software\n   - Commitment to teamwork, gender equality, HIV/AIDS sensitivity, participatory approach, and sustainable development\n   - Competencies: respect, accountability, courage, excellence, integrity, analytical ability, stress tolerance, collaboration, interpersonal skill, customer focus\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 03, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15600",
-      "posted": "2026-11-02T10:11:34.075620Z"
     }
   ]
 }
