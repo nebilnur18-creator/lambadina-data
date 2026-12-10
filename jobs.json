@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-10T14:29:28.637612Z",
+  "updated": "2026-12-10T14:30:19.884565Z",
   "jobs": [
+    {
+      "id": "de4b18f17890c271a6c51cb3555d98de5496268205b5e1ce79ea5c21b82ee388",
+      "company": "Addis Integrated Development Organization",
+      "about": "A development organization in Ethiopia that implements integrated community development projects.",
+      "positions": [
+        "Accountant"
+      ],
+      "category": [
+        "Private Sector"
+      ],
+      "deadline": "Dec 16, 2026",
+      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_589245",
+      "contact": "",
+      "application_method": "Open the vacancy on the job site",
+      "apply_type": "bot_link",
+      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_589245",
+      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_589245",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/de4b18f17890c271a6c51cb3555d98de5496268205b5e1ce79ea5c21b82ee388.jpg",
+      "text": "🏷️ NGO / International\n\n🏢 Company: Addis Integrated Development Organization\n🏬 About: A development organization in Ethiopia that implements integrated community development projects.\n\n💼 Positions:\n1. Accountant\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Diploma/Level 4 with COC certificate or higher\n   - Minimum 3 years related experience\n   - Computer literate with experience in Peachtree accounting\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 16, 2026\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_589245",
+      "posted": "2026-12-10T14:29:52.178729Z"
+    },
     {
       "id": "a282d4cc22a052e8ad1ab58ec0667e7d5f32f202f43f993f5b71d4bde648035e",
       "company": "Kadisco Paint and Adhesive Industry S.C.",
@@ -7074,28 +7096,6 @@
       "image": null,
       "text": "🏷️ NGO / International\n\n🏢 Company: Ethiopian Red Cross Society - Oromia Branch\n🏬 About: A humanitarian organization delivering emergency assistance, disaster relief, and health services throughout Ethiopia.\n\n💼 Positions:\n1. Accountant\n   📍 Location: Dembi dollo\n   🎓 Requirements:\n   - First Degree in Accounting\n   - Minimum 2 years related work experience\n   - Proficiency in Afaan Oromo (mandatory)\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 08, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15569",
       "posted": "2026-11-02T09:55:48.872029Z"
-    },
-    {
-      "id": "8dab90b88e8745792e99b0a98857cae3f7d7cfd786e8833f1c81c9b5f77190cb",
-      "company": "Get-As International PLC",
-      "about": "Get-As International PLC is a private company operating in the finance and accounting sector in Ethiopia.",
-      "positions": [
-        "Sales Operations Clerk"
-      ],
-      "category": [
-        "Logistics & Supply Chain"
-      ],
-      "deadline": "Nov 07, 2026",
-      "link": "https://t.me/ethiojobsofficial/15561",
-      "contact": "",
-      "application_method": "See the original vacancy announcement",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/ethiojobsofficial/15561",
-      "apply_href": "https://t.me/ethiojobsofficial/15561",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/8dab90b88e8745792e99b0a98857cae3f7d7cfd786e8833f1c81c9b5f77190cb.jpg",
-      "text": "🏷️ Banking & Finance | Private Sector\n\n🏢 Company: Get-As International PLC\n🏬 About: Get-As International PLC is a private company operating in the finance and accounting sector in Ethiopia.\n\n💼 Positions:\n1. Sales Operations Clerk\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Diploma or bachelor’s degree in accounting, Business Administration, Management, Logistics, or a related commercial field\n   - Good command of English, both written and spoken (advantage)\n   - Minimum 1–2 years practical experience in sales operations, store documentation, or clerical support\n   - Hands‑on experience in commercial invoicing, billing, and document matching\n   - Ability to process, print, and arrange Goods Receipt Notes (GRN) and order paperwork\n   - Experience preparing commercial invoices and delivery documentation\n\n📝 Description: Handles order and GRN processing, organizes documentation for the finance department, and prepares commercial invoicing and delivery paperwork.\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 07, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15561",
-      "posted": "2026-11-02T09:48:31.796288Z"
     }
   ]
 }
