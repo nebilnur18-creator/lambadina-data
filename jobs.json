@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-10T14:24:21.488816Z",
+  "updated": "2026-12-10T14:24:55.971749Z",
   "jobs": [
+    {
+      "id": "c15f7b06e1b9330c30522055767a74eeaedc21142d9022205b698feee9a183c1",
+      "company": "Alpha Cardiac Specialty Clinic P.L.C.",
+      "about": "A private cardiac specialty clinic providing diagnostic and treatment services in Ethiopia.",
+      "positions": [
+        "Receptionist and Cashier",
+        "Accountant"
+      ],
+      "category": [
+        "Fresh Graduate",
+        "Healthcare"
+      ],
+      "deadline": "Dec 10, 2026",
+      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_588523",
+      "contact": "",
+      "application_method": "Open the vacancy on the job site",
+      "apply_type": "bot_link",
+      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_588523",
+      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_588523",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/c15f7b06e1b9330c30522055767a74eeaedc21142d9022205b698feee9a183c1.jpg",
+      "text": "🏷️ Fresh Graduate | Healthcare\n\n🏢 Company: Alpha Cardiac Specialty Clinic P.L.C.  \n🏬 About: A private cardiac specialty clinic providing diagnostic and treatment services in Ethiopia.  \n\n💼 Positions:  \n1. Receptionist and Cashier  \n   📍 Location: Addis Ababa (Estimated)  \n   🎓 Requirements:  \n   - Diploma or BA degree in Accounting, Marketing Management, or related fields.  \n   - 0-5 years of relevant experience with proven ability.  \n\n2. Accountant  \n   📍 Location: Addis Ababa (Estimated)  \n   🎓 Requirements:  \n   - BA degree in Accounting or Finance.  \n   - Minimum 3 years of relevant experience with proven ability.  \n\n📅 Deadline: Dec 10, 2026  \n\n📝 Application Method: Open the vacancy on the job site  \n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_588523",
+      "posted": "2026-12-10T14:24:46.418241Z"
+    },
     {
       "id": "dd19bf060c20eb01101a70f517570c5b5067150614ebf1db0b8b4babee9a007b",
       "company": "Alpha Cardiac Specialty Clinic P.L.C.",
@@ -7074,29 +7098,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/28b3e9e97d3c342abe5595b7902076bfbd064d52d37261b1d0ae693c7ac77ce2.jpg",
       "text": "🏷️ Fresh Graduate | Technology & IT\n\n🏢 Company: Pitron Tech Solutions\n🏬 About: Pitron Tech Solutions is a private technology company providing software development and digital solutions in Ethiopia.\n\n💼 Positions:\n1. Kurtu ERP Training\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Availability: Able to attend the required in-person training sessions within the 2 to 5 day schedule.\n   - Capacity: Strong eagerness to learn Enterprise Resource Planning (ERP) systems and adapt to digital business processes.\n\n📊 Vacancy Count: 1\n📅 Deadline: Oct 31, 2026\n📝 Description: Entry-level training program on ERP systems, requiring attendance at in-person sessions over 2‑5 days.\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15450",
       "posted": "2026-10-29T13:05:28.107336Z"
-    },
-    {
-      "id": "bbc8d3a4159016f8c6e2eca1d012d7b87abc4dcf6c7a95852033b2d9daeae676",
-      "company": "Minda Business Group",
-      "about": "Minda Business Group is a private company operating in the automotive sales sector in Ethiopia.",
-      "positions": [
-        "Paid Intern – Vehicle and Spare Parts Sales"
-      ],
-      "category": [
-        "Fresh Graduate",
-        "Construction & Engineering"
-      ],
-      "deadline": "Nov 20, 2026",
-      "link": "https://t.me/ethiojobsofficial/15445",
-      "contact": "",
-      "application_method": "See the original vacancy announcement",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/ethiojobsofficial/15445",
-      "apply_href": "https://t.me/ethiojobsofficial/15445",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/bbc8d3a4159016f8c6e2eca1d012d7b87abc4dcf6c7a95852033b2d9daeae676.jpg",
-      "text": "🏷️ Construction & Engineering | Fresh Graduate\n\n🏢 Company: Minda Business Group\n🏬 About: Minda Business Group is a private company operating in the automotive sales sector in Ethiopia.\n\n💼 Positions:\n1. Paid Intern – Vehicle and Spare Parts Sales\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor's Degree in Mechanical Engineering, Electrical Engineering, Automotive Engineering, or a related field, graduated in 2018 Ethiopian Calendar.\n   - Strong interest in vehicle and spare‑parts sales.\n   - Good communication, customer service, and interpersonal skills.\n   - Willingness to learn sales techniques, product knowledge, and customer relationship management.\n   - Basic computer skills and ability to work effectively in a team.\n\n📝 Description: Paid internship focusing on vehicle and spare parts sales.\n\n📊 Vacancy Count: 5\n💼 Employment Type: Internship\n📅 Deadline: Nov 20, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15445",
-      "posted": "2026-10-29T13:05:05.321506Z"
     }
   ]
 }
