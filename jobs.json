@@ -1,6 +1,28 @@
 {
-  "updated": "2026-11-17T07:13:43.556382Z",
+  "updated": "2026-12-10T13:24:38.889182Z",
   "jobs": [
+    {
+      "id": "bdbb843d3e0e5e41676bd2d5d780b51c0cfe95cd9d2c44dbca6fbd0741a96a4e",
+      "company": "BedRock Engineering and Construction",
+      "about": "BedRock Engineering and Construction is a private company operating in the engineering and construction sector in Ethiopia.",
+      "positions": [
+        "General Foreman"
+      ],
+      "category": [
+        "Construction & Engineering"
+      ],
+      "deadline": "Dec 18, 2026",
+      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_589093",
+      "contact": "",
+      "application_method": "Open the vacancy on the job site",
+      "apply_type": "bot_link",
+      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_589093",
+      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_589093",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/bdbb843d3e0e5e41676bd2d5d780b51c0cfe95cd9d2c44dbca6fbd0741a96a4e.jpg",
+      "text": "🏷️ Construction & Engineering | Private Sector\n\n🏢 Company: BedRock Engineering and Construction\n🏬 About: BedRock Engineering and Construction is a private company operating in the engineering and construction sector in Ethiopia.\n\n💼 Positions:\n1. General Foreman\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Diploma in Building Construction or related field\n   - Minimum 5 years relevant experience\n\n📊 Vacancy Count: 4\n📅 Deadline: Dec 18, 2026\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_589093",
+      "posted": "2026-12-10T13:24:34.085511Z"
+    },
     {
       "id": "e9a31a1b37f93f30ff4c01dc531b746172a76bc395f959509f2805145de7850f",
       "company": "Unity Microfinance Institution",
@@ -7050,29 +7072,6 @@
       "image": null,
       "text": "🏷️ Technology & IT | Private Sector\n\n🏢 Company: BlueSpark Business Technology Solution Plc\n🏬 About: BlueSpark Business Technology Solution Plc is a private technology company delivering business and IT solutions across Ethiopia.\n\n💼 Positions:\n1. Project Operations Manager – National ID Registration Project\n   📍 Location: Injibara, Debrebirhan, Dessie, Wolkait, Wolkite, Hosana, Mizan, Hawasa, Arbaminch, Werabe\n   🎓 Requirements:\n   - Bachelor’s degree in Project Management, Business Administration, Operations Management, Computer Science, Information Systems, or a related field.\n   - 3–5 years proven experience in field operations management, large‑scale project coordination, or field team supervision.\n   - Demonstrated experience in project management, citizen registration, customer acquisition, and the FMCG industry.\n   - Exceptional leadership, staff management, and problem‑solving skills in high‑pressure field environments.\n   - Strong data tracking and analysis abilities.\n\n📍 Location: Injibara, Debrebirhan, Dessie, Wolkait, Wolkite, Hosana, Mizan, Hawasa, Arbaminch, Werabe\n📝 Description: Oversees field operations for the National ID Registration Project across multiple regions, ensuring effective coordination, data management, and team performance.\n📊 Vacancy Count: 10\n📅 Deadline: Oct 31, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15042",
       "posted": "2026-10-24T05:07:04.652350Z"
-    },
-    {
-      "id": "841996360a179b99b95cb8b5ac3f97151e69112f3af2a892665f4e39a36c83bb",
-      "company": "Boston Partners PLC / Kuriftu Resorts",
-      "about": "Boston Partners PLC, in partnership with Kuriftu Resorts, operates in Ethiopia’s hospitality and business services sector.",
-      "positions": [
-        "IT Manager"
-      ],
-      "category": [
-        "Construction & Engineering",
-        "Technology & IT"
-      ],
-      "deadline": "Nov 21, 2026",
-      "link": "https://t.me/ethiojobsofficial/15040",
-      "contact": "",
-      "application_method": "See the original vacancy announcement",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/ethiojobsofficial/15040",
-      "apply_href": "https://t.me/ethiojobsofficial/15040",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/841996360a179b99b95cb8b5ac3f97151e69112f3af2a892665f4e39a36c83bb.jpg",
-      "text": "🏷️ Technology & IT | Private Sector\n\n🏢 Company: Boston Partners PLC / Kuriftu Resorts\n🏬 About: Boston Partners PLC, in partnership with Kuriftu Resorts, operates in Ethiopia’s hospitality and business services sector.\n\n💼 Positions:\n1. IT Manager\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree in Information Technology, Computer Science, or a related field\n   - Minimum five years of relevant IT experience, preferably in a managerial role\n   - Additional qualifications and experience as required\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 21, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15040",
-      "posted": "2026-10-24T05:00:35.720271Z"
     }
   ]
 }
