@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-10T14:25:54.805541Z",
+  "updated": "2026-12-10T14:26:22.404100Z",
   "jobs": [
+    {
+      "id": "ddece1713d1b34392fab371e7059f02fafac8c4ebfd4a974ce2933c8906b643d",
+      "company": "AYANTU COFFEE",
+      "about": "AYANTU COFFEE is a coffee shop operating in the hospitality sector, serving beverages and food.",
+      "positions": [
+        "Pastry Chef"
+      ],
+      "category": [
+        "Healthcare"
+      ],
+      "deadline": "Dec 27, 2026",
+      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_587959",
+      "contact": "",
+      "application_method": "Open the vacancy on the job site",
+      "apply_type": "bot_link",
+      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_587959",
+      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_587959",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/ddece1713d1b34392fab371e7059f02fafac8c4ebfd4a974ce2933c8906b643d.jpg",
+      "text": "🏷️ Private Sector\n\n🏢 Company: AYANTU COFFEE\n🏬 About: AYANTU COFFEE is a coffee shop operating in the hospitality sector, serving beverages and food.\n\n💼 Positions:\n1. Pastry Chef\n   📍 Location: Bole\n   🎓 Requirements:\n   - Proven experience as a Pastry Chef, preferably at a senior level\n   - Strong skills in pastry making, baking, and dessert preparation\n   - Creativity, attention to detail, and good time management\n   - Ability to work independently and maintain high standards\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 27, 2026\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_587959",
+      "posted": "2026-12-10T14:26:18.825814Z"
+    },
     {
       "id": "4eef2db9eb4fef523b51cebf18324a956bc4681c1ab05a30a3c39c6783eb7628",
       "company": "Nuru Ethiopia",
@@ -7074,29 +7096,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/7ef6ad0a135f5af78b1134be593ac17418390e1deed5ea8e3cfe947f96d1c2bb.jpg",
       "text": "🏷️ Healthcare | NGO / International\n\n🏢 Company: Ethiopian Medical Laboratory Association\n🏬 About: A professional association that represents Ethiopia’s medical laboratory sector, promoting quality standards and capacity building.\n\n💼 Positions:\n1. Woreda Human Resources for Health (HRH) Health System Strengthening Officer\n   📍 Location: Shashemene, Bahir Dar\n   🎓 Requirements:\n   - Post graduate degree in Medical Laboratory Science or laboratory science background with postgraduate studies in public health, public administration or related fields\n   - Minimum 4 years of relevant experience\n   - Strong organizational and presentation skills\n   - Excellent written and oral communication abilities with diverse groups\n   - Ability to develop communication products, including success stories for HRH interventions\n   - Team player with strong writing and communication skills\n\n📊 Vacancy Count: 2\n📅 Deadline: Nov 09, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15538",
       "posted": "2026-11-02T09:35:00.270355Z"
-    },
-    {
-      "id": "ba3769a5a5e193277ceb670a02bdd87eb13d9e711c66dd512d34b77d8cd612e9",
-      "company": "Ethiopian Midwives Association",
-      "about": "A professional association representing midwives in Ethiopia, dedicated to advancing midwifery practice, education, and advocacy.",
-      "positions": [
-        "Cluster HRH Coordinator"
-      ],
-      "category": [
-        "Healthcare",
-        "Technology & IT"
-      ],
-      "deadline": "Nov 06, 2026",
-      "link": "https://t.me/ethiojobsofficial/15537",
-      "contact": "",
-      "application_method": "See the original vacancy announcement",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/ethiojobsofficial/15537",
-      "apply_href": "https://t.me/ethiojobsofficial/15537",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/ba3769a5a5e193277ceb670a02bdd87eb13d9e711c66dd512d34b77d8cd612e9.jpg",
-      "text": "🏷️ Healthcare\n\n🏢 Company: Ethiopian Midwives Association\n🏬 About: A professional association representing midwives in Ethiopia, dedicated to advancing midwifery practice, education, and advocacy.\n\n💼 Positions:\n1. Cluster HRH Coordinator\n   📍 Location: Addis Ababa, Ethiopia\n   🎓 Requirements:\n   - MSc in Midwifery, or MSc/MPH with a midwifery background, or BSc in Midwifery\n   - Minimum 7 years experience with BSc qualification or 3 years with MSc\n   - Knowledge of competency‑based education, CPD accreditation, licensure, and the Ethiopian health system\n   - Ability to use digital tools such as HRIS dashboards\n   - Training and facilitation, stakeholder coordination, reporting, and independent work in hard‑to‑reach areas\n   - Fluency in English and the local language of the duty station\n   - Preferred: experience in HRH, health professional education, CPD, clinical mentorship, health program coordination, EMwA membership, and experience in the cluster region\n   - Willingness to travel frequently within the cluster\n\n📊 Vacancy Count: 6\n📅 Deadline: Nov 06, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15537",
-      "posted": "2026-11-02T09:33:57.140639Z"
     }
   ]
 }
