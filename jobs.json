@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-10T14:35:29.911208Z",
+  "updated": "2026-12-10T14:36:00.008548Z",
   "jobs": [
+    {
+      "id": "c1f0cabca1d5422ef9ff478dd316c105bfb0f830b72b08aaac194394dbdb650f",
+      "company": "Holland Dairy P.L.C",
+      "about": "A leading dairy producer in Ethiopia, manufacturing and distributing dairy products.",
+      "positions": [
+        "Power BI & Data Analytics Intern"
+      ],
+      "category": [
+        "Fresh Graduate",
+        "Construction & Engineering"
+      ],
+      "deadline": "Jan 10, 2027",
+      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_589317",
+      "contact": "",
+      "application_method": "Open the vacancy on the job site",
+      "apply_type": "bot_link",
+      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_589317",
+      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_589317",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/c1f0cabca1d5422ef9ff478dd316c105bfb0f830b72b08aaac194394dbdb650f.jpg",
+      "text": "🏷️ Fresh Graduate | Technology & IT\n\n🏢 Company: Holland Dairy P.L.C\n🏬 About: A leading dairy producer in Ethiopia, manufacturing and distributing dairy products.\n\n💼 Positions:\n1. Power BI & Data Analytics Intern\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - BSc degree in Computer Science, Information Systems, Data Science, Statistics, Software Engineering, Business Analytics, or related fields (Fresh Graduate)\n   - Familiarity with SQL, Power BI, Python, data modeling, DAX, and dashboard creation\n   - Experience working with databases\n   - Excellent problem‑solving, analytical, and critical‑thinking skills\n   - Strong communication skills to present data‑driven insights to non‑technical stakeholders\n   - Familiarity with cloud platforms (AWS, Azure, Google Cloud) for data processing and storage\n\n📊 Vacancy Count: 1\n💼 Employment Type: Internship\n📅 Deadline: Jan 10, 2027\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_589317",
+      "posted": "2026-12-10T14:35:55.502006Z"
+    },
     {
       "id": "d3b446360140f0f0d0260a87fb7a5df550b7569f030e0e38ae2324877d8d5588",
       "company": "Amba Dialysis Speciality Clinic",
@@ -7075,28 +7098,6 @@
       "image": null,
       "text": "🏷️ Healthcare\n\n🏢 Company: Dream Liyana Healthcare PLC  \n🏬 About: Dream Liyana Healthcare PLC is a healthcare provider operating an orthopedics, trauma and spine center in Ethiopia.  \n\n💼 Positions:  \n\n1. Hospital Receptionist  \n   📍 Location: Dream Orthopedics, Trauma and Spine Center, Addis Ababa (Estimated)  \n   🎓 Requirements:  \n   - Diploma or Level IV in Information Technology, Accounting, Office Management or related fields  \n   - 0–1 year of work experience (hospital, clinic or healthcare reception experience preferred)  \n   - Excellent communication and interpersonal skills  \n\n2. Physiotherapy Professional  \n   📍 Location: Dream Orthopedics, Trauma and Spine Center, Addis Ababa (Estimated)  \n   🎓 Requirements:  \n   - BSc degree in Physiotherapy from a recognized university/college  \n   - Minimum 1 year of relevant work experience (Junior level, 1‑3 years)  \n   - Strong communication skills  \n\n💰 Salary: Competitive and Attractive  \n\n📅 Deadline: November 7th, 2026\n\n📝 Application Method: Apply by contacting via Telegram\n📞 Contact: @dream_admin_hr",
       "posted": "2026-11-03T06:03:26.425784Z"
-    },
-    {
-      "id": "b9bc3e4cb04dc1117eb12ba187fdb7a25b3dc8829410b1cf005e08ee0707760c",
-      "company": "Chura Abugida Artistic Association (CAAA)",
-      "about": "A cultural organization focused on artistic initiatives and community development in Ethiopia.",
-      "positions": [
-        "Consultant – Social Cohesion and Civic Participation"
-      ],
-      "category": [
-        "Education"
-      ],
-      "deadline": "Nov 12, 2026",
-      "link": "https://t.me/ethiojobsofficial/15602",
-      "contact": "",
-      "application_method": "See the original vacancy announcement",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/ethiojobsofficial/15602",
-      "apply_href": "https://t.me/ethiojobsofficial/15602",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/b9bc3e4cb04dc1117eb12ba187fdb7a25b3dc8829410b1cf005e08ee0707760c.jpg",
-      "text": "🏷️ NGO / International\n\n🏢 Company: Chura Abugida Artistic Association (CAAA)\n🏬 About: A cultural organization focused on artistic initiatives and community development in Ethiopia.\n\n💼 Positions:\n1. Consultant – Social Cohesion and Civic Participation\n   📍 Location: Eight selected bordering woredas across Tigray, Amhara, Afar and Somali regions\n   🎓 Requirements:\n   - Advanced university degree in Social Sciences, Peace and Conflict Studies, Political Science, Governance, International Development, Sociology, Anthropology or a closely related field\n   - Demonstrated experience conducting baseline assessments, evaluations, applied research or comparable studies\n   - Strong expertise in peacebuilding, conflict analysis, social cohesion, governance, civic engagement and/or civic‑space assessment\n   - Experience working in fragile, conflict‑affected contexts\n\n📍 Location: Eight selected bordering woredas across Tigray, Amhara, Afar and Somali regions\n📝 Description: Call for consultancy services to advance social cohesion and civic participation in post‑conflict Ethiopia through research, training and capacity‑building activities.\n📊 Vacancy Count: 1\n💼 Employment Type: Consultancy\n📅 Deadline: Nov 12, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15602",
-      "posted": "2026-11-03T06:02:47.831899Z"
     }
   ]
 }
