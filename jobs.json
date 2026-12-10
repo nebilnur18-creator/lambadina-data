@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-10T14:32:09.374957Z",
+  "updated": "2026-12-10T14:32:53.719949Z",
   "jobs": [
+    {
+      "id": "0c36116f9164b2505f9e8012c1bd2831afd0de5fa84264e3c1896a0470cc43d4",
+      "company": "Biruhtesfa Pharma Trading PLC",
+      "about": "A private pharmaceutical trading company operating in Ethiopia, distributing medicines and health products.",
+      "positions": [
+        "Dispenser"
+      ],
+      "category": [
+        "Healthcare"
+      ],
+      "deadline": "Jan 09, 2027",
+      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_589256",
+      "contact": "",
+      "application_method": "Open the vacancy on the job site",
+      "apply_type": "bot_link",
+      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_589256",
+      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_589256",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/0c36116f9164b2505f9e8012c1bd2831afd0de5fa84264e3c1896a0470cc43d4.jpg",
+      "text": "🏷️ Healthcare | Private Sector\n\n🏢 Company: Biruhtesfa Pharma Trading PLC\n🏬 About: A private pharmaceutical trading company operating in Ethiopia, distributing medicines and health products.\n\n💼 Positions:\n1. Dispenser\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s Degree in Pharmacy\n   - Minimum of 1 year relevant work experience\n\n📊 Vacancy Count: 1\n📅 Deadline: Jan 09, 2027\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_589256",
+      "posted": "2026-12-10T14:32:36.321277Z"
+    },
     {
       "id": "62c935ee0a03264ee8c90053e44c5162d91cb4ecddc8dd45556df78f7ca1e493",
       "company": "KADISCO General Hospital",
@@ -7076,28 +7098,6 @@
       "image": null,
       "text": "🏷️ NGO / International\n\n🏢 Company: Swiss Church Aid (HEKS/EPER) Ethiopia\n🏬 About: Swiss Church Aid (HEKS/EPER) is an international humanitarian NGO that implements development and emergency projects across Ethiopia.\n\n💼 Positions:\n1. Agriculture Officer\n   📍 Location: Mana Sibu Woreda, West Oromia Zone\n   🎓 Requirements:\n   - BSc or MSc in Agriculture, Plant Science, Rural Development, Natural Resource Management, or related fields\n   - Minimum 5 years relevant experience for BSc holders or 4 years for MSc holders in agriculture, livestock production, or food security projects\n   - Field experience in emergency settings, preferably with NGOs on EHF projects\n   - Familiarity with livelihoods, natural resource management, and livestock-based emergency interventions\n   - Skilled in project cycle management, budgeting, and monitoring & evaluation\n   - Experience working with IDPs, returnees, and conflict‑affected communities\n   - Experience in the implementation area is a plus\n   - Excellent communication and interpersonal skills\n   - Strong planning and supervisory abilities\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 02, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15591",
       "posted": "2026-11-02T10:09:01.650483Z"
-    },
-    {
-      "id": "55df20dc7f068b6df40dd800042778871bf6c96cd92170c048d4aba743eacdbf",
-      "company": "Juntu Technology Trading PLC",
-      "about": "Juntu Technology Trading PLC is a private Ethiopian company that trades technology products, including automotive spare parts.",
-      "positions": [
-        "Spare Part Sales"
-      ],
-      "category": [
-        "Private Sector"
-      ],
-      "deadline": "Nov 07, 2026",
-      "link": "https://t.me/ethiojobsofficial/15590",
-      "contact": "",
-      "application_method": "See the original vacancy announcement",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/ethiojobsofficial/15590",
-      "apply_href": "https://t.me/ethiojobsofficial/15590",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/55df20dc7f068b6df40dd800042778871bf6c96cd92170c048d4aba743eacdbf.jpg",
-      "text": "🏷️ Private Sector\n\n🏢 Company: Juntu Technology Trading PLC\n🏬 About: Juntu Technology Trading PLC is a private Ethiopian company that trades technology products, including automotive spare parts.\n\n💼 Positions:\n1. Spare Part Sales\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Diploma or Bachelor's degree in Automotive Technology, Marketing, Business Administration, or related field\n   - 1-3 years experience in automotive sales, spare parts sales, or vehicle sales (advantageous)\n   - Good knowledge of automotive spare parts and vehicle systems\n   - Ability to communicate effectively and negotiate with customers\n   - Strong customer service and interpersonal skills\n   - Self‑motivated, honest, responsible, and target‑oriented\n   - Basic computer skills\n   - Knowledge of electric vehicles (EVs) is an added advantage\n   - Experience with both electric and fuel automotive products\n   - Good Amharic and English communication skills\n\n📊 Vacancy Count: 2\n📅 Deadline: Nov 07, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15590",
-      "posted": "2026-11-02T10:07:20.951849Z"
     }
   ]
 }
