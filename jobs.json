@@ -1,6 +1,50 @@
 {
-  "updated": "2026-12-11T14:11:15.821556Z",
+  "updated": "2026-12-11T14:11:41.024697Z",
   "jobs": [
+    {
+      "id": "9dabc4c14655362690e4c48125aff7dab030bf3853b15b7910a01e6b074bc637",
+      "type": "opportunity",
+      "company": "EF Hult Prize Foundation",
+      "positions": [
+        "Hult Prize 2027 Global Startup Competition"
+      ],
+      "title": "Hult Prize 2027 Global Startup Competition",
+      "organizer": "EF Hult Prize Foundation",
+      "about": "Worldwide startup contest for university students to launch for‑profit ventures tackling UN SDGs.",
+      "category": [
+        "Competition & Award",
+        "Grant & Funding"
+      ],
+      "benefits": [
+        "US$1 million seed funding for the winning team",
+        "Access to a global network of entrepreneurs and experts",
+        "Mentorship and guidance throughout development",
+        "Build and validate a working prototype",
+        "Entry to the Digital Incubator for selected teams"
+      ],
+      "eligibility": [
+        "Teams of 2–4 university or college students",
+        "All members 18 years old by Feb 28, 2027",
+        "Enrolled in a degree program or recent graduates per FAQ",
+        "For‑profit startup addressing at least one SDG",
+        "Open to participants worldwide"
+      ],
+      "location": "Global",
+      "funding": "US$1 million prize",
+      "duration": "",
+      "deadline": "Feb 28, 2027",
+      "application_method": "Apply via the official page",
+      "link": "https://www.hultprize.org/register",
+      "contact": "",
+      "apply_type": "link",
+      "apply_value": "https://www.hultprize.org/register",
+      "apply_href": "https://www.hultprize.org/register",
+      "source_url": "https://www.hultprize.org/register",
+      "telegram_post": "https://t.me/opportunity_alerts/3166",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/9dabc4c14655362690e4c48125aff7dab030bf3853b15b7910a01e6b074bc637.jpg",
+      "text": "🏷️ Competition & Award\n\n🎓 Title: Hult Prize 2027 Global Startup Competition  \n🏫 Organizer: EF Hult Prize Foundation  \n📖 About: Worldwide startup contest for university students to launch for‑profit ventures tackling UN SDGs.  \n🎁 Benefits:  \n- US$1 million seed funding for the winning team  \n- Access to a global network of entrepreneurs and experts  \n- Mentorship and guidance throughout development  \n- Build and validate a working prototype  \n- Entry to the Digital Incubator for selected teams  \n✅ Eligibility:  \n- Teams of 2–4 university or college students  \n- All members 18 years old by Feb 28, 2027  \n- Enrolled in a degree program or recent graduates per FAQ  \n- For‑profit startup addressing at least one SDG  \n- Open to participants worldwide  \n🌍 Location: Global  \n💰 Funding: US$1 million prize  \n📅 Deadline: Feb 28, 2027\n\n📝 Application Method: Apply via the official page\n🔗 Link: https://www.hultprize.org/register",
+      "posted": "2026-12-11T14:11:39.466504Z"
+    },
     {
       "id": "9e9953014a06fa3873d4fb3544885022eaae34231ca8068ffa56c70554f0a72e",
       "type": "opportunity",
@@ -7596,29 +7640,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/1777e4b9d263be3326ccd0b892a796d139fd1ecb99c8435530e4b748eeff45c9.jpg",
       "text": "🏷️ Private Sector | Executive\n\n🏢 Company: Ethio Resort PLC\n🏬 About: Ethio Resort PLC operates a resort and spa offering hospitality services in Ethiopia.\n\n💼 Positions:\n1. Room Division Manager\n   📍 Location: Bushoftu Adulala Resort & Spa\n   🎓 Requirements:\n   - BA Degree in Hotel Management, Hotel Operation, Front Desk or related\n   - 2 years experience in the Hospitality Industry\n   - Computer knowledge, Cnet software\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 03, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15634",
       "posted": "2026-11-03T07:31:44.096415Z"
-    },
-    {
-      "id": "a92cfd419752646c7059498e7d35734b96e9d579d7f6876bd60fe90b2eff8454",
-      "company": "Al-afia Share Company",
-      "about": "Al-afia Share Company is a private organization operating in the education sector in Ethiopia.",
-      "positions": [
-        "Secondary School Principal / Director"
-      ],
-      "category": [
-        "Education",
-        "Executive"
-      ],
-      "deadline": "Dec 03, 2026",
-      "link": "https://t.me/ethiojobsofficial/15626",
-      "contact": "",
-      "application_method": "See the original vacancy announcement",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/ethiojobsofficial/15626",
-      "apply_href": "https://t.me/ethiojobsofficial/15626",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/a92cfd419752646c7059498e7d35734b96e9d579d7f6876bd60fe90b2eff8454.jpg",
-      "text": "🏷️ Education | Executive\n\n🏢 Company: Al-afia Share Company\n🏬 About: Al-afia Share Company is a private organization operating in the education sector in Ethiopia.\n\n💼 Positions:\n1. Secondary School Principal / Director\n   📍 Location: Addis Ababa (Fleedoro branch)\n   🎓 Requirements:\n   - PhD, MA, or BA in Curriculum Development, Educational Planning and Development Management, Public Policy, Educational Leadership, Development Studies or related fields\n   - 6–10 years of relevant experience\n\n💰 Salary: Attractive and Negotiable\n💼 Employment Type: Permanent\n📊 Vacancy Count: 1\n📅 Deadline: Dec 03, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15626",
-      "posted": "2026-11-03T07:30:53.531801Z"
     }
   ]
 }
