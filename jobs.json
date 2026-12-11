@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-11T12:46:07.741445Z",
+  "updated": "2026-12-11T12:46:34.462650Z",
   "jobs": [
+    {
+      "id": "81f01ec28fc11e33a82aabd2f9f29712e0fac30f6136cc2423cf2d5d04b04ee5",
+      "company": "Talent Connect",
+      "about": "Talent Connect conducts research to match job seekers with opportunities and supports their career pathways.",
+      "positions": [
+        "Marketing",
+        "Accounting",
+        "Reception",
+        "Secretarial Services",
+        "Human Resources Management",
+        "Sales and Related Positions"
+      ],
+      "category": [
+        "Private Sector"
+      ],
+      "deadline": "",
+      "link": "https://accounts.google.com/AccountChooser?continue=https://docs.google.com/forms/d/e/1FAIpQLSdFp9CT5SjgYN9bkjTuxuypljyQ3g3xvabJ3oZ5ti8xAl8AWQ/viewform&service=wise",
+      "contact": "",
+      "application_method": "Apply by filling out the Google Form",
+      "apply_type": "form",
+      "apply_value": "https://accounts.google.com/AccountChooser?continue=https://docs.google.com/forms/d/e/1FAIpQLSdFp9CT5SjgYN9bkjTuxuypljyQ3g3xvabJ3oZ5ti8xAl8AWQ/viewform&service=wise",
+      "apply_href": "https://accounts.google.com/AccountChooser?continue=https://docs.google.com/forms/d/e/1FAIpQLSdFp9CT5SjgYN9bkjTuxuypljyQ3g3xvabJ3oZ5ti8xAl8AWQ/viewform&service=wise",
+      "source_url": "https://tinyurl.com/2ndxc74f",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/81f01ec28fc11e33a82aabd2f9f29712e0fac30f6136cc2423cf2d5d04b04ee5.jpg",
+      "text": "🏷️ Fresh Graduate | Private Sector\n\n🏢 Company: Talent Connect\n🏬 About: Talent Connect conducts research to match job seekers with opportunities and supports their career pathways.\n\n💼 Positions:\n1. Marketing\n2. Accounting\n3. Reception\n4. Secretarial Services\n5. Human Resources Management\n6. Sales and Related Positions\n\n📍 Location: Addis Ababa (Estimated)\n\n\nSOURCE JOB PAGE:\nhttps://tinyurl.com/2ndxc74f\n\n📝 Application Method: Apply by filling out the Google Form\n🔗 Link: https://accounts.google.com/AccountChooser?continue=https://docs.google.com/forms/d/e/1FAIpQLSdFp9CT5SjgYN9bkjTuxuypljyQ3g3xvabJ3oZ5ti8xAl8AWQ/viewform&service=wise",
+      "posted": "2026-12-11T12:46:31.894139Z"
+    },
     {
       "id": "c850c1a8fc1fd3c37d3c3b7ec991d275751e36ef3eb0cb787feccba26b9ca921",
       "company": "Youth Network for Sustainable Development (YNSD)",
@@ -7405,29 +7432,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/f434f8d9fe19f8379fd1ca0363ab5492bfcdc96c62e33e5f50cb972d933aa835.jpg",
       "text": "🏷️ Technology & IT | Private Sector\n\n🏢 Company: Zemen Bank S.C.\n🏬 About: A private commercial bank operating in Ethiopia, offering banking and financial services.\n\n💼 Positions:\n1. Officer - IT Risk\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree in Computer Science, Information Technology, or a related field.\n   - Minimum 3 years of relevant experience, including at least 2 years in a role equivalent to Officer II/III.\n\n📊 Vacancy Count: 1\n💼 Employment Type: Mid Level\n📅 Deadline: Nov 09, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15650",
       "posted": "2026-11-03T06:13:28.359318Z"
-    },
-    {
-      "id": "a7d2250d60196452fb53b13af6b15418ec7d593638db10fd9b3d4fb389e7d6fa",
-      "company": "Senako Specialty Dental Clinic",
-      "about": "A private dental clinic providing specialty dental services in Ethiopia.",
-      "positions": [
-        "Marketing Officer"
-      ],
-      "category": [
-        "Healthcare",
-        "Technology & IT"
-      ],
-      "deadline": "Nov 26, 2026",
-      "link": "https://t.me/ethiojobsofficial/15646",
-      "contact": "",
-      "application_method": "See the original vacancy announcement",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/ethiojobsofficial/15646",
-      "apply_href": "https://t.me/ethiojobsofficial/15646",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/a7d2250d60196452fb53b13af6b15418ec7d593638db10fd9b3d4fb389e7d6fa.jpg",
-      "text": "🏷️ Private Sector | Fresh Graduate\n\n🏢 Company: Senako Specialty Dental Clinic\n🏬 About: A private dental clinic providing specialty dental services in Ethiopia.\n\n💼 Positions:\n1. Marketing Officer\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree in Marketing, Business Administration, Communications, or a related field\n   - Minimum of 1 year relevant marketing experience, preferably in service industries\n   - Strong communication, interpersonal, and presentation skills\n   - Knowledge of digital marketing, social media, and promotional techniques\n   - Good written and spoken English and Amharic\n   - Creative, proactive, organized, and results‑oriented\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 26, 2026\n📍 Location: Addis Ababa\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15646",
-      "posted": "2026-11-03T06:13:07.400332Z"
     }
   ]
 }
