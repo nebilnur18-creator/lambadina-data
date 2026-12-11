@@ -1,6 +1,50 @@
 {
-  "updated": "2026-12-11T12:11:46.704735Z",
+  "updated": "2026-12-11T12:12:38.806581Z",
   "jobs": [
+    {
+      "id": "f257f94b83c36581798c24ad26956900da94b76567e18c7b58ab7d1de56fa7b4",
+      "type": "opportunity",
+      "company": "University of Padua",
+      "positions": [
+        "University of Padua 2027/28 English‑taught Degrees"
+      ],
+      "title": "University of Padua 2027/28 English‑taught Degrees",
+      "organizer": "University of Padua",
+      "about": "English‑taught Bachelor’s & Master’s programmes for Fall 2027 with generous scholarships.",
+      "category": [
+        "Scholarship",
+        "Competition & Award"
+      ],
+      "benefits": [
+        "100% tuition waiver + €7k+ stipend + housing/meals (Veneto DSU)",
+        "€8,000/year stipend + tuition waiver (Padua Excellence)",
+        "€0 tuition deposit before visa interview",
+        "Study in historic Padua, Italy",
+        "Apply to up to 2 programmes"
+      ],
+      "eligibility": [
+        "Ethiopian citizens with high‑school diploma (ESSLCE) for Bachelors",
+        "Bachelor’s (or provisional) degree, graduate by 31 Jul 2027 for Masters",
+        "English B2 level (MOI, IELTS, TOEFL or PTE)",
+        "Passport, CV, motivation letter and transcripts required",
+        "Maximum two programmes per applicant"
+      ],
+      "location": "Padua, Italy",
+      "funding": "tuition waiver + stipend + housing",
+      "duration": "",
+      "deadline": "Mar 01, 2027",
+      "application_method": "Apply using the link below",
+      "link": "https://apply.unipd.it/a11y/report",
+      "contact": "",
+      "apply_type": "link",
+      "apply_value": "https://apply.unipd.it/a11y/report",
+      "apply_href": "https://apply.unipd.it/a11y/report",
+      "source_url": "https://apply.unipd.it",
+      "telegram_post": "https://t.me/ethioscholarshipopportunity/1119",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/f257f94b83c36581798c24ad26956900da94b76567e18c7b58ab7d1de56fa7b4.jpg",
+      "text": "🏷️ Scholarship\n\n🎓 Title: University of Padua 2027/28 English‑taught Degrees\n🏫 Organizer: University of Padua\n📖 About: English‑taught Bachelor’s & Master’s programmes for Fall 2027 with generous scholarships.\n🎁 Benefits:\n- 100% tuition waiver + €7k+ stipend + housing/meals (Veneto DSU)\n- €8,000/year stipend + tuition waiver (Padua Excellence)\n- €0 tuition deposit before visa interview\n- Study in historic Padua, Italy\n- Apply to up to 2 programmes\n✅ Eligibility:\n- Ethiopian citizens with high‑school diploma (ESSLCE) for Bachelors\n- Bachelor’s (or provisional) degree, graduate by 31 Jul 2027 for Masters\n- English B2 level (MOI, IELTS, TOEFL or PTE)\n- Passport, CV, motivation letter and transcripts required\n- Maximum two programmes per applicant\n🌍 Location: Padua, Italy\n💰 Funding: tuition waiver + stipend + housing\n📅 Deadline: Mar 01, 2027\n\n📝 Application Method: Apply using the link below\n🔗 Link: https://apply.unipd.it/a11y/report",
+      "posted": "2026-12-11T12:12:36.780270Z"
+    },
     {
       "id": "dc212be4097c2caca37f7e41b6780f5ff3dfbca94cbdb79035c3966e5421b949",
       "type": "opportunity",
@@ -7137,29 +7181,6 @@
       "image": null,
       "text": "🏷️ Private Sector\n\n🏢 Company: KISADAEL TRADING PLC  \n🏬 About: Kisadael Trading PLC is a private trading company operating in Ethiopia, engaged in the import, export, and distribution of various goods.  \n\n💼 Positions:  \n\n1. Finance Department Head  \n   📍 Location: Addis Ababa (Estimated)  \n   🎓 Requirements:  \n   - BA/BSc or MA/MSc in Accounting, Finance, Financial Management, or related fields  \n   - IFRS certification (International Financial Reporting Standards) and experience with Peachtree  \n   - Minimum 5 years of relevant work experience  \n   - At least 3 years in a Finance Manager, Finance Head, or equivalent senior finance position  \n   - Advanced MS Excel, accounting software, and financial reporting applications  \n   - Management experience; advantage: experience in diversified business organizations and knowledge of Ethiopian accounting and tax requirements  \n\n2. Senior Human Resource Officer  \n   📍 Location: Addis Ababa (Estimated)  \n   🎓 Requirements:  \n   - BA/BSc in Human Resource Management, Management, Business Administration, Public Administration, or related fields  \n   - MA/MBA in Human Resource Management or related fields (advantageous)  \n   - Minimum 5 years of relevant work experience  \n   - At least 2 years in a Senior HR Officer or equivalent position  \n   - Advanced MS Office, particularly Excel, HRIS, and payroll systems  \n   - Experience in medium-sized or large private‑sector organizations, recruitment, job evaluation, salary administration, employee relations, labour dispute management, and HR policy development (advantageous)  \n   - Practical knowledge of Ethiopian Labour Proclamation No. 1156/2019  \n\n📅 Deadline: November 8th, 2026\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: birenata1@gmail.com",
       "posted": "2026-11-03T06:05:59.239098Z"
-    },
-    {
-      "id": "169868bf7c714d768810f8c29d3fc8b8759a6ba5f8b83d95d066bd85b6727044",
-      "company": "Ministry of Health – Ethiopia",
-      "about": "The Ministry of Health is the Ethiopian government agency responsible for public health policy, programs, and services nationwide.",
-      "positions": [
-        "Routine Immunization Support Manager"
-      ],
-      "category": [
-        "Government",
-        "Executive"
-      ],
-      "deadline": "November 12th, 2026",
-      "link": "",
-      "contact": "@MoHCareerOpportu",
-      "application_method": "Apply by contacting via Telegram",
-      "apply_type": "telegram",
-      "apply_value": "@MoHCareerOpportu",
-      "apply_href": "https://t.me/MoHCareerOpportu",
-      "source_url": "https://elelanajobs.com/2026/11/02/ministry-of-health-ethiopia-2/",
-      "image": null,
-      "text": "🏷️ Government | Healthcare\n\n🏢 Company: Ministry of Health – Ethiopia  \n🏬 About: The Ministry of Health is the Ethiopian government agency responsible for public health policy, programs, and services nationwide.\n\n💼 Positions:\n1. Routine Immunization Support Manager  \n   📍 Location: Dire Dawa, Addis Ababa, Tigray (Terecha, Mekelle), Harari (Harar), Somali (Jigjiga) and other Southwest Ethiopia regional states  \n   🎓 Requirements:\n   - Master’s degree in Public Health, Nursing, Midwifery, or Epidemiology  \n   - Minimum 12 years of proven work experience in maternal and child health programs, including at least 5 years directly on immunization programs, quantitative and qualitative assessments, and data analysis  \n   - Knowledge of regional working languages is advantageous  \n   - Strong communication skills  \n\n📅 Deadline: November 12th, 2026\n\n📝 Application Method: Apply by contacting via Telegram\n📞 Contact: @MoHCareerOpportu",
-      "posted": "2026-11-03T06:05:43.523645Z"
     }
   ]
 }
