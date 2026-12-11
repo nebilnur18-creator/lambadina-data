@@ -1,6 +1,49 @@
 {
-  "updated": "2026-12-11T12:10:57.431920Z",
+  "updated": "2026-12-11T12:11:46.704735Z",
   "jobs": [
+    {
+      "id": "dc212be4097c2caca37f7e41b6780f5ff3dfbca94cbdb79035c3966e5421b949",
+      "type": "opportunity",
+      "company": "China University of Petroleum (Beijing) & China Scholarship Council",
+      "positions": [
+        "CUPB & CSC Scholarship (Ethiopia)"
+      ],
+      "title": "CUPB & CSC Scholarship (Ethiopia)",
+      "organizer": "China University of Petroleum (Beijing) & China Scholarship Council",
+      "about": "Fully funded scholarships for Ethiopian students to pursue Bachelor, Master or PhD studies in China, with visa support.",
+      "category": [
+        "Scholarship"
+      ],
+      "benefits": [
+        "Admission notice and visa form provided",
+        "Application fee waived for CSC Type A applicants",
+        "International payment service via Ethio Scholarships Consult",
+        "Full document review and study plan editing support",
+        "Supervisor outreach assistance"
+      ],
+      "eligibility": [
+        "Ethiopian nationals",
+        "Bachelor, Master or PhD applicants",
+        "Meet language proof (IELTS/TOEFL/PTE/MOI)",
+        "Clear passport, diplomas, transcripts, medical & criminal record",
+        "Pay 400 CNY fee (unless Type A)"
+      ],
+      "location": "China (Beijing) – Online application",
+      "funding": "",
+      "duration": "",
+      "deadline": "May 30, 2027",
+      "application_method": "Apply via the official page",
+      "link": "https://studyinchina.csc.edu.cn/",
+      "contact": "",
+      "apply_type": "link",
+      "apply_value": "https://studyinchina.csc.edu.cn/",
+      "apply_href": "https://studyinchina.csc.edu.cn/",
+      "source_url": "https://studyinchina.csc.edu.cn/",
+      "telegram_post": "https://t.me/ethioscholarshipopportunity/1118",
+      "image": null,
+      "text": "🏷️ Scholarship\n\n🎓 Title: CUPB & CSC Scholarship (Ethiopia)\n🏫 Organizer: China University of Petroleum (Beijing) & China Scholarship Council\n📖 About: Fully funded scholarships for Ethiopian students to pursue Bachelor, Master or PhD studies in China, with visa support.\n🎁 Benefits:\n- Admission notice and visa form provided\n- Application fee waived for CSC Type A applicants\n- International payment service via Ethio Scholarships Consult\n- Full document review and study plan editing support\n- Supervisor outreach assistance\n✅ Eligibility:\n- Ethiopian nationals\n- Bachelor, Master or PhD applicants\n- Meet language proof (IELTS/TOEFL/PTE/MOI)\n- Clear passport, diplomas, transcripts, medical & criminal record\n- Pay 400 CNY fee (unless Type A)\n🌍 Location: China (Beijing) – Online application\n📅 Deadline: May 30, 2027\n\n📝 Application Method: Apply via the official page\n🔗 Link: https://studyinchina.csc.edu.cn/",
+      "posted": "2026-12-11T12:11:43.695055Z"
+    },
     {
       "id": "10b9250747fdb9d3792465048040fe623ee1fc6161251ea294eb46eea8b50608",
       "type": "opportunity",
@@ -7117,28 +7160,6 @@
       "image": null,
       "text": "🏷️ Government | Healthcare\n\n🏢 Company: Ministry of Health – Ethiopia  \n🏬 About: The Ministry of Health is the Ethiopian government agency responsible for public health policy, programs, and services nationwide.\n\n💼 Positions:\n1. Routine Immunization Support Manager  \n   📍 Location: Dire Dawa, Addis Ababa, Tigray (Terecha, Mekelle), Harari (Harar), Somali (Jigjiga) and other Southwest Ethiopia regional states  \n   🎓 Requirements:\n   - Master’s degree in Public Health, Nursing, Midwifery, or Epidemiology  \n   - Minimum 12 years of proven work experience in maternal and child health programs, including at least 5 years directly on immunization programs, quantitative and qualitative assessments, and data analysis  \n   - Knowledge of regional working languages is advantageous  \n   - Strong communication skills  \n\n📅 Deadline: November 12th, 2026\n\n📝 Application Method: Apply by contacting via Telegram\n📞 Contact: @MoHCareerOpportu",
       "posted": "2026-11-03T06:05:43.523645Z"
-    },
-    {
-      "id": "99e367c30b526eea0b23e78800dac98e1edc47da9e42188512c0ecd67a9a69fa",
-      "company": "King Steel Security Doors Manufacturing",
-      "about": "A manufacturing company specializing in steel security doors.",
-      "positions": [
-        "Forklift Driver"
-      ],
-      "category": [
-        "Private Sector"
-      ],
-      "deadline": "Dec 03, 2026",
-      "link": "https://t.me/ethiojobsofficial/15610",
-      "contact": "",
-      "application_method": "See the original vacancy announcement",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/ethiojobsofficial/15610",
-      "apply_href": "https://t.me/ethiojobsofficial/15610",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/99e367c30b526eea0b23e78800dac98e1edc47da9e42188512c0ecd67a9a69fa.jpg",
-      "text": "🏷️ Logistics & Supply Chain | Private Sector\n\n🏢 Company: King Steel Security Doors Manufacturing\n🏬 About: A manufacturing company specializing in steel security doors.\n\n💼 Positions:\n1. Forklift Driver\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Completion of Grade 12 or equivalent; technical or vocational training in forklift operation is an advantage.\n   - At least 5 years of relevant forklift operating experience in a manufacturing or industrial environment.\n   - Valid forklift operating license or competency certificate as required by regulations.\n   - Ability to operate forklifts safely and handle industrial materials.\n   - Safety consciousness, responsibility, punctuality, physical fitness, attention to detail, and teamwork.\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 03, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15610",
-      "posted": "2026-11-03T06:05:04.368650Z"
     }
   ]
 }
