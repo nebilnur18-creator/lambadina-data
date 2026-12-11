@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-11T14:30:40.958022Z",
+  "updated": "2026-12-11T14:48:36.630593Z",
   "jobs": [
+    {
+      "id": "6459fba877148b9b84eedcf5b409825fc5287af92857d428aed1366c476f14dc",
+      "company": "EthioChicken",
+      "about": "EthioChicken is a poultry production and distribution company operating in Ethiopia.",
+      "positions": [
+        "Accountant (Account Receivable)"
+      ],
+      "category": [
+        "Private Sector"
+      ],
+      "deadline": "December 16th, 2026",
+      "link": "",
+      "contact": "careers@ethiochicken.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "careers@ethiochicken.com",
+      "apply_href": "mailto:careers@ethiochicken.com",
+      "source_url": "https://elelanajobs.com/2026/12/10/ethiochicken/",
+      "image": null,
+      "text": "🏷️ Private Sector\n\n🏢 Company: EthioChicken\n🏬 About: EthioChicken is a poultry production and distribution company operating in Ethiopia.\n\n💼 Positions:\n1. Accountant (Account Receivable)\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree in Accounting and Finance.\n   - Minimum 1 year of experience in finance, accounts receivable, or related field.\n   - Experience in accounts receivable, sales order processing, and reconciliation (preferred).\n   - Proficiency in Microsoft Dynamics 365 ERP system (preferred).\n   - Competency in Microsoft Excel.\n   - Strong attention to detail and problem‑solving skills.\n   - Strong interpersonal skills for collaboration with internal teams and external customers.\n   - Ability to coordinate multiple tasks and work under pressure.\n   - Excellent communication, analytical, and reporting abilities.\n\n📍 Location: Addis Ababa\n📝 Description: Responsible for customer collections, posting receipts, sales order processing, invoicing, and related duties using the ERP system, ensuring accurate allocation, compliance, and timely issue resolution.\n📅 Deadline: December 16th, 2026\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: careers@ethiochicken.com",
+      "posted": "2026-12-11T14:48:34.255195Z"
+    },
     {
       "id": "2f24e98acfa694ba3ae21040e77b32e8e1e27985d924c712871f66c753ba64cd",
       "company": "Addis Ababa Fire and Disaster Management Commission",
@@ -7629,29 +7651,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/b3bbe6525e041e5f9917cdc89153f263b305af4a5336e8441ab4bf9e42eff36d.jpg",
       "text": "🏷️ Fresh Graduate | NGO / International\n\n🏢 Company: One Acre Fund\n🏬 About: One Acre Fund is a nonprofit organization that supports smallholder farmers in Africa with financing, training, and market access.\n\n💼 Positions:\n1. Ethiopia Program Support Intern\n   🎓 Requirements:\n   - Bachelor’s degree (recent graduate)\n   - No prior work experience required\n\n📝 Description: One Acre Fund’s Internship Program offers high‑performing African graduates meaningful internships and training opportunities.\n\n💼 Employment Type: Internship\n📅 Deadline: Rolling basis\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://ethiojobshub.com/one-acre-fund-vacancy-intern/",
       "posted": "2026-11-03T07:44:08.471044Z"
-    },
-    {
-      "id": "7e69ce11a79275f4f40b29ef7dc47ad1caf0f5dc715290704f7cf34830733f8f",
-      "company": "Good Beginnings Daycare and Preschool",
-      "about": "A daycare and preschool offering early childhood education services in Addis Ababa.",
-      "positions": [
-        "Assistant Teacher (Fresh Graduates)"
-      ],
-      "category": [
-        "Fresh Graduate",
-        "Education"
-      ],
-      "deadline": "Nov 6, 2026",
-      "link": "https://ethiojobshub.com/good-beginnings-daycare/",
-      "contact": "",
-      "application_method": "Apply via source job page",
-      "apply_type": "link",
-      "apply_value": "https://ethiojobshub.com/good-beginnings-daycare/",
-      "apply_href": "https://ethiojobshub.com/good-beginnings-daycare/",
-      "source_url": "https://ethiojobshub.com/good-beginnings-daycare/",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/7e69ce11a79275f4f40b29ef7dc47ad1caf0f5dc715290704f7cf34830733f8f.jpg",
-      "text": "🏷️ Education | Fresh Graduate\n\n🏢 Company: Good Beginnings Daycare and Preschool\n🏬 About: A daycare and preschool offering early childhood education services in Addis Ababa.\n\n💼 Positions:\n1. Assistant Teacher (Fresh Graduates)\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s Degree\n   - Fresh graduates are strongly encouraged to apply\n\n📍 Location: Addis Ababa\n📝 Description: Good Beginnings Daycare and Preschool is seeking qualified, committed, and passionate professionals to join its kindergarten team.\n📅 Deadline: Nov 6, 2026\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://ethiojobshub.com/good-beginnings-daycare/\n\nSOURCE JOB PAGE:\nhttps://ethiojobshub.com/good-beginnings-daycare/",
-      "posted": "2026-11-03T07:41:23.377654Z"
     }
   ]
 }
