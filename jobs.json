@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-11T12:17:51.670916Z",
+  "updated": "2026-12-11T12:18:21.296098Z",
   "jobs": [
+    {
+      "id": "89476d94297584b42f13a02d62a9bc9e631352d07a895168a0fdca313275c72b",
+      "type": "opportunity",
+      "company": "Opportunity Alerts",
+      "positions": [
+        "Opportunity Alerts Instagram Launch"
+      ],
+      "title": "Opportunity Alerts Instagram Launch",
+      "organizer": "Opportunity Alerts",
+      "about": "New Instagram page sharing scholarships, jobs, fellowships, and career tips for Ethiopian youth.",
+      "category": [
+        "Scholarship",
+        "Fellowship"
+      ],
+      "benefits": [
+        "Daily updates on scholarships & fully funded programs",
+        "International job and internship listings",
+        "Fellowship, grant, and conference alerts",
+        "Career development advice and CV guidance",
+        "Mentorship opportunities"
+      ],
+      "eligibility": [],
+      "location": "Online",
+      "funding": "free",
+      "duration": "",
+      "deadline": "",
+      "application_method": "Apply via the official page",
+      "link": "https://www.instagram.com/opportunity_alerts",
+      "contact": "",
+      "apply_type": "link",
+      "apply_value": "https://www.instagram.com/opportunity_alerts",
+      "apply_href": "https://www.instagram.com/opportunity_alerts",
+      "source_url": "https://www.instagram.com/opportunity_alerts",
+      "telegram_post": "https://t.me/opportunity_alerts/3146",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/89476d94297584b42f13a02d62a9bc9e631352d07a895168a0fdca313275c72b.jpg",
+      "text": "🏷️ Other Opportunity\n\n🎓 Title: Opportunity Alerts Instagram Launch\n🏫 Organizer: Opportunity Alerts\n📖 About: New Instagram page sharing scholarships, jobs, fellowships, and career tips for Ethiopian youth.\n🎁 Benefits:\n- Daily updates on scholarships & fully funded programs\n- International job and internship listings\n- Fellowship, grant, and conference alerts\n- Career development advice and CV guidance\n- Mentorship opportunities\n🌍 Location: Online\n💰 Funding: free\n\n📝 Application Method: Apply via the official page\n🔗 Link: https://www.instagram.com/opportunity_alerts",
+      "posted": "2026-12-11T12:18:18.466373Z"
+    },
     {
       "id": "f5fad9a2c6959efa03c1c7a3721650a355ef99df28aac720d95e64c2e620ff8a",
       "type": "opportunity",
@@ -7346,28 +7384,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/cce127aa2fd687107797481d4cd26d8c4ba25fd34ca742f636a22b29f64cb8d0.jpg",
       "text": "🏷️ Private Sector | Executive\n\n🏢 Company: A and M Engineering PLC\n🏬 About: A and M Engineering PLC is a private engineering firm delivering construction and engineering solutions in Ethiopia.\n\n💼 Positions:\n1. Permanent Corporate Lawyer and Senior Asset Management Officer\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree in Law (LL.B)\n   - Minimum 2 years of relevant work experience\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 14, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15630",
       "posted": "2026-11-03T06:10:16.274207Z"
-    },
-    {
-      "id": "16e8178143306e297631b12c9dcc4bd1fe0cf7f2eb8bca5566ab9cd2d98918ce",
-      "company": "Transsion Manufacturing PLC",
-      "about": "Transsion Manufacturing PLC is an Ethiopian manufacturing company that produces mobile phones and consumer electronics.",
-      "positions": [
-        "Senior Market Intelligence & Field Marketing Specialist"
-      ],
-      "category": [
-        "Private Sector"
-      ],
-      "deadline": "November 14th, 2026",
-      "link": "",
-      "contact": "transsionmanufacturing@gmail.com",
-      "application_method": "Send your CV/application via email",
-      "apply_type": "email",
-      "apply_value": "transsionmanufacturing@gmail.com",
-      "apply_href": "mailto:transsionmanufacturing@gmail.com",
-      "source_url": "https://elelanajobs.com/2026/11/02/transsion-manufacturing-plc-17/",
-      "image": null,
-      "text": "🏷️ Technology & IT | Private Sector\n\n🏢 Company: Transsion Manufacturing PLC\n🏬 About: Transsion Manufacturing PLC is an Ethiopian manufacturing company that produces mobile phones and consumer electronics.\n\n💼 Positions:\n1. Senior Market Intelligence & Field Marketing Specialist\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree in Marketing, Business Administration, Management, or a related field.\n   - Relevant experience in market research, field marketing, retail marketing, BTL activities, or industry relations.\n   - Experience in mobile phones, consumer electronics, renewable energy, batteries, telecom, FMCG, or related industries (highly preferred).\n   - Practical experience managing retail terminals, in‑store promotions, roadshows, events, and marketing materials.\n   - Strong communication, negotiation, interpersonal, and coordination skills.\n   - Ability to conduct field research, analyze market information, and prepare structured reports.\n   - Good English communication skills and strong local‑language communication abilities.\n   - Willingness to travel within Addis Ababa and other locations in Ethiopia when required.\n\n📝 Description: The role involves conducting market intelligence and field research, building industry and institutional relationships, and planning and executing BTL and retail marketing activities to support the company's growth in the mobile phone and consumer electronics market.\n\n📅 Deadline: November 14th, 2026\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: transsionmanufacturing@gmail.com",
-      "posted": "2026-11-03T06:09:42.594048Z"
     }
   ]
 }
