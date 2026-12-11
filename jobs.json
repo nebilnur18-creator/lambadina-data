@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-11T13:03:15.277225Z",
+  "updated": "2026-12-11T13:07:54.840161Z",
   "jobs": [
+    {
+      "id": "8a40f6c1baf6d73ee7506b1182b4ec34c3e881f4dbd6be01847abbcc4af59f21",
+      "type": "opportunity",
+      "company": "International Programme on AI Evaluation",
+      "positions": [
+        "International Programme on AI Evaluation 2027 Scholarships"
+      ],
+      "title": "International Programme on AI Evaluation 2027 Scholarships",
+      "organizer": "International Programme on AI Evaluation",
+      "about": "Fully funded scholarships to join the 2027 International Programme on AI Evaluation.",
+      "category": [
+        "Scholarship",
+        "Competition & Award"
+      ],
+      "benefits": [
+        "Tuition covered",
+        "Round‑trip travel paid",
+        "Living stipend provided",
+        "Health insurance included",
+        "Access to AI research network"
+      ],
+      "eligibility": [],
+      "location": "",
+      "funding": "fully funded",
+      "duration": "",
+      "deadline": "Dec 11, 2026",
+      "application_method": "See the original announcement",
+      "link": "https://t.me/opportunity_alerts/3148",
+      "contact": "",
+      "apply_type": "original_post",
+      "apply_value": "https://t.me/opportunity_alerts/3148",
+      "apply_href": "https://t.me/opportunity_alerts/3148",
+      "source_url": "",
+      "telegram_post": "https://t.me/opportunity_alerts/3148",
+      "image": null,
+      "text": "🏷️ Scholarship\n\n🎓 Title: International Programme on AI Evaluation 2027 Scholarships\n🏫 Organizer: International Programme on AI Evaluation\n📖 About: Fully funded scholarships to join the 2027 International Programme on AI Evaluation.\n🎁 Benefits:\n- Tuition covered\n- Round‑trip travel paid\n- Living stipend provided\n- Health insurance included\n- Access to AI research network\n💰 Funding: fully funded\n📅 Deadline: Dec 11, 2026\n\n📝 Application Method: See the original announcement\n🔗 Link: https://t.me/opportunity_alerts/3148",
+      "posted": "2026-12-11T13:07:51.924742Z"
+    },
     {
       "id": "3f8efa98557523e366154ca0587b17f04724e1d0a53df036b737769aacd9c3d1",
       "company": "Hope for Justice Ethiopia",
@@ -7393,33 +7431,6 @@
       "image": null,
       "text": "🏷️ Healthcare\n\n🏢 Company: Saglan Wajee General Hospital\n🏬 About: Saglan Wajee General Hospital is a healthcare facility providing medical services in Holeta, Ethiopia.\n\n💼 Positions:\n1. Laboratory Technologist\n   📍 Location: Holeta\n   🎓 Requirements:\n   - Bachelor’s degree in Laboratory Technology or Medical Laboratory Science\n   - 0–2 years of relevant work experience\n   - Proficiency in Afaan Oromoo and Amharic\n   - Ability to perform routine and advanced diagnostic tests across multiple laboratory disciplines\n   - Strong knowledge of quality control and assurance standards\n\n📊 Vacancy Count: 1\n📅 Deadline: November 10, 2026\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: jobs@wajeehospital.com",
       "posted": "2026-11-03T07:01:18.853960Z"
-    },
-    {
-      "id": "b3d5ecfa4103de41c9a9efdad654ecfae68cc9c7b6501df1198b1f402cf52719",
-      "company": "Concern Worldwide",
-      "about": "An international humanitarian organization working to fight global poverty and respond to emergencies.",
-      "positions": [
-        "Gender Equality & Social Inclusion (GESI) Officer",
-        "Programme Manager",
-        "Surge Medical Doctor",
-        "WASH Infrastructure Officer",
-        "Surge Midwife"
-      ],
-      "category": [
-        "NGO / International",
-        "Healthcare"
-      ],
-      "deadline": "",
-      "link": "https://harmeejobs.com/company/concern-worldwide/",
-      "contact": "",
-      "application_method": "Apply via source job page",
-      "apply_type": "link",
-      "apply_value": "https://harmeejobs.com/company/concern-worldwide/",
-      "apply_href": "https://harmeejobs.com/company/concern-worldwide/",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/b3d5ecfa4103de41c9a9efdad654ecfae68cc9c7b6501df1198b1f402cf52719.jpg",
-      "text": "🏷️ NGO / International\n\n🏢 Company: Concern Worldwide\n🏬 About: An international humanitarian organization working to fight global poverty and respond to emergencies.\n\n💼 Positions:\n1. Gender Equality & Social Inclusion (GESI) Officer\n2. Programme Manager\n3. Surge Medical Doctor\n4. WASH Infrastructure Officer\n5. Surge Midwife\n\n📝 Description: Concern Worldwide is recruiting for several key positions to support its programs and emergency response efforts.\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://harmeejobs.com/company/concern-worldwide/",
-      "posted": "2026-11-03T07:00:40.508284Z"
     }
   ]
 }
