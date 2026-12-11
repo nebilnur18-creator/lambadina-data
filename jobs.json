@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-11T12:18:21.296098Z",
+  "updated": "2026-12-11T12:39:46.862119Z",
   "jobs": [
+    {
+      "id": "8ce283aabdfaf805b773bea9bd0f1dae535d1cba98445812252218aa589f63c7",
+      "company": "Awash Yango",
+      "about": "Awash Yango is a private organization operating in Ethiopia.",
+      "positions": [
+        "Scout / Field Scout"
+      ],
+      "category": [
+        "NGO / International"
+      ],
+      "deadline": "Jan 11, 2027",
+      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_589390",
+      "contact": "",
+      "application_method": "Open the vacancy on the job site",
+      "apply_type": "bot_link",
+      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_589390",
+      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_589390",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/8ce283aabdfaf805b773bea9bd0f1dae535d1cba98445812252218aa589f63c7.jpg",
+      "text": "🏷️ Private Sector\n\n🏢 Company: Awash Yango\n🏬 About: Awash Yango is a private organization operating in Ethiopia.\n\n💼 Positions:\n1. Scout / Field Scout\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Good communication and interpersonal skills\n   - Strong organizational and coordination abilities\n   - Honesty, commitment, and professional work ethics\n   - Relevant qualifications and experience are an advantage\n   - Ability to work under pressure and meet targets\n\n📊 Vacancy Count: 1\n📅 Deadline: Jan 11, 2027\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_589390",
+      "posted": "2026-12-11T12:39:40.031606Z"
+    },
     {
       "id": "89476d94297584b42f13a02d62a9bc9e631352d07a895168a0fdca313275c72b",
       "type": "opportunity",
@@ -7362,28 +7384,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/09485e6422b63fdaae024cca8b8e8cd8270d3e73d5861cfd1eaa2ee8a248cfd5.jpg",
       "text": "🏷️ Private Sector | Construction & Engineering\n\n🏢 Company: Wb Interior Design+ Built\n🏬 About: Wb Interior Design+ Built is a private interior design and construction firm that manufactures wooden furniture.\n\n💼 Positions:\n1. Production Quality Control Officer – Wooden Furniture Manufacturing\n   📍 Location: Ferensay\n   🎓 Requirements:\n   - Bachelor’s degree in Furniture Manufacturing, Architecture, Manufacturing Engineering, Industrial Technology, or a related field\n   - Minimum 2 years of relevant experience in wooden furniture manufacturing or quality control\n   - Good knowledge of woodworking materials, furniture assembly, and finishing\n   - Ability to read technical drawings and verify measurements\n   - Basic Microsoft Excel and Word skills\n   - Strong attention to detail, problem‑solving, and communication skills\n   - Must reside in or around Ferensay, 4 Kilo, 6 Kilo, or Shiromeda\n   - Age requirement: 35 years old\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 03, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15631",
       "posted": "2026-11-03T06:10:43.620780Z"
-    },
-    {
-      "id": "cce127aa2fd687107797481d4cd26d8c4ba25fd34ca742f636a22b29f64cb8d0",
-      "company": "A and M Engineering PLC",
-      "about": "A and M Engineering PLC is a private engineering firm delivering construction and engineering solutions in Ethiopia.",
-      "positions": [
-        "Permanent Corporate Lawyer and Senior Asset Management Officer"
-      ],
-      "category": [
-        "Construction & Engineering"
-      ],
-      "deadline": "Nov 14, 2026",
-      "link": "https://t.me/ethiojobsofficial/15630",
-      "contact": "",
-      "application_method": "See the original vacancy announcement",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/ethiojobsofficial/15630",
-      "apply_href": "https://t.me/ethiojobsofficial/15630",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/cce127aa2fd687107797481d4cd26d8c4ba25fd34ca742f636a22b29f64cb8d0.jpg",
-      "text": "🏷️ Private Sector | Executive\n\n🏢 Company: A and M Engineering PLC\n🏬 About: A and M Engineering PLC is a private engineering firm delivering construction and engineering solutions in Ethiopia.\n\n💼 Positions:\n1. Permanent Corporate Lawyer and Senior Asset Management Officer\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree in Law (LL.B)\n   - Minimum 2 years of relevant work experience\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 14, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15630",
-      "posted": "2026-11-03T06:10:16.274207Z"
     }
   ]
 }
