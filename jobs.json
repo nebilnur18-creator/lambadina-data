@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-11T14:23:18.938182Z",
+  "updated": "2026-12-11T14:23:34.510031Z",
   "jobs": [
+    {
+      "id": "d9a6f9fbd84e9f932dd2d98ef35ba6fce64f4dd79b34aa69c6176557a52a04bb",
+      "company": "Individual/Private Employer",
+      "about": "A private employer operating in the furniture retail sector in Ethiopia.",
+      "positions": [
+        "Furniture Sales Representative"
+      ],
+      "category": [
+        "Private Sector"
+      ],
+      "deadline": "",
+      "link": "",
+      "contact": "251984217657",
+      "application_method": "",
+      "apply_type": "phone",
+      "apply_value": "251984217657",
+      "apply_href": "tel:251984217657",
+      "source_url": "",
+      "image": null,
+      "text": "🏷️ Private Sector\n\n🏢 Company: Individual/Private Employer\n🏬 About: A private employer operating in the furniture retail sector in Ethiopia.\n\n💼 Positions:\n1. Furniture Sales Representative\n   📍 Location: Meskel Falawer newspaper area\n   🎓 Requirements:\n   - Minimum 2 years experience in furniture sales.\n   - Strong customer service and sales skills.\n   - Ability to work diligently to achieve sales targets.\n   - Ability to clearly explain product features, quality, and price.\n   - Team‑player, reliable and responsible.\n   - Ability to understand customer needs and recommend appropriate furniture products.\n\n📝 Description: Responsible for presenting and selling furniture to customers, acquiring new clients, meeting sales targets, building strong customer relationships, and providing feedback for product and service improvements.\n\n📞 Contact: 251984217657",
+      "posted": "2026-12-11T14:23:32.179439Z"
+    },
     {
       "id": "adbc5380fa8155d08a9ea467b19ac0a37594932a09702cb7972514c0dd8af2a2",
       "company": "Engineering Corporation of Oromia",
@@ -7634,33 +7656,6 @@
       "image": null,
       "text": "🏷️ Banking & Finance | Private Sector\n\n🏢 Company: Dashen Bank S.C.\n🏬 About: Dashen Bank is a leading private commercial bank in Ethiopia, providing a range of banking and financial services.\n\n💼 Positions:\n1. Principal ESG Analyst I\n   🎓 Requirements:\n   - (No specific requirements listed)\n\n2. Research and Business Development Specialist I\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - (No specific requirements listed)\n\n📅 Deadline: November 11th, 2026\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://elelanajobs.com/2026/11/02/dashen-bank-s-c-55/",
       "posted": "2026-11-03T07:36:34.790505Z"
-    },
-    {
-      "id": "2ecf768bc279caf14e8022a284a475d030edc2b3b56583a87f3db398fe9fa94c",
-      "company": "Individual/Private Employer",
-      "about": "A private employer conducting a research study to match job seekers with suitable employment opportunities.",
-      "positions": [
-        "Marketing",
-        "Accounting",
-        "Reception",
-        "Secretarial Services",
-        "Human Resources Management",
-        "Sales and Related Positions"
-      ],
-      "category": [
-        "Private Sector"
-      ],
-      "deadline": "",
-      "link": "https://accounts.google.com/AccountChooser?continue=https://docs.google.com/forms/d/e/1FAIpQLSdFp9CT5SjgYN9bkjTuxuypljyQ3g3xvabJ3oZ5ti8xAl8AWQ/viewform&service=wise",
-      "contact": "",
-      "application_method": "Apply by filling out the Google Form",
-      "apply_type": "form",
-      "apply_value": "https://accounts.google.com/AccountChooser?continue=https://docs.google.com/forms/d/e/1FAIpQLSdFp9CT5SjgYN9bkjTuxuypljyQ3g3xvabJ3oZ5ti8xAl8AWQ/viewform&service=wise",
-      "apply_href": "https://accounts.google.com/AccountChooser?continue=https://docs.google.com/forms/d/e/1FAIpQLSdFp9CT5SjgYN9bkjTuxuypljyQ3g3xvabJ3oZ5ti8xAl8AWQ/viewform&service=wise",
-      "source_url": "https://tinyurl.com/2ndxc74f",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/2ecf768bc279caf14e8022a284a475d030edc2b3b56583a87f3db398fe9fa94c.jpg",
-      "text": "🏷️ Private Sector\n\n🏢 Company: Individual/Private Employer\n🏬 About: A private employer conducting a research study to match job seekers with suitable employment opportunities.\n\n💼 Positions:\n1. Marketing\n2. Accounting\n3. Reception\n4. Secretarial Services\n5. Human Resources Management\n6. Sales and Related Positions\n\n📝 Description: The TalentConnect study seeks participants across various job fields to better understand job seekers' preferences and guide them toward appropriate employment opportunities. Transportation allowances are provided for participants.\n\n📝 Application Method: Apply by filling out the Google Form\n🔗 Link: https://accounts.google.com/AccountChooser?continue=https://docs.google.com/forms/d/e/1FAIpQLSdFp9CT5SjgYN9bkjTuxuypljyQ3g3xvabJ3oZ5ti8xAl8AWQ/viewform&service=wise",
-      "posted": "2026-11-03T07:34:52.760939Z"
     }
   ]
 }
