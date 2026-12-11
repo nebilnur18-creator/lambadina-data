@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-11T14:48:36.630593Z",
+  "updated": "2026-12-11T14:49:08.144151Z",
   "jobs": [
+    {
+      "id": "c11e562a01913eeee7ea9221e1ccf8d6159bb23fc43a9a84fb1dc72ee9765b45",
+      "company": "Amazing Promotion and Events",
+      "about": "A private company specializing in promotion and event management services.",
+      "positions": [
+        "Marketing and Sales Specialist"
+      ],
+      "category": [
+        "Private Sector"
+      ],
+      "deadline": "",
+      "link": "",
+      "contact": "hiwot3442@gmail.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "hiwot3442@gmail.com",
+      "apply_href": "mailto:hiwot3442@gmail.com",
+      "source_url": "",
+      "image": null,
+      "text": "🏷️ Private Sector\n\n🏢 Company: Amazing Promotion and Events\n🏬 About: A private company specializing in promotion and event management services.\n\n💼 Positions:\n1. Marketing and Sales Specialist\n   🎓 Requirements:\n   - Bachelor’s degree in Marketing or Sales.\n   - Minimum of one year relevant work experience.\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: hiwot3442@gmail.com",
+      "posted": "2026-12-11T14:49:05.816684Z"
+    },
     {
       "id": "6459fba877148b9b84eedcf5b409825fc5287af92857d428aed1366c476f14dc",
       "company": "EthioChicken",
@@ -7629,28 +7651,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/8dd7b431113ab0209eccb7de30fbbfe5f04b9f1720163d5cfefcb21ff05ce6fc.jpg",
       "text": "🏷️ Fresh Graduate | NGO / International\n\n🏢 Company: United Nations Conference on Trade and Development\n🏬 About: UNCTAD is an intergovernmental United Nations organization that promotes the interests of developing countries in international trade, finance and technology transfer.\n\n💼 Positions:\n1. Public information intern\n   📍 Location: Addis Ababa, Ethiopia\n   🎓 Requirements:\n   - Enrolled in or have completed a graduate program (Master’s/PhD) or be in the final academic year of a bachelor’s degree (or have completed it)\n   - Field of study in Journalism, International Relations, Public Administration, or a related discipline\n   - Computer literate in standard software applications\n   - Demonstrated interest in UN work and commitment to the UN Charter\n   - Ability to interact successfully with individuals from diverse cultural backgrounds\n   - No professional work experience required, but study must be closely related to the internship\n\n💰 Salary: Unpaid\n📝 Description: Full‑time, in‑person internship (40 hours per week) at UNCTAD’s Regional Office for Africa in Addis Ababa, providing public information support.\n💼 Employment Type: Internship\n📅 Deadline: Nov 13, 2026\n\n📝 Application Method: Apply by contacting via Telegram\n📞 Contact: @share",
       "posted": "2026-11-03T07:45:08.080501Z"
-    },
-    {
-      "id": "b3bbe6525e041e5f9917cdc89153f263b305af4a5336e8441ab4bf9e42eff36d",
-      "company": "One Acre Fund",
-      "about": "One Acre Fund is a nonprofit organization that supports smallholder farmers in Africa with financing, training, and market access.",
-      "positions": [
-        "Ethiopia Program Support Intern"
-      ],
-      "category": [
-        "Private Sector"
-      ],
-      "deadline": "Rolling basis",
-      "link": "https://ethiojobshub.com/one-acre-fund-vacancy-intern/",
-      "contact": "",
-      "application_method": "Apply via source job page",
-      "apply_type": "link",
-      "apply_value": "https://ethiojobshub.com/one-acre-fund-vacancy-intern/",
-      "apply_href": "https://ethiojobshub.com/one-acre-fund-vacancy-intern/",
-      "source_url": "https://ethiojobshub.com/one-acre-fund-vacancy-intern/",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/b3bbe6525e041e5f9917cdc89153f263b305af4a5336e8441ab4bf9e42eff36d.jpg",
-      "text": "🏷️ Fresh Graduate | NGO / International\n\n🏢 Company: One Acre Fund\n🏬 About: One Acre Fund is a nonprofit organization that supports smallholder farmers in Africa with financing, training, and market access.\n\n💼 Positions:\n1. Ethiopia Program Support Intern\n   🎓 Requirements:\n   - Bachelor’s degree (recent graduate)\n   - No prior work experience required\n\n📝 Description: One Acre Fund’s Internship Program offers high‑performing African graduates meaningful internships and training opportunities.\n\n💼 Employment Type: Internship\n📅 Deadline: Rolling basis\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://ethiojobshub.com/one-acre-fund-vacancy-intern/",
-      "posted": "2026-11-03T07:44:08.471044Z"
     }
   ]
 }
