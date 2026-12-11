@@ -1,6 +1,49 @@
 {
-  "updated": "2026-12-11T13:07:54.840161Z",
+  "updated": "2026-12-11T13:09:06.266905Z",
   "jobs": [
+    {
+      "id": "adb044f317fa18283ba1ef24c619b16bd467e9a7a7ff2f0bce1a2c39ad3ec04c",
+      "type": "opportunity",
+      "company": "École Normale Supérieure – PSL",
+      "positions": [
+        "ENS‑PSL International Selection Scholarship 2027"
+      ],
+      "title": "ENS‑PSL International Selection Scholarship 2027",
+      "organizer": "École Normale Supérieure – PSL",
+      "about": "Fully funded 3‑year program for outstanding international students to earn a Bachelor’s (3rd year) or Master’s (1st year) degree at ENS‑PSL in France.",
+      "category": [
+        "Scholarship"
+      ],
+      "benefits": [
+        "€1,000 monthly stipend for 3 years (€36,000 total)",
+        "Free room on an ENS campus",
+        "ENS diploma and a Master’s degree in your field",
+        "Access to top‑tier academic and research environment",
+        "Visa support and integration assistance"
+      ],
+      "eligibility": [
+        "International students under 26 at application opening",
+        "Must have completed at least three years of university study",
+        "Apply for 3rd‑year Bachelor or 1st‑year Master track",
+        "No prior application to ENS International Selection",
+        "Must not have resided in France >10 months in the past year"
+      ],
+      "location": "France (Paris)",
+      "funding": "fully funded",
+      "duration": "3 years",
+      "deadline": "Dec 15, 2026",
+      "application_method": "Send your application via email",
+      "link": "",
+      "contact": "concours.international@ens.psl.eu",
+      "apply_type": "email",
+      "apply_value": "concours.international@ens.psl.eu",
+      "apply_href": "mailto:concours.international@ens.psl.eu",
+      "source_url": "https://www.ens.psl.eu/en/une-formation-d-exception/admissions/international/international-selection",
+      "telegram_post": "https://t.me/opportunity_alerts/3150",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/adb044f317fa18283ba1ef24c619b16bd467e9a7a7ff2f0bce1a2c39ad3ec04c.jpg",
+      "text": "🏷️ Scholarship\n\n🎓 Title: ENS‑PSL International Selection Scholarship 2027\n🏫 Organizer: École Normale Supérieure – PSL\n📖 About: Fully funded 3‑year program for outstanding international students to earn a Bachelor’s (3rd year) or Master’s (1st year) degree at ENS‑PSL in France.\n🎁 Benefits:\n- €1,000 monthly stipend for 3 years (€36,000 total)\n- Free room on an ENS campus\n- ENS diploma and a Master’s degree in your field\n- Access to top‑tier academic and research environment\n- Visa support and integration assistance\n✅ Eligibility:\n- International students under 26 at application opening\n- Must have completed at least three years of university study\n- Apply for 3rd‑year Bachelor or 1st‑year Master track\n- No prior application to ENS International Selection\n- Must not have resided in France >10 months in the past year\n🌍 Location: France (Paris)\n💰 Funding: fully funded\n⏳ Duration: 3 years\n📅 Deadline: Dec 15, 2026\n\n📝 Application Method: Send your application via email\n📞 Contact: concours.international@ens.psl.eu",
+      "posted": "2026-12-11T13:09:03.441320Z"
+    },
     {
       "id": "8a40f6c1baf6d73ee7506b1182b4ec34c3e881f4dbd6be01847abbcc4af59f21",
       "type": "opportunity",
@@ -7409,28 +7452,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/9588e2053f026ce93c6ca610390d3608d42ce77367e680f0398340237da27158.jpg",
       "text": "🏷️ Private Sector\n\n🏢 Company: Talented Connect\n🏬 About: Talented Connect is a research initiative partnering with Hahu Jobs to better understand job seekers and support their entry into employment.\n\n💼 Positions:\n1. Marketing\n2. Accounting\n3. Reception\n4. Secretarial Services\n5. Human Resources Management\n6. Sales and Related Positions\n\n📝 Description: The research offers transportation allowances to participants and seeks individuals interested in marketing, accounting, reception, secretarial, HR, and sales roles.\n\n📝 Application Method: Call or send your CV to this number\n📞 Contact: +251972239787",
       "posted": "2026-11-03T07:02:30.029416Z"
-    },
-    {
-      "id": "91f256238694ada14435f47cd04ee772c12ce9967a29f874562344571f192420",
-      "company": "Saglan Wajee General Hospital",
-      "about": "Saglan Wajee General Hospital is a healthcare facility providing medical services in Holeta, Ethiopia.",
-      "positions": [
-        "Laboratory Technologist"
-      ],
-      "category": [
-        "Healthcare"
-      ],
-      "deadline": "November 10, 2026",
-      "link": "",
-      "contact": "jobs@wajeehospital.com",
-      "application_method": "Send your CV/application via email",
-      "apply_type": "email",
-      "apply_value": "jobs@wajeehospital.com",
-      "apply_href": "mailto:jobs@wajeehospital.com",
-      "source_url": "https://hahu.jobs/jobs/SK2B2s8iyX4lGG36",
-      "image": null,
-      "text": "🏷️ Healthcare\n\n🏢 Company: Saglan Wajee General Hospital\n🏬 About: Saglan Wajee General Hospital is a healthcare facility providing medical services in Holeta, Ethiopia.\n\n💼 Positions:\n1. Laboratory Technologist\n   📍 Location: Holeta\n   🎓 Requirements:\n   - Bachelor’s degree in Laboratory Technology or Medical Laboratory Science\n   - 0–2 years of relevant work experience\n   - Proficiency in Afaan Oromoo and Amharic\n   - Ability to perform routine and advanced diagnostic tests across multiple laboratory disciplines\n   - Strong knowledge of quality control and assurance standards\n\n📊 Vacancy Count: 1\n📅 Deadline: November 10, 2026\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: jobs@wajeehospital.com",
-      "posted": "2026-11-03T07:01:18.853960Z"
     }
   ]
 }
