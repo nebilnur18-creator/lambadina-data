@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-11T14:12:02.445875Z",
+  "updated": "2026-12-11T14:22:54.191785Z",
   "jobs": [
+    {
+      "id": "f331784687ae2fa0367f7ad58296edeec8a1ac6d6f6eb05aa7c23efeb88ee97e",
+      "company": "AWASH YANGO",
+      "about": "A private company operating in the consulting and training sector in Ethiopia.",
+      "positions": [
+        "Remote Call Operator"
+      ],
+      "category": [
+        "NGO / International"
+      ],
+      "deadline": "Jan 11, 2027",
+      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_589389",
+      "contact": "",
+      "application_method": "Open the vacancy on the job site",
+      "apply_type": "bot_link",
+      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_589389",
+      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_589389",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/f331784687ae2fa0367f7ad58296edeec8a1ac6d6f6eb05aa7c23efeb88ee97e.jpg",
+      "text": "🏷️ Private Sector\n\n🏢 Company: AWASH YANGO\n🏬 About: A private company operating in the consulting and training sector in Ethiopia.\n\n💼 Positions:\n1. Remote Call Operator\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Good communication and interpersonal skills\n   - Strong organizational and coordination abilities\n   - Honesty, commitment, and professional work ethics\n   - Relevant qualifications and experience are an advantage\n   - Ability to work under pressure and meet targets\n\n📊 Vacancy Count: 1\n📅 Deadline: Jan 11, 2027\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_589389",
+      "posted": "2026-12-11T14:22:51.857516Z"
+    },
     {
       "id": "986be8d54cc1c5674de247d0146698536705e3783057b8271d2c834a8c442fa0",
       "type": "opportunity",
@@ -7635,29 +7657,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/0996629571a33b55b124333f47be7b2165ae4ee068c0463e48555e2986486518.jpg",
       "text": "🏷️ NGO / International | Education\n\n🏢 Company: TEACH Ethiopia Social Enterprise\n🏬 About: A social enterprise dedicated to improving education and community development across Ethiopia.\n\n💼 Positions:\n1. Programs Director\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - BA or higher in Project Planning, Psychology, Social Work, Education, Management, Economics, or related field\n   - Minimum five years of relevant experience in development, community development, education programs, or employment creation\n   - Experience working with schools, teachers, and students is an advantage\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 21, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15667",
       "posted": "2026-11-03T07:33:10.002596Z"
-    },
-    {
-      "id": "656a3376fd31d5de78b503a67df22b31db5da6614f5cafd6c98f2bef592cfe35",
-      "company": "Nuru International Ethiopia",
-      "about": "An international non‑governmental organization working to end extreme poverty by supporting community‑driven development programs in Ethiopia.",
-      "positions": [
-        "Agricultural Extension and Rural Livelihood Program Officer (Grade: C)"
-      ],
-      "category": [
-        "NGO / International",
-        "Government"
-      ],
-      "deadline": "Nov 15, 2026",
-      "link": "https://t.me/ethiojobsofficial/15665",
-      "contact": "",
-      "application_method": "See the original vacancy announcement",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/ethiojobsofficial/15665",
-      "apply_href": "https://t.me/ethiojobsofficial/15665",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/656a3376fd31d5de78b503a67df22b31db5da6614f5cafd6c98f2bef592cfe35.jpg",
-      "text": "🏷️ NGO / International\n\n🏢 Company: Nuru International Ethiopia\n🏬 About: An international non‑governmental organization working to end extreme poverty by supporting community‑driven development programs in Ethiopia.\n\n💼 Positions:\n1. Agricultural Extension and Rural Livelihood Program Officer (Grade: C)\n   📍 Location: Arba Minch, South Ethiopia Region\n   🎓 Requirements:\n   - Bachelor’s degree or higher in Plant Science, Agronomy, Agricultural Extension, Rural Development or a related field.\n   - Minimum 5 years of experience in agriculture or rural livelihood improvement, including at least 2 recent years of field‑level project implementation.\n   - Practical experience in natural resource management, nursery management, income‑generating activities, and cooperative management (advantageous).\n   - Good understanding of community development, the poverty cycle, rural livelihoods, and NGO program cycle management.\n   - Experience working with local government structures and knowledge of national rural policies and strategies.\n   - Excellent interpersonal communication skills.\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 15, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15665",
-      "posted": "2026-11-03T07:32:19.818371Z"
     }
   ]
 }
