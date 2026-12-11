@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-11T14:22:54.191785Z",
+  "updated": "2026-12-11T14:23:18.938182Z",
   "jobs": [
+    {
+      "id": "adbc5380fa8155d08a9ea467b19ac0a37594932a09702cb7972514c0dd8af2a2",
+      "company": "Engineering Corporation of Oromia",
+      "about": "A regional engineering corporation in Oromia, Ethiopia, delivering construction and infrastructure services.",
+      "positions": [
+        "Quality Engineer",
+        "Office Engineer",
+        "Material Engineer",
+        "Project Manager",
+        "Senior Structural Engineer"
+      ],
+      "category": [
+        "Construction & Engineering",
+        "Executive"
+      ],
+      "deadline": "December 14, 2026",
+      "link": "https://ethiojobshub.com/engineering-corporation-of-oromia-vacancy-6/",
+      "contact": "",
+      "application_method": "Apply via source job page",
+      "apply_type": "link",
+      "apply_value": "https://ethiojobshub.com/engineering-corporation-of-oromia-vacancy-6/",
+      "apply_href": "https://ethiojobshub.com/engineering-corporation-of-oromia-vacancy-6/",
+      "source_url": "https://ethiojobshub.com/engineering-corporation-of-oromia-vacancy-6/",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/adbc5380fa8155d08a9ea467b19ac0a37594932a09702cb7972514c0dd8af2a2.jpg",
+      "text": "🏷️ Government\n\n🏢 Company: Engineering Corporation of Oromia\n🏬 About: A regional engineering corporation in Oromia, Ethiopia, delivering construction and infrastructure services.\n\n💼 Positions:\n1. Quality Engineer\n2. Office Engineer\n3. Material Engineer\n4. Project Manager\n5. Senior Structural Engineer\n\n📝 Description: Engineering Corporation of Oromia invites qualified professionals for various engineering positions.\n\n📅 Deadline: December 14, 2026\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://ethiojobshub.com/engineering-corporation-of-oromia-vacancy-6/",
+      "posted": "2026-12-11T14:23:13.463930Z"
+    },
     {
       "id": "f331784687ae2fa0367f7ad58296edeec8a1ac6d6f6eb05aa7c23efeb88ee97e",
       "company": "AWASH YANGO",
@@ -7634,29 +7661,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/2ecf768bc279caf14e8022a284a475d030edc2b3b56583a87f3db398fe9fa94c.jpg",
       "text": "🏷️ Private Sector\n\n🏢 Company: Individual/Private Employer\n🏬 About: A private employer conducting a research study to match job seekers with suitable employment opportunities.\n\n💼 Positions:\n1. Marketing\n2. Accounting\n3. Reception\n4. Secretarial Services\n5. Human Resources Management\n6. Sales and Related Positions\n\n📝 Description: The TalentConnect study seeks participants across various job fields to better understand job seekers' preferences and guide them toward appropriate employment opportunities. Transportation allowances are provided for participants.\n\n📝 Application Method: Apply by filling out the Google Form\n🔗 Link: https://accounts.google.com/AccountChooser?continue=https://docs.google.com/forms/d/e/1FAIpQLSdFp9CT5SjgYN9bkjTuxuypljyQ3g3xvabJ3oZ5ti8xAl8AWQ/viewform&service=wise",
       "posted": "2026-11-03T07:34:52.760939Z"
-    },
-    {
-      "id": "0996629571a33b55b124333f47be7b2165ae4ee068c0463e48555e2986486518",
-      "company": "TEACH Ethiopia Social Enterprise",
-      "about": "A social enterprise dedicated to improving education and community development across Ethiopia.",
-      "positions": [
-        "Programs Director"
-      ],
-      "category": [
-        "Education",
-        "Executive"
-      ],
-      "deadline": "Nov 21, 2026",
-      "link": "https://t.me/ethiojobsofficial/15667",
-      "contact": "",
-      "application_method": "See the original vacancy announcement",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/ethiojobsofficial/15667",
-      "apply_href": "https://t.me/ethiojobsofficial/15667",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/0996629571a33b55b124333f47be7b2165ae4ee068c0463e48555e2986486518.jpg",
-      "text": "🏷️ NGO / International | Education\n\n🏢 Company: TEACH Ethiopia Social Enterprise\n🏬 About: A social enterprise dedicated to improving education and community development across Ethiopia.\n\n💼 Positions:\n1. Programs Director\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - BA or higher in Project Planning, Psychology, Social Work, Education, Management, Economics, or related field\n   - Minimum five years of relevant experience in development, community development, education programs, or employment creation\n   - Experience working with schools, teachers, and students is an advantage\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 21, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15667",
-      "posted": "2026-11-03T07:33:10.002596Z"
     }
   ]
 }
