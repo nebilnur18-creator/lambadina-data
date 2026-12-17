@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-17T16:03:44.942313Z",
+  "updated": "2026-12-17T16:04:26.468321Z",
   "jobs": [
+    {
+      "id": "17709436bc10e86dcf700aa58985e796d37085605b39b26ea4af617ea7b44dd8",
+      "company": "Ethiopian Red Cross Society (ERCS)",
+      "about": "A humanitarian organization that provides emergency relief, health services, and community support across Ethiopia.",
+      "positions": [
+        "Heavy Truck Driver"
+      ],
+      "category": [
+        "Private Sector"
+      ],
+      "deadline": "Dec 25, 2026",
+      "link": "https://erp.redcrosseth.org/job-opening?opening=e0unfn957s",
+      "contact": "",
+      "application_method": "Apply using the link below",
+      "apply_type": "link",
+      "apply_value": "https://erp.redcrosseth.org/job-opening?opening=e0unfn957s",
+      "apply_href": "https://erp.redcrosseth.org/job-opening?opening=e0unfn957s",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/17709436bc10e86dcf700aa58985e796d37085605b39b26ea4af617ea7b44dd8.jpg",
+      "text": "🏷️ NGO / International | Logistics & Supply Chain\n\n🏢 Company: Ethiopian Red Cross Society (ERCS)\n🏬 About: A humanitarian organization that provides emergency relief, health services, and community support across Ethiopia.\n\n💼 Positions:\n1. Heavy Truck Driver\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - TVET Level III in Automotive Technology or Auto Mechanic, or completed 10th/12th grade\n   - 5th grade/Dry Cargo III Heavy Truck Driving License\n   - 5–7 years relevant work experience\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 25, 2026\n\n📝 Application Method: Apply using the link below\n🔗 Link: https://erp.redcrosseth.org/job-opening?opening=e0unfn957s",
+      "posted": "2026-12-17T16:04:12.952287Z"
+    },
     {
       "id": "8a428d6dfec4ab3834f74c1ddcb6d43d8d747ebc970668b0245a175744cb18d4",
       "company": "Dachi Manufacturing PLC",
@@ -7640,29 +7662,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/4cd7eb76f4e1d4464431e2e1d6ab2daa8f9428bb1c2333653fc9e93826026e07.jpg",
       "text": "🏷️ Fresh Graduate | Private Sector\n\n🏢 Company: SAMANU PLC\n🏬 About: A private Ethiopian company engaged in manufacturing.\n\n💼 Positions:\n1. Outbound Officer\n\n2. Production Supervisor\n\n3. Machinist\n\n4. Operator\n\n📅 Deadline: November 6, 2026\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://effoysira.com/samanu-plc-vacancy-fresh-graduates/",
       "posted": "2026-11-03T12:30:55.280120Z"
-    },
-    {
-      "id": "9667800793f9fa1ef7bd9efe616b88695c6f5b7bee3a07bfc18b1f56ca3a64b9",
-      "company": "Family Guidance Association of Ethiopia - FGAE",
-      "about": "A non‑governmental organization dedicated to promoting family health, counseling, and community development across Ethiopia.",
-      "positions": [
-        "Clinical Nurse"
-      ],
-      "category": [
-        "Government",
-        "Healthcare"
-      ],
-      "deadline": "Nov 12, 2026",
-      "link": "https://t.me/ethiojobsofficial/15691",
-      "contact": "",
-      "application_method": "See the original vacancy announcement",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/ethiojobsofficial/15691",
-      "apply_href": "https://t.me/ethiojobsofficial/15691",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/9667800793f9fa1ef7bd9efe616b88695c6f5b7bee3a07bfc18b1f56ca3a64b9.jpg",
-      "text": "🏷️ NGO / International | Healthcare\n\n🏢 Company: Family Guidance Association of Ethiopia - FGAE\n🏬 About: A non‑governmental organization dedicated to promoting family health, counseling, and community development across Ethiopia.\n\n💼 Positions:\n1. Clinical Nurse\n   📍 Location: Adama and Bishoftu\n   🎓 Requirements:\n   - Good communication and interpersonal skills\n   - Knowledge of government, FGAE, and FGAE regulations\n   - Ability to make logical and timely decisions\n   - Counseling skills\n   - Awareness of concepts and strategies of quality care\n   - Pro‑choice attitude\n   - 3–5 years of relevant experience (mid‑level)\n\n📊 Vacancy Count: 2\n💼 Employment Type: Mid Level\n📅 Deadline: Nov 12, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15691",
-      "posted": "2026-11-03T12:30:22.428742Z"
     }
   ]
 }
