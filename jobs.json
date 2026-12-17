@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-17T16:04:26.468321Z",
+  "updated": "2026-12-17T16:04:45.173171Z",
   "jobs": [
+    {
+      "id": "c9f289a378d48595cb3c88141eac95be72e2c1902dec6634356b7b023b153fbb",
+      "company": "Dodai Manufacturing Plc.",
+      "about": "A manufacturing company operating in Ethiopia, producing various industrial goods.",
+      "positions": [
+        "Junior Accountant"
+      ],
+      "category": [
+        "Fresh Graduate"
+      ],
+      "deadline": "Dec 31, 2026",
+      "link": "https://forms.gle/dMrZ5ANCTFPbR3tK8",
+      "contact": "",
+      "application_method": "Apply by filling out the Google Form",
+      "apply_type": "form",
+      "apply_value": "https://forms.gle/dMrZ5ANCTFPbR3tK8",
+      "apply_href": "https://forms.gle/dMrZ5ANCTFPbR3tK8",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/c9f289a378d48595cb3c88141eac95be72e2c1902dec6634356b7b023b153fbb.jpg",
+      "text": "🏷️ Banking & Finance | Private Sector\n\n🏢 Company: Dodai Manufacturing Plc.\n🏬 About: A manufacturing company operating in Ethiopia, producing various industrial goods.\n\n💼 Positions:\n1. Junior Accountant\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Degree in Accounting, Finance, Business Administration, or related field\n   - Fresh graduate or up to 6 months experience in cashiering, accounting, or financial operations (advantageous)\n   - Strong aptitude for math and computer proficiency\n   - Excellent verbal and written communication skills\n   - High level of efficiency, accuracy, and responsibility\n   - Willingness to work on Sundays\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 31, 2026\n\n📝 Application Method: Apply by filling out the Google Form\n🔗 Link: https://forms.gle/dMrZ5ANCTFPbR3tK8",
+      "posted": "2026-12-17T16:04:40.175598Z"
+    },
     {
       "id": "17709436bc10e86dcf700aa58985e796d37085605b39b26ea4af617ea7b44dd8",
       "company": "Ethiopian Red Cross Society (ERCS)",
@@ -7637,31 +7659,6 @@
       "image": null,
       "text": "🏷️ Banking & Finance | Private Sector\n\n🏢 Company: Ahadu Bank S.C\n🏬 About: Ahadu Bank S.C is a private commercial bank operating in Ethiopia, providing a range of banking and financial services.\n\n💼 Positions:\n1. Branch Manager I Batu Branch (Zeway)\n   📍 Location: Batu (Zeway)\n   🎓 Requirements:\n   - Bachelor’s Degree in Banking & Finance, Accounting, Management, Economics, Business Administration or related fields\n\n📅 Deadline: November 11th, 2026\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://elelanajobs.com/2026/11/03/ahadu-bank-s-c-37/",
       "posted": "2026-11-03T13:01:45.413846Z"
-    },
-    {
-      "id": "4cd7eb76f4e1d4464431e2e1d6ab2daa8f9428bb1c2333653fc9e93826026e07",
-      "company": "SAMANU PLC",
-      "about": "A private Ethiopian company engaged in manufacturing.",
-      "positions": [
-        "Outbound Officer",
-        "Production Supervisor",
-        "Machinist",
-        "Operator"
-      ],
-      "category": [
-        "Private Sector"
-      ],
-      "deadline": "November 6, 2026",
-      "link": "https://effoysira.com/samanu-plc-vacancy-fresh-graduates/",
-      "contact": "",
-      "application_method": "Apply via source job page",
-      "apply_type": "link",
-      "apply_value": "https://effoysira.com/samanu-plc-vacancy-fresh-graduates/",
-      "apply_href": "https://effoysira.com/samanu-plc-vacancy-fresh-graduates/",
-      "source_url": "https://effoysira.com/samanu-plc-vacancy-fresh-graduates/",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/4cd7eb76f4e1d4464431e2e1d6ab2daa8f9428bb1c2333653fc9e93826026e07.jpg",
-      "text": "🏷️ Fresh Graduate | Private Sector\n\n🏢 Company: SAMANU PLC\n🏬 About: A private Ethiopian company engaged in manufacturing.\n\n💼 Positions:\n1. Outbound Officer\n\n2. Production Supervisor\n\n3. Machinist\n\n4. Operator\n\n📅 Deadline: November 6, 2026\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://effoysira.com/samanu-plc-vacancy-fresh-graduates/",
-      "posted": "2026-11-03T12:30:55.280120Z"
     }
   ]
 }
