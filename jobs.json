@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-17T15:50:24.056679Z",
+  "updated": "2026-12-17T15:50:50.186775Z",
   "jobs": [
+    {
+      "id": "bb9b96288ecb41fdd22726f5a2b2a8c5a35f0f9c068d8f9569f02e899790494b",
+      "company": "Computer Zone Trading PLC",
+      "about": "Computer Zone Trading PLC is a private company operating in Ethiopia’s technology sector, offering IT products and services.",
+      "positions": [
+        "QA Tester",
+        "IT Technical Support Officer"
+      ],
+      "category": [
+        "Construction & Engineering",
+        "Technology & IT"
+      ],
+      "deadline": "Jan 16, 2027",
+      "link": "",
+      "contact": "playgemsethiopia@gmail.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "playgemsethiopia@gmail.com",
+      "apply_href": "mailto:playgemsethiopia@gmail.com",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/bb9b96288ecb41fdd22726f5a2b2a8c5a35f0f9c068d8f9569f02e899790494b.jpg",
+      "text": "🏷️ Construction & Engineering | Technology & IT\n\n🏢 Company: Computer Zone Trading PLC  \n🏬 About: Computer Zone Trading PLC is a private company operating in Ethiopia’s technology sector, offering IT products and services.  \n\n💼 Positions:  \n1. QA Tester  \n   📍 Location: Addis Ababa (Estimated)  \n   🎓 Requirements:  \n   - Bachelor’s Degree in Computer Science, Information Technology, Software Engineering, Information Systems, or related field  \n   - Minimum 2 years of experience in software testing or quality assurance  \n   - Understanding of SDLC and STLC  \n   - Experience testing web and mobile applications  \n   - Basic knowledge of SQL and database testing  \n   - Familiarity with bug tracking and project management tools such as Jira  \n   - Strong analytical, troubleshooting, and problem‑solving skills  \n   - Good communication and documentation skills  \n   - Manual testing, test case design and execution, functional testing, regression testing, defect tracking and reporting, database testing  \n   - Attention to detail and analytical thinking  \n\n2. IT Technical Support Officer  \n   📍 Location: Addis Ababa (Estimated)  \n   🎓 Requirements:  \n   - Bachelor’s Degree in Computer Science, Information Technology, Software Engineering, Information Systems, or a related field  \n   - Minimum of 2 years of experience in IT Support, Technical Support, System Administration, or a related role  \n   - Knowledge of Windows and Linux operating systems  \n   - Basic understanding of SQL databases and API integrations  \n   - Strong troubleshooting and problem‑solving skills  \n   - Excellent communication and teamwork abilities  \n   - Experience in Sports Betting, iGaming, FinTech, or Payment Systems is an advantage  \n   - Technical troubleshooting, incident management, database and log analysis, payment systems support  \n   - Attention to detail, customer service orientation, time management, ability to work under pressure  \n\n📅 Deadline: Jan 16, 2027  \n📝 Application Method: Send your CV/application via email  \n📞 Contact: playgemsethiopia@gmail.com",
+      "posted": "2026-12-17T15:50:39.087412Z"
+    },
     {
       "id": "4e00f24ff3bf55a0c7304726d9218e6ce668ecd5c79b4f8fbd6eeed6fc8f2b01",
       "company": "Kelem International School (KIS)",
@@ -7625,29 +7649,6 @@
       "image": "https://ethiojobshub.com/wp-content/uploads/2026/02/CCECC-Ethiopian-Branch-Vacancy.jpg",
       "text": "🏷️ Fresh Graduate | Private Sector\n\n🏢 Company: China Civil Engineering Construction Corporation (CCECC)\n🏬 About: A global construction and engineering firm under China Railway Construction Corporation, operating worldwide in civil engineering, industrial parks, real estate, and related services.\n\n💼 Positions:\n1. HR & Admin Assistant\n   📍 Location: Addis Ababa, Ethiopia\n   🎓 Requirements:\n   - Bachelor’s degree or Diploma in Accounting, Management, or Economics\n   - Junior or fresh graduate (0+ years experience)\n   - Ability to speak and communicate in English\n   - Flexible and willing to handle administrative duties\n\n💰 Salary: According to company scale\n📝 Description: Support HR and administrative tasks such as filing, records, and documentation; assist with employee attendance and office coordination; handle correspondence and other duties assigned by management.\n📊 Vacancy Count: 2\n💼 Employment Type: Full-time\n📅 Deadline: November 7, 2026\n📝 Application Method: Submit application letter, CV, and testimonies via EthioJobs\n🔗 Link: https://ethiojobs.net/companies/ccecc-ethiopian-branch/jobs",
       "posted": "2026-11-03T07:49:30.815935Z"
-    },
-    {
-      "id": "33fb7bb44855af3e38c727238dfb4e433af8e417688bcdb2af1b945282b19936",
-      "company": "Medical Teams International",
-      "about": "A non‑governmental organization delivering medical and humanitarian services worldwide.",
-      "positions": [
-        "Communication Intern"
-      ],
-      "category": [
-        "Fresh Graduate",
-        "NGO / International"
-      ],
-      "deadline": "November 6, 2026",
-      "link": "https://ethiojobshub.com/medical-teams-international-job-4/",
-      "contact": "",
-      "application_method": "Apply via source job page",
-      "apply_type": "link",
-      "apply_value": "https://ethiojobshub.com/medical-teams-international-job-4/",
-      "apply_href": "https://ethiojobshub.com/medical-teams-international-job-4/",
-      "source_url": "https://ethiojobshub.com/medical-teams-international-job-4/",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/33fb7bb44855af3e38c727238dfb4e433af8e417688bcdb2af1b945282b19936.jpg",
-      "text": "🏷️ Fresh Graduate | NGO / International\n\n🏢 Company: Medical Teams International\n🏬 About: A non‑governmental organization delivering medical and humanitarian services worldwide.\n\n💼 Positions:\n1. Communication Intern\n   🎓 Requirements:\n   - BA degree in Public Relations and Communication, Media Studies, Journalism, or Communication.\n   - Open to fresh graduates without prior experience.\n\n📅 Deadline: November 6, 2026\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://ethiojobshub.com/medical-teams-international-job-4/",
-      "posted": "2026-11-03T07:49:06.416512Z"
     }
   ]
 }
