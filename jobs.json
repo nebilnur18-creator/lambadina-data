@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-17T15:52:50.465823Z",
+  "updated": "2026-12-17T15:58:23.156961Z",
   "jobs": [
+    {
+      "id": "ea852b2fdd43118e91ccf870e9f7fe6eae3e338a072df42f98d00729f7e8aca5",
+      "company": "New Leaf Medical Complex",
+      "about": "A medical complex providing a range of healthcare services in Ethiopia.",
+      "positions": [
+        "Medical Outreach & Referral Development Officer"
+      ],
+      "category": [
+        "Fresh Graduate",
+        "Healthcare"
+      ],
+      "deadline": "Jan 17, 2027",
+      "link": "",
+      "contact": "hr@newleaffertility.org",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "hr@newleaffertility.org",
+      "apply_href": "mailto:hr@newleaffertility.org",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/ea852b2fdd43118e91ccf870e9f7fe6eae3e338a072df42f98d00729f7e8aca5.jpg",
+      "text": "🏷️ Fresh Graduate | Healthcare\n\n🏢 Company: New Leaf Medical Complex\n🏬 About: A medical complex providing a range of healthcare services in Ethiopia.\n\n💼 Positions:\n1. Medical Outreach & Referral Development Officer\n   📍 Location: Lebu Musica Sefer\n   🎓 Requirements:\n   - Bachelor’s degree or higher in Medicine, Public Health, Health Officer, Health Services Management, or a related healthcare field\n   - Relevant professional licence or registration, if applicable\n   - Experience in healthcare marketing, medical outreach, business development, referral coordination, public health, or clinical practice is an advantage\n   - Strong communication, negotiation, networking, and relationship‑management skills\n   - Ability to work independently and achieve measurable targets\n   - Willingness to conduct frequent field visits and door‑to‑door outreach\n   - Proactive, courageous, energetic, persuasive, and comfortable approaching new facilities\n\n📊 Vacancy Count: 20\n📅 Deadline: Jan 17, 2027\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: hr@newleaffertility.org",
+      "posted": "2026-12-17T15:58:19.357833Z"
+    },
     {
       "id": "0dba513f5334fb2e6b48ea3c0f7a366c21327c9d07d68a14f8f6d64bf58308c6",
       "company": "ICMP ICT SOLUTION PLC",
@@ -7630,29 +7653,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/04f014d3f1aa6dad4f4ab3dd8589469c73102d951288eb0877846006297a28dd.jpg",
       "text": "🏷️ Banking & Finance | Private Sector\n\n🏢 Company: Pagumen Tour and Travel S.C.\n🏬 About: A private tour and travel company providing travel services in Ethiopia.\n\n💼 Positions:\n1. Finance and Investment Manager\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - BA or MA degree in Accounting, Finance, or related fields\n   - 10 years of tangible work experience in finance\n   - At least 5 years of experience as a Finance Manager\n   - 5-8 years of senior-level experience (career level)\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 12, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15672",
       "posted": "2026-11-03T08:13:52.045090Z"
-    },
-    {
-      "id": "ab0b7e97a2e231aeb07b2db4f8b3401d3924565f1098b16008d982b09aca4093",
-      "company": "International Clinical Laboratories ICL",
-      "about": "A private company operating in Ethiopia's clinical laboratory sector, providing diagnostic testing and related services.",
-      "positions": [
-        "Quality Assurance Officer"
-      ],
-      "category": [
-        "Healthcare",
-        "Construction & Engineering"
-      ],
-      "deadline": "Nov 10, 2026",
-      "link": "https://t.me/ethiojobsofficial/15670",
-      "contact": "",
-      "application_method": "See the original vacancy announcement",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/ethiojobsofficial/15670",
-      "apply_href": "https://t.me/ethiojobsofficial/15670",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/ab0b7e97a2e231aeb07b2db4f8b3401d3924565f1098b16008d982b09aca4093.jpg",
-      "text": "🏷️ Healthcare | Private Sector\n\n🏢 Company: International Clinical Laboratories ICL\n🏬 About: A private company operating in Ethiopia's clinical laboratory sector, providing diagnostic testing and related services.\n\n💼 Positions:\n1. Quality Assurance Officer\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - 2-5 years of experience in a technical area\n   - Expert Microsoft Office skills (Excel, Word, PowerPoint, Outlook)\n   - Fluent oral and written English\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 10, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15670",
-      "posted": "2026-11-03T08:13:22.762473Z"
     }
   ]
 }
