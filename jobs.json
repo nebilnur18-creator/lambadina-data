@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-17T15:59:42.791205Z",
+  "updated": "2026-12-17T15:59:58.066549Z",
   "jobs": [
+    {
+      "id": "c88cc8921a5bec2649ff962d03a98b0cac4814f7ae66b11a508e94585ab3815e",
+      "company": "MeQrez Health services",
+      "about": "MeQrez Health Services is a private healthcare provider offering medical services in Ethiopia.",
+      "positions": [
+        "Internal Medicine Medical Specialist"
+      ],
+      "category": [
+        "Healthcare"
+      ],
+      "deadline": "Dec 24, 2026",
+      "link": "",
+      "contact": "hrd@meqrezhealth.com.et",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "hrd@meqrezhealth.com.et",
+      "apply_href": "mailto:hrd@meqrezhealth.com.et",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/c88cc8921a5bec2649ff962d03a98b0cac4814f7ae66b11a508e94585ab3815e.jpg",
+      "text": "🏷️ Healthcare\n\n🏢 Company: MeQrez Health services\n🏬 About: MeQrez Health Services is a private healthcare provider offering medical services in Ethiopia.\n\n💼 Positions:\n1. Internal Medicine Medical Specialist\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Medical Specialty with active license\n   - 1-3 years of experience (Junior Level)\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 24, 2026\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: hrd@meqrezhealth.com.et",
+      "posted": "2026-12-17T15:59:56.057296Z"
+    },
     {
       "id": "541d5b0614090f99a17622dcefee4db167314fd4bc4031bcd03c73e3e85a2976",
       "company": "Ethio Friends Foundation for Refugees",
@@ -7634,29 +7656,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/5fe730da256b9cc820a7af19ab5d73205f1799b3ea0c271754800c41ca444e3c.jpg",
       "text": "🏷️ Fresh Graduate | Private Sector\n\n🏢 Company: Transsion Manufacturing PLC\n🏬 About: A manufacturing company that produces smartphones and related electronic devices in Ethiopia.\n\n💼 Positions:\n1. Social Media Account Specialist\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree in Marketing, Business Administration, Communications, Management, or a related field\n   - 1–2 years of experience in social media management, digital marketing, community operations, or customer service\n   - Practical experience managing Telegram groups, channels, and online communities\n   - Fluent in Amharic with good English communication skills\n   - Strong understanding of the Ethiopian social media environment and customer behavior\n   - Ability to generate leads, engage customers, and support service conversion\n   - Basic knowledge of CRM systems and data reporting\n   - Knowledge of automotive maintenance, vehicle repair, or electric vehicles is an advantage\n   - Strong communication and customer service skills\n\n📍 Location: Addis Ababa\n📝 Description: Responsible for managing Telegram groups and channels, engaging online communities, generating leads, and supporting service conversion for the company’s automotive and electric vehicle initiatives.\n📊 Vacancy Count: 1\n📅 Deadline: Nov 21, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15676",
       "posted": "2026-11-03T10:58:50.808631Z"
-    },
-    {
-      "id": "1e07aa888756b4a284ff8af9aad60aec367761440216805a465c7c6d8b24cd5c",
-      "company": "Nuru International Ethiopia",
-      "about": "A nonprofit organization focused on ending extreme poverty through community‑led development programs in Ethiopia.",
-      "positions": [
-        "Monitoring, Evaluation and Learning Program Officer (Grade C)"
-      ],
-      "category": [
-        "NGO / International",
-        "Technology & IT"
-      ],
-      "deadline": "Nov 15, 2026",
-      "link": "https://t.me/ethiojobsofficial/15668",
-      "contact": "",
-      "application_method": "See the original vacancy announcement",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/ethiojobsofficial/15668",
-      "apply_href": "https://t.me/ethiojobsofficial/15668",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/1e07aa888756b4a284ff8af9aad60aec367761440216805a465c7c6d8b24cd5c.jpg",
-      "text": "🏷️ NGO / International | Education\n\n🏢 Company: Nuru International Ethiopia\n🏬 About: A nonprofit organization focused on ending extreme poverty through community‑led development programs in Ethiopia.\n\n💼 Positions:\n1. Monitoring, Evaluation and Learning Program Officer (Grade C)\n   📍 Location: Arba Minch, South Ethiopia Region\n   🎓 Requirements:\n   - B.A./B.Sc. degree or higher in statistics, mathematics, economics, sociology, monitoring and evaluation, or a related field\n   - Minimum 5 years of hands‑on experience in managing and executing M&E activities, including at least 2 recent years with an international NGO\n   - Oral and written fluency in English and Amharic\n   - Strong computer application skills and experience with mobile data collection tools\n   - Experience designing and implementing monitoring and evaluation systems/plans\n   - Good understanding of the project/program cycle and strong analytical abilities\n   - Excellent communication, facilitation, and writing skills\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 15, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15668",
-      "posted": "2026-11-03T08:42:41.567715Z"
     }
   ]
 }
