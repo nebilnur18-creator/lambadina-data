@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-17T15:59:02.324175Z",
+  "updated": "2026-12-17T15:59:26.349259Z",
   "jobs": [
+    {
+      "id": "f84ab4593e4b08b9c9808eda31994bfe4ca4aef71da4d78660094cef4dc32f78",
+      "company": "Transsion Manufacturing PLC",
+      "about": "A manufacturing subsidiary of Transsion Holdings, producing mobile phones and consumer technology products in Ethiopia.",
+      "positions": [
+        "Graphic Designer – Brand & Marketing Communications"
+      ],
+      "category": [
+        "Private Sector"
+      ],
+      "deadline": "Dec 31, 2026",
+      "link": "",
+      "contact": "transsionmanufacturing@gmail.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "transsionmanufacturing@gmail.com",
+      "apply_href": "mailto:transsionmanufacturing@gmail.com",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/f84ab4593e4b08b9c9808eda31994bfe4ca4aef71da4d78660094cef4dc32f78.jpg",
+      "text": "🏷️ Private Sector | Technology & IT\n\n🏢 Company: Transsion Manufacturing PLC\n🏬 About: A manufacturing subsidiary of Transsion Holdings, producing mobile phones and consumer technology products in Ethiopia.\n\n💼 Positions:\n1. Graphic Designer – Brand & Marketing Communications\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree or diploma in Graphic Design, Visual Communication, Multimedia Design, or related field\n   - Minimum 2–3 years professional graphic design experience, preferably in FMCG, telecommunications, electronics, or consumer technology brands\n   - Proven experience designing BTL materials, retail branding, and marketing communication assets\n   - Strong portfolio showcasing creativity, design quality, and execution of branding projects\n   - Experience with brand guidelines and adapting global creative assets to local markets (advantageous)\n   - Proficiency in relevant design software and technical competencies\n\n📊 Vacancy Count: 2\n📅 Deadline: Dec 31, 2026\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: transsionmanufacturing@gmail.com",
+      "posted": "2026-12-17T15:59:23.860758Z"
+    },
     {
       "id": "169d6f832ae33b0a6061a8590e4fbcf517fe8adcbc2cc4b3ae16772e2725a6ba",
       "company": "Manufacturing Industry Development Institute",
@@ -7634,28 +7656,6 @@
       "image": null,
       "text": "🏷️ Education | Private Sector\n\n🏢 Company: Individual/Private Employer\n🏬 About: A private educational training institution that offers various learning programs.\n\n💼 Positions:\n1. Sales Staff\n   📍 Location: Bela Trading Center\n\n💰 Salary: Commission\n\n📝 Application Method: Call or send your CV to this number\n📞 Contact: 0982748888",
       "posted": "2026-11-03T08:15:33.267316Z"
-    },
-    {
-      "id": "4c43338ee33972df99977c4795629fceb3fc6890d8a2e8335a0dd6c444906afb",
-      "company": "Family Business Center",
-      "about": "Family Business Center is a private company operating in the business services sector in Ethiopia.",
-      "positions": [
-        "Junior Accountant"
-      ],
-      "category": [
-        "Private Sector"
-      ],
-      "deadline": "",
-      "link": "",
-      "contact": "Henoknigus82@gmail.com",
-      "application_method": "Send your CV/application via email",
-      "apply_type": "email",
-      "apply_value": "Henoknigus82@gmail.com",
-      "apply_href": "mailto:Henoknigus82@gmail.com",
-      "source_url": "",
-      "image": null,
-      "text": "🏷️ Private Sector\n\n🏢 Company: Family Business Center\n🏬 About: Family Business Center is a private company operating in the business services sector in Ethiopia.\n\n💼 Positions:\n1. Junior Accountant\n   📍 Location: Piassa, Addis Ababa\n   🎓 Requirements:\n   - Degree in Accounting or a related field.\n   - Minimum 1 year of relevant work experience.\n   - Strong computer and accounting knowledge.\n   - Proficiency in Microsoft Excel and Word.\n   - Ability to record and monitor income and expense accounts.\n   - Capability to prepare financial reports and organize accounting documents.\n   - Reliable, detail‑oriented, and able to work well in a team.\n\n💰 Salary: Negotiable\n📝 Description: The company is seeking a Junior Accountant to manage accounting records, prepare financial reports, and support the finance team with accurate bookkeeping and document organization.\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: Henoknigus82@gmail.com",
-      "posted": "2026-11-03T08:15:02.379967Z"
     }
   ]
 }
