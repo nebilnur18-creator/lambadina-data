@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-17T15:52:07.831406Z",
+  "updated": "2026-12-17T15:52:21.960240Z",
   "jobs": [
+    {
+      "id": "1cfaf40b4f6d1b3666b26f48c9700c7cc50f39fc490d86a68b133abf2fed23af",
+      "company": "AYANTU COFFEE",
+      "about": "A coffee company operating in Ethiopia, involved in coffee production and related business.",
+      "positions": [
+        "Tax & Customs Expert"
+      ],
+      "category": [
+        "Logistics & Supply Chain"
+      ],
+      "deadline": "Jan 15, 2027",
+      "link": "",
+      "contact": "yolkstation@naver.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "yolkstation@naver.com",
+      "apply_href": "mailto:yolkstation@naver.com",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/1cfaf40b4f6d1b3666b26f48c9700c7cc50f39fc490d86a68b133abf2fed23af.jpg",
+      "text": "🏷️ Banking & Finance | Private Sector\n\n🏢 Company: AYANTU COFFEE\n🏬 About: A coffee company operating in Ethiopia, involved in coffee production and related business.\n\n💼 Positions:\n1. Tax & Customs Expert\n   📍 Location: Bole\n   🎓 Requirements:\n   - Bachelor’s degree in Accounting, Finance, Taxation, Economics, Business Administration, or a related field\n   - Minimum of 5 years of relevant professional experience in taxation, customs administration, or import/export operations\n   - Previous employment or substantial hands‑on experience with the Ethiopian Customs Commission or Customs Offices\n   - Proven experience handling Franco Valuta import procedures and customs clearance\n   - Strong knowledge of Ethiopian customs regulations, import duties, VAT, tax assessments, and tariff classifications\n   - Practical experience advising companies on importation requirements and documentation\n   - Professional certifications or additional training in taxation, customs administration, or international trade are an advantage\n   - Required Skills & Competencies: Excellent ...\n\n📊 Vacancy Count: 1\n📅 Deadline: Jan 15, 2027\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: yolkstation@naver.com",
+      "posted": "2026-12-17T15:52:19.355496Z"
+    },
     {
       "id": "a63ba34287a7eba2ea21782f8ce822cd818e7f322d2edf1c4fe45dc4a1d26d0c",
       "company": "Top Beverages Industries Trading",
@@ -7631,28 +7653,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/123522484801a83b41e570f8d2610fcf1999497c50d548636e585b75f0ac6c06.jpg",
       "text": "🏷️ Banking & Finance | Technology & IT\n\n🏢 Company: EthSwitch\n🏬 About: EthSwitch is Ethiopia’s national payment switch owned by banks and financial institutions, providing interoperability, a national payment gateway, and clearing & settlement services.\n\n💼 Positions:\n1. Graphics Designer\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - BSc in Graphics Design or related field\n   - Minimum 2 years relevant work experience\n   - Definite one‑year contract\n\n2. Cleaner / Messenger I\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Completion of elementary school\n   - Definite one‑year contract\n\n3. Senior Sales Supervisor\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree in Business Administration, Management, Marketing or related field (Master’s degree advantageous)\n   - Minimum 5 years sales or field operations experience, including at least 2 years in a supervisory role\n   - Experience managing a large, geographically distributed team preferred\n   - Experience in payments, banking, fintech, or telecom is an advantage\n   - Definite one‑year contract\n\n📝 Description: EthSwitch is the national switch owned by all banks (private and public) operating in Ethiopia, the National Bank of Ethiopia, MFIs, PIIs, and PSOs. It creates interoperability between financial institutions, implements a domestic payment scheme, provides a national payment gateway, and serves as the central hub for clearing, settlement, and shared platform services.\n\n📅 Deadline: November 6, 2026\n\n📝 Application Method: Apply by contacting via Telegram\n📞 Contact: @share",
       "posted": "2026-11-03T07:52:20.836747Z"
-    },
-    {
-      "id": "2699a0bab5a3fb91981cf978c08bdee50fb64de4feaf41758a07ed5708edf16c",
-      "company": "Stride International Daycare & Preschool",
-      "about": "A private early childhood education provider offering daycare and preschool services.",
-      "positions": [
-        "Early Years Teacher"
-      ],
-      "category": [
-        "Education"
-      ],
-      "deadline": "October 31 – November 1",
-      "link": "",
-      "contact": "@Giftekeye",
-      "application_method": "Apply by contacting via Telegram",
-      "apply_type": "telegram",
-      "apply_value": "@Giftekeye",
-      "apply_href": "https://t.me/Giftekeye",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/2699a0bab5a3fb91981cf978c08bdee50fb64de4feaf41758a07ed5708edf16c.jpg",
-      "text": "🏷️ Education | Private Sector\n\n🏢 Company: Stride International Daycare & Preschool\n🏬 About: A private early childhood education provider offering daycare and preschool services.\n\n💼 Positions:\n1. Early Years Teacher\n   🎓 Requirements:\n   - Minimum 1 year of experience in KG Preparatory or Early Years teaching.\n   - Excellent English communication skills (mandatory).\n   - Child‑friendly, patient, caring, and enthusiastic.\n\n📅 Deadline: October 31 – November 1\n\n📝 Application Method: Apply by contacting via Telegram\n📞 Contact: @Giftekeye",
-      "posted": "2026-11-03T07:51:19.083688Z"
     }
   ]
 }
