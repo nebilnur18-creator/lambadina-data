@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-17T16:04:57.239018Z",
+  "updated": "2026-12-17T16:05:28.102348Z",
   "jobs": [
+    {
+      "id": "5f858f55247aef88730679ab5c3c3f63e7bf62ee024525c0731e6b069820c3f1",
+      "company": "KADISCO General Hospital",
+      "about": "KADISCO General Hospital is a private healthcare facility in Addis Ababa providing a wide range of medical services.",
+      "positions": [
+        "NICU Head Nurse"
+      ],
+      "category": [
+        "Healthcare"
+      ],
+      "deadline": "Jan 01, 2027",
+      "link": "",
+      "contact": "hr@kadiscohospital.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "hr@kadiscohospital.com",
+      "apply_href": "mailto:hr@kadiscohospital.com",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/5f858f55247aef88730679ab5c3c3f63e7bf62ee024525c0731e6b069820c3f1.jpg",
+      "text": "🏷️ Healthcare | Private Sector\n\n🏢 Company: KADISCO General Hospital\n🏬 About: KADISCO General Hospital is a private healthcare facility in Addis Ababa providing a wide range of medical services.\n\n💼 Positions:\n1. NICU Head Nurse\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - BSc Degree in Nursing; MSc in Neonatal Nursing, Pediatrics, or related field is an advantage\n   - Valid professional nursing license\n   - Minimum of five (5) years of relevant clinical nursing experience, preferably in a NICU setting\n   - At least two (2) years of supervisory or nursing leadership experience\n   - Knowledge of neonatal intensive care practices and emergency neonatal management\n   - Strong leadership, communication, teamwork, and decision‑making skills\n\n📊 Vacancy Count: 1\n📅 Deadline: Jan 01, 2027\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: hr@kadiscohospital.com",
+      "posted": "2026-12-17T16:05:23.692621Z"
+    },
     {
       "id": "bb93ca2193132fa15d4194a6934e87a734f2a22b0528516bc6bfdcb6220b452a",
       "company": "Dodai Manufacturing Plc",
@@ -7636,29 +7658,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/905382c0e20e6e6bc92186330499b399b6a6b38a0e87aa4d0471c6597702c2a7.jpg",
       "text": "🏷️ Scholarship\n\n🎓 Title: Excellence Scholarship & Opportunity Programme (ESOP) 2027  \n🏫 Organizer: ETH Zurich  \n📖 About: Fully funded master’s scholarship for top 10% bachelor graduates to study at ETH Zurich.  \n🎁 Benefits:  \n- CHF 13,500 per semester for living & study costs  \n- Full tuition fee waiver  \n- Dedicated mentorship & ETH Foundation network  \n- Support for entire master’s duration (3‑4 semesters)  \n- Approx. 60 scholarships awarded annually  \n✅ Eligibility:  \n- From any country  \n- Bachelor’s degree in top 10% (grade A)  \n- Admission to an eligible ETH Zurich master programme  \n- No prior master’s degree  \n- Not currently enrolled in an ETH master programme  \n🌍 Location: Zurich, Switzerland  \n💰 Funding: fully funded  \n⏳ Duration: 3–4 semesters  \n📅 Deadline: Nov 30, 2026\n\n📝 Application Method: Call this number to apply\n📞 Contact: +41446322023/+41446322088",
       "posted": "2026-11-03T13:03:21.773864Z"
-    },
-    {
-      "id": "b3011f9df850732a3b331e931ae22fb963d789a5bd075bb9de8419e2feb4789a",
-      "company": "Cheers Healthy Living",
-      "about": "A private company operating in the health and wellness sector, offering water and related products.",
-      "positions": [
-        "Junior Sales Specialist",
-        "Delivery"
-      ],
-      "category": [
-        "Private Sector"
-      ],
-      "deadline": "28/2019",
-      "link": "",
-      "contact": "info@cheers-water.com",
-      "application_method": "Send your CV/application via email",
-      "apply_type": "email",
-      "apply_value": "info@cheers-water.com",
-      "apply_href": "mailto:info@cheers-water.com",
-      "source_url": "",
-      "image": null,
-      "text": "🏷️ Private Sector | Logistics & Supply Chain\n\n🏢 Company: Cheers Healthy Living\n🏬 About: A private company operating in the health and wellness sector, offering water and related products.\n\n💼 Positions:\n1. Junior Sales Specialist\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - 12th grade education\n   - At least one year of home-to-home sales experience\n   - Quantity: 6\n\n2. Delivery\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - 12th grade education\n   - No prior experience required (reading and writing skills)\n   - Quantity: 1\n\n📍 Location: Addis Ababa\n💰 Salary: Based on company scale\n📝 Description: The company is looking for motivated individuals to join their sales and delivery teams. Positions are permanent and based on company scale.\n📊 Vacancy Count: 7\n💼 Employment Type: Permanent\n📅 Deadline: 28/2019\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: info@cheers-water.com",
-      "posted": "2026-11-03T13:02:04.866851Z"
     }
   ]
 }
