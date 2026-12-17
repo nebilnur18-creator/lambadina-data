@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-17T16:03:24.800587Z",
+  "updated": "2026-12-17T16:03:44.942313Z",
   "jobs": [
+    {
+      "id": "8a428d6dfec4ab3834f74c1ddcb6d43d8d747ebc970668b0245a175744cb18d4",
+      "company": "Dachi Manufacturing PLC",
+      "about": "A manufacturing company operating in Ethiopia's food production sector.",
+      "positions": [
+        "Quality Assurance Lead",
+        "Quality Inspector",
+        "Microbiologist"
+      ],
+      "category": [
+        "Construction & Engineering"
+      ],
+      "deadline": "Jan 17, 2027",
+      "link": "https://forms.gle/UQQ3paArXuEjXzrL8",
+      "contact": "",
+      "application_method": "Apply by filling out the Google Form",
+      "apply_type": "form",
+      "apply_value": "https://forms.gle/UQQ3paArXuEjXzrL8",
+      "apply_href": "https://forms.gle/UQQ3paArXuEjXzrL8",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/8a428d6dfec4ab3834f74c1ddcb6d43d8d747ebc970668b0245a175744cb18d4.jpg",
+      "text": "🏷️ Construction & Engineering\n\n🏢 Company: Dachi Manufacturing PLC  \n🏬 About: A manufacturing company operating in Ethiopia's food production sector.  \n\n💼 Positions:  \n1. Quality Assurance Lead  \n   📍 Location: Sheger City, Furi Industry Area (Estimated)  \n   🎓 Requirements:  \n   - BSc degree in Food Science and Technology, Food Process Engineering, Food Science and Nutrition, Chemistry, or related fields  \n   - 1–2 years of relevant experience, preferably in the food manufacturing industry  \n   - At least 1 year of supervisory experience  \n\n2. Quality Inspector  \n   📍 Location: Sheger City, Furi Industry Area (Estimated)  \n   🎓 Requirements:  \n   - BSc degree in Food Science and Technology, Food Process Engineering, Food Science and Nutrition, Chemistry, or related fields  \n   - At least 1–2 years of relevant experience, preferably within the food manufacturing industry  \n\n3. Microbiologist  \n   📍 Location: Sheger City, Furi Industry Area (Estimated)  \n   🎓 Requirements:  \n   - BSc degree in Microbiology, Food Microbiology, Applied Biology, Biotechnology, or related fields  \n   - No prior experience (fresh graduate)  \n\n📅 Deadline: Jan 17, 2027  \n📝 Application Method: Apply by filling out the Google Form  \n🔗 Link: https://forms.gle/UQQ3paArXuEjXzrL8",
+      "posted": "2026-12-17T16:03:39.846258Z"
+    },
     {
       "id": "0a30fde14861dcd776bc2593fabb730334235c60cd1d10ddea5c28611735d54e",
       "company": "Alazar Mamo Construction Company",
@@ -7639,30 +7663,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/9667800793f9fa1ef7bd9efe616b88695c6f5b7bee3a07bfc18b1f56ca3a64b9.jpg",
       "text": "🏷️ NGO / International | Healthcare\n\n🏢 Company: Family Guidance Association of Ethiopia - FGAE\n🏬 About: A non‑governmental organization dedicated to promoting family health, counseling, and community development across Ethiopia.\n\n💼 Positions:\n1. Clinical Nurse\n   📍 Location: Adama and Bishoftu\n   🎓 Requirements:\n   - Good communication and interpersonal skills\n   - Knowledge of government, FGAE, and FGAE regulations\n   - Ability to make logical and timely decisions\n   - Counseling skills\n   - Awareness of concepts and strategies of quality care\n   - Pro‑choice attitude\n   - 3–5 years of relevant experience (mid‑level)\n\n📊 Vacancy Count: 2\n💼 Employment Type: Mid Level\n📅 Deadline: Nov 12, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15691",
       "posted": "2026-11-03T12:30:22.428742Z"
-    },
-    {
-      "id": "082eb56e035815d6afbdde4694c72239e81d26ac1c163a7d5c7340e81883961f",
-      "company": "China Civil Engineering Construction Corporation (CCECC)",
-      "about": "A Chinese state-owned enterprise specializing in civil engineering and construction, operating an Ethiopian branch for local projects.",
-      "positions": [
-        "HR and Admin Assistant",
-        "Junior Architectural Designer"
-      ],
-      "category": [
-        "Fresh Graduate",
-        "Construction & Engineering"
-      ],
-      "deadline": "November 27, 2026",
-      "link": "https://effoysira.com/ccecc-ethiopian-branch-vacancy/",
-      "contact": "",
-      "application_method": "Apply via source job page",
-      "apply_type": "link",
-      "apply_value": "https://effoysira.com/ccecc-ethiopian-branch-vacancy/",
-      "apply_href": "https://effoysira.com/ccecc-ethiopian-branch-vacancy/",
-      "source_url": "https://effoysira.com/ccecc-ethiopian-branch-vacancy/",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/082eb56e035815d6afbdde4694c72239e81d26ac1c163a7d5c7340e81883961f.jpg",
-      "text": "🏷️ Construction & Engineering | Private Sector\n\n🏢 Company: China Civil Engineering Construction Corporation (CCECC)\n🏬 About: A Chinese state-owned enterprise specializing in civil engineering and construction, operating an Ethiopian branch for local projects.\n\n💼 Positions:\n1. HR and Admin Assistant\n   🎓 Requirements:\n   - Bachelor’s degree (or Diploma) in Accounting, Management, or Economics\n   - Junior or fresh graduates are encouraged to apply\n\n2. Junior Architectural Designer\n   🎓 Requirements:\n   - Bachelor’s degree or higher in Architecture or a related discipline\n   - 0–5 years of relevant experience; strong fresh graduates are welcome\n\n📝 Description: CCECC is recruiting candidates to join its Ethiopian Branch Projects.\n\n📅 Deadline: November 27, 2026\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://effoysira.com/ccecc-ethiopian-branch-vacancy/",
-      "posted": "2026-11-03T12:00:59.552090Z"
     }
   ]
 }
