@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-17T15:59:26.349259Z",
+  "updated": "2026-12-17T15:59:42.791205Z",
   "jobs": [
+    {
+      "id": "541d5b0614090f99a17622dcefee4db167314fd4bc4031bcd03c73e3e85a2976",
+      "company": "Ethio Friends Foundation for Refugees",
+      "about": "An Ethiopian non‑governmental organization dedicated to supporting refugees and displaced communities through humanitarian programs.",
+      "positions": [
+        "Media and Communications Officer"
+      ],
+      "category": [
+        "NGO / International",
+        "Technology & IT"
+      ],
+      "deadline": "Dec 24, 2026",
+      "link": "",
+      "contact": "ethiofriendsfoundation@gmail.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "ethiofriendsfoundation@gmail.com",
+      "apply_href": "mailto:ethiofriendsfoundation@gmail.com",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/541d5b0614090f99a17622dcefee4db167314fd4bc4031bcd03c73e3e85a2976.jpg",
+      "text": "🏷️ NGO / International | Executive\n\n🏢 Company: Ethio Friends Foundation for Refugees\n🏬 About: An Ethiopian non‑governmental organization dedicated to supporting refugees and displaced communities through humanitarian programs.\n\n💼 Positions:\n1. Media and Communications Officer\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree in Journalism, Mass Communication, Media Studies, Film Production, Multimedia, Digital Communications, or a related field.\n   - At least 3 years of professional experience in media production, photography, videography, digital communications, or social media management.\n   - Demonstrated experience in professional photography and video production.\n   - Proven experience managing organizational or institutional social media accounts.\n   - Experience producing documentaries, promotional videos, interviews, and digital storytelling content.\n   - Experience working with NGOs, humanitarian organizations, development programmes, or community‑based organizations.\n\n📍 Location: Addis Ababa\n📅 Deadline: Dec 24, 2026\n📊 Vacancy Count: 1\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: ethiofriendsfoundation@gmail.com",
+      "posted": "2026-12-17T15:59:40.457446Z"
+    },
     {
       "id": "f84ab4593e4b08b9c9808eda31994bfe4ca4aef71da4d78660094cef4dc32f78",
       "company": "Transsion Manufacturing PLC",
@@ -7634,28 +7657,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/1e07aa888756b4a284ff8af9aad60aec367761440216805a465c7c6d8b24cd5c.jpg",
       "text": "🏷️ NGO / International | Education\n\n🏢 Company: Nuru International Ethiopia\n🏬 About: A nonprofit organization focused on ending extreme poverty through community‑led development programs in Ethiopia.\n\n💼 Positions:\n1. Monitoring, Evaluation and Learning Program Officer (Grade C)\n   📍 Location: Arba Minch, South Ethiopia Region\n   🎓 Requirements:\n   - B.A./B.Sc. degree or higher in statistics, mathematics, economics, sociology, monitoring and evaluation, or a related field\n   - Minimum 5 years of hands‑on experience in managing and executing M&E activities, including at least 2 recent years with an international NGO\n   - Oral and written fluency in English and Amharic\n   - Strong computer application skills and experience with mobile data collection tools\n   - Experience designing and implementing monitoring and evaluation systems/plans\n   - Good understanding of the project/program cycle and strong analytical abilities\n   - Excellent communication, facilitation, and writing skills\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 15, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15668",
       "posted": "2026-11-03T08:42:41.567715Z"
-    },
-    {
-      "id": "9143ba1bfa65bc67e5f04c4ddf44b3d16b89647fc9407c5980db88891f1de070",
-      "company": "Individual/Private Employer",
-      "about": "A private educational training institution that offers various learning programs.",
-      "positions": [
-        "Sales Staff"
-      ],
-      "category": [
-        "Private Sector"
-      ],
-      "deadline": "",
-      "link": "",
-      "contact": "0982748888",
-      "application_method": "Call or send your CV to this number",
-      "apply_type": "phone",
-      "apply_value": "0982748888",
-      "apply_href": "tel:0982748888",
-      "source_url": "",
-      "image": null,
-      "text": "🏷️ Education | Private Sector\n\n🏢 Company: Individual/Private Employer\n🏬 About: A private educational training institution that offers various learning programs.\n\n💼 Positions:\n1. Sales Staff\n   📍 Location: Bela Trading Center\n\n💰 Salary: Commission\n\n📝 Application Method: Call or send your CV to this number\n📞 Contact: 0982748888",
-      "posted": "2026-11-03T08:15:33.267316Z"
     }
   ]
 }
