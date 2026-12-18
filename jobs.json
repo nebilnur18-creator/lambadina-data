@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-18T07:05:41.338423Z",
+  "updated": "2026-12-18T07:06:07.525817Z",
   "jobs": [
+    {
+      "id": "6e4a2493d74fa4e22ea5e37328ced30fdfb31281946ab2b7979bfeb7d9b8b827",
+      "company": "Precise Consult International PLC",
+      "about": "A consulting firm offering advisory services in finance, economics, and agricultural development.",
+      "positions": [
+        "Program Manager"
+      ],
+      "category": [
+        "Executive"
+      ],
+      "deadline": "Dec 28, 2026",
+      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_590006",
+      "contact": "",
+      "application_method": "Open the vacancy on the job site",
+      "apply_type": "bot_link",
+      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_590006",
+      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_590006",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/6e4a2493d74fa4e22ea5e37328ced30fdfb31281946ab2b7979bfeb7d9b8b827.jpg",
+      "text": "🏷️ Executive | NGO / International\n\n🏢 Company: Precise Consult International PLC\n🏬 About: A consulting firm offering advisory services in finance, economics, and agricultural development.\n\n💼 Positions:\n1. Program Manager\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Master’s degree in Business Administration, Finance, Economics, or a related field\n   - At least 10 years of relevant experience, including 5 years leading donor‑funded or investment programs in agriculture or finance\n   - Demonstrated experience managing transactions and closing commercial deals with buyers, suppliers, and lenders\n   - Proven experience managing complex, multi‑partner budgets exceeding USD 10 million\n   - Strong understanding of agricultural value chains, financial systems, investment programs, and market‑based development approaches\n   - Experience leading large donor‑funded programs, negotiating commercial terms, and managing risk with partners in Ethiopia and East Africa\n\n📊 Vacancy Count: 1\n💼 Employment Type: Executive\n📅 Deadline: Dec 28, 2026\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_590006",
+      "posted": "2026-12-18T07:06:05.442773Z"
+    },
     {
       "id": "8c804bb530a88c787ed490a956b52ac22fca198f302fde52e54e425b6550aa63",
       "company": "Ghion Gas PLC",
@@ -7666,28 +7688,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/579ee0fc58bfa82b3f96f42c919677bce051ecdd97f71ae2991555101dc0dc74.jpg",
       "text": "🏷️ Construction & Engineering\n\n🏢 Company: Ethiopian Construction Works Corporation (ECWC)\n🏬 About: A state-owned enterprise in Ethiopia that delivers construction services for infrastructure projects, including roads and buildings.\n\n💼 Positions:\n1. Senior Material Engineer\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - MSc and BSc degree in Material Engineering, Highway Engineering, or a related field\n   - 2–4 years of work experience in material engineering on asphalt road projects\n   - Demonstrated experience in pavement structure design\n   - Strong knowledge of asphalt mix design, soil mechanics, and material testing methods\n   - Familiarity with relevant software (e.g., pavement design software, AutoCAD)\n   - Strong analytical, reporting, and communication skills\n   - Registered/licensed engineer (if applicable) is advantageous\n   - Only work experience gained after the required educational qualification will be considered\n   - Relevant work experience must show payment of government tax\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 12, 2026\n📍 Location: Addis Ababa\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15780",
       "posted": "2026-11-05T13:12:54.015040Z"
-    },
-    {
-      "id": "6da1f45aae1c617e16dd00d333b26ce473b3ab074f50047f314e122877a5f1bf",
-      "company": "Ethiopian Construction Works Corporation (ECWC)",
-      "about": "A state-owned enterprise in Ethiopia that undertakes construction projects, including infrastructure and building works.",
-      "positions": [
-        "Senior Design/BIM Highway Engineer"
-      ],
-      "category": [
-        "Construction & Engineering"
-      ],
-      "deadline": "Dec 05, 2026",
-      "link": "https://t.me/ethiojobsofficial/15779",
-      "contact": "",
-      "application_method": "See the original vacancy announcement",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/ethiojobsofficial/15779",
-      "apply_href": "https://t.me/ethiojobsofficial/15779",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/6da1f45aae1c617e16dd00d333b26ce473b3ab074f50047f314e122877a5f1bf.jpg",
-      "text": "🏷️ Construction & Engineering\n\n🏢 Company: Ethiopian Construction Works Corporation (ECWC)\n🏬 About: A state-owned enterprise in Ethiopia that undertakes construction projects, including infrastructure and building works.\n\n💼 Positions:\n1. Senior Design/BIM Highway Engineer\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - MSc and BSc degree in Civil Engineering, Highway Engineering, or a related field\n   - 0-2 years of work experience in highway/road geometric design\n   - Direct experience producing BIM-based road corridor models (not only 2D CAD)\n   - Advanced proficiency in AutoCAD, Civil 3D, and InfraWorks\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 05, 2026\n📝 Description: Responsible for highway design and creating BIM-based road corridor models using advanced CAD and BIM software.\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15779",
-      "posted": "2026-11-05T13:12:33.079499Z"
     }
   ]
 }
