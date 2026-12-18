@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-18T04:46:18.780215Z",
+  "updated": "2026-12-18T04:46:41.924345Z",
   "jobs": [
+    {
+      "id": "494e21726447134ad411c3a548622a802711859f6a6b8e2d8d589a455932cbec",
+      "company": "Mnave Industrial PLC",
+      "about": "A manufacturing company in Ethiopia that produces animal feed and related products.",
+      "positions": [
+        "Senior Sales Account Executive",
+        "Sales Officer, Animal Feed Premix"
+      ],
+      "category": [
+        "Technology & IT"
+      ],
+      "deadline": "Jan 07, 2027",
+      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_590013",
+      "contact": "",
+      "application_method": "Apply via source job page",
+      "apply_type": "bot_link",
+      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_590013",
+      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_590013",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/494e21726447134ad411c3a548622a802711859f6a6b8e2d8d589a455932cbec.jpg",
+      "text": "🏷️ Private Sector\n\n🏢 Company: Mnave Industrial PLC\n🏬 About: A manufacturing company in Ethiopia that produces animal feed and related products.\n\n💼 Positions:\n1. Senior Sales Account Executive\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree in Marketing, Business, Agricultural Economics, Animal Science, Food Science or a related field\n   - Minimum 5 years experience selling flour, food products, animal feed or farm inputs\n   - At least 2 years leading a sales team or managing key accounts\n   - Existing contacts with distributors, wholesalers, supermarkets, food processors or feed mills\n   - Proven record of meeting sales targets\n   - Proficient in sales plans and reports using Excel\n   - Good command of Amharic and English (Afaan Oromo is an advantage)\n   - Willingness to travel, including to Bahir Dar\n   - Driving licence is an advantage\n\n2. Sales Officer, Animal Feed Premix\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Degree or diploma in Animal Science, Animal Production, Veterinary Science, Agriculture\n\n📍 Location: Addis Ababa\n📅 Deadline: Jan 07, 2027\n\n📝 Application Method: Apply via source job page\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_590013",
+      "posted": "2026-12-18T04:46:35.355790Z"
+    },
     {
       "id": "3d26892dff133ebda3ac7df3e0ac6814b1f44b4d65ed2a62769a149f3a4bebd3",
       "company": "Huawei Technologies Ethiopia PLC",
@@ -7642,28 +7665,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/508248f5d688da46f35c3d0d22b758556f70f711326aa66b1438a2a4f208fb87.jpg",
       "text": "🏷️ Training & Mentorship\n\n🎓 Title: Free Leather Skills Training for Youth  \n🏫 Organizer: Youth and Cultural Development Foundation (YCDF)  \n📖 About: Free 47‑day program in Addis Ababa teaching life‑skills, entrepreneurship and hands‑on leather making to help youth start their own businesses.  \n🎁 Benefits:\n- Life skills & entrepreneurship training\n- Hands‑on leather production & sewing practice\n- Certificate of Competence (CoC) assessment\n- Group formation & support for self‑employment\n- Possible access to sewing machines & startup aid  \n✅ Eligibility:\n- Age 18–35\n- Resident of Nefas Silk‑Lafto Sub‑City with proof\n- Interested in leather production & own business\n- Able to attend training & practical sessions  \n🌍 Location: Addis Ababa, Ethiopia  \n💰 Funding: Free  \n⏳ Duration: 47 days (3 days/week)  \n📅 Deadline: Nov 10, 2026\n\n📝 Application Method: Apply by filling out the Google Form\n🔗 Link: https://forms.gle/ME5ZK6mqRHKcfwFq8",
       "posted": "2026-11-05T12:32:54.055527Z"
-    },
-    {
-      "id": "55ba1f799f1d8742efa31cb1fa1210ff4bf6d1b83e4d76456806b2de7bef13e2",
-      "company": "HH Consulting Architects Engineering PLC",
-      "about": "A private consulting firm providing architectural and engineering services in Ethiopia.",
-      "positions": [
-        "Electrical Engineer"
-      ],
-      "category": [
-        "Construction & Engineering"
-      ],
-      "deadline": "Dec 05, 2026",
-      "link": "https://t.me/ethiojobsofficial/15764",
-      "contact": "",
-      "application_method": "See the original vacancy announcement",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/ethiojobsofficial/15764",
-      "apply_href": "https://t.me/ethiojobsofficial/15764",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/55ba1f799f1d8742efa31cb1fa1210ff4bf6d1b83e4d76456806b2de7bef13e2.jpg",
-      "text": "🏷️ Construction & Engineering\n\n🏢 Company: HH Consulting Architects Engineering PLC\n🏬 About: A private consulting firm providing architectural and engineering services in Ethiopia.\n\n💼 Positions:\n1. Electrical Engineer\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Electrical Engineering degree (minimum 1 year of study)\n   - 1-3 years of relevant experience (Junior level)\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 05, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15764",
-      "posted": "2026-11-05T12:27:29.942104Z"
     }
   ]
 }
