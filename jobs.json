@@ -1,6 +1,47 @@
 {
-  "updated": "2026-12-18T04:55:58.068763Z",
+  "updated": "2026-12-18T04:56:12.482156Z",
   "jobs": [
+    {
+      "id": "1dc413d32f3b8d4529e726d8f285a280600d74d341dcfeb3b1705392ddc40baf",
+      "type": "opportunity",
+      "company": "Talent Firm, Mercy Corps, SNV",
+      "positions": [
+        "Free Virtual Job Fair – 600+ Openings"
+      ],
+      "title": "Free Virtual Job Fair – 600+ Openings",
+      "organizer": "Talent Firm, Mercy Corps, SNV",
+      "about": "Online job fair connecting job seekers with 600+ employers across call center, sales, tech, creative roles.",
+      "category": [
+        "Opportunity"
+      ],
+      "benefits": [
+        "Explore 600+ job openings",
+        "AI‑matched employer recommendations",
+        "Direct chat with recruiters",
+        "Book and attend virtual interviews",
+        "Create profile to showcase CV"
+      ],
+      "eligibility": [
+        "Jobseekers looking for employment",
+        "Interest in call center, sales, customer service, marketing, creative, tech",
+        "Ready to upload CV and create profile"
+      ],
+      "location": "Online",
+      "funding": "Free",
+      "duration": "1 day (Dec 18, 2026)",
+      "deadline": "",
+      "application_method": "Send your application via email",
+      "link": "",
+      "contact": "customersupport@vfairs.com",
+      "apply_type": "email",
+      "apply_value": "customersupport@vfairs.com",
+      "apply_href": "mailto:customersupport@vfairs.com",
+      "source_url": "https://thetalentfirm.vfairs.com/en/registration-form",
+      "telegram_post": "https://t.me/opportunity_alerts/3180",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/1dc413d32f3b8d4529e726d8f285a280600d74d341dcfeb3b1705392ddc40baf.jpg",
+      "text": "🏷️ Other Opportunity\n\n🎓 Title: Free Virtual Job Fair – 600+ Openings\n🏫 Organizer: Talent Firm, Mercy Corps, SNV\n📖 About: Online job fair connecting job seekers with 600+ employers across call center, sales, tech, creative roles.\n🎁 Benefits:\n- Explore 600+ job openings\n- AI‑matched employer recommendations\n- Direct chat with recruiters\n- Book and attend virtual interviews\n- Create profile to showcase CV\n✅ Eligibility:\n- Jobseekers looking for employment\n- Interest in call center, sales, customer service, marketing, creative, tech\n- Ready to upload CV and create profile\n🌍 Location: Online\n💰 Funding: Free\n⏳ Duration: 1 day (Dec 18, 2026)\n\n📝 Application Method: Send your application via email\n📞 Contact: customersupport@vfairs.com",
+      "posted": "2026-12-18T04:56:08.515629Z"
+    },
     {
       "id": "bff3cd8f0ecba532d57f0dc390d6988e127f3b940024940f6a8f07097747ee0a",
       "type": "opportunity",
@@ -7585,28 +7626,6 @@
       "image": null,
       "text": "🏷️ Executive | Private Sector\n\n🏢 Company: EFBE Trading plc\n🏬 About: EFBE Trading plc is a private trading company operating in Ethiopia, engaged in the import and distribution of various goods.\n\n💼 Positions:\n1. Senior Accountant & HR Officer\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree in Accounting and Finance, Management, Economics or a related field\n   - Professional accounting certification (e.g., ACCA, CPA) is an advantage\n   - 4–6 years of relevant accounting experience, preferably in manufacturing\n   - Experience in inventory accounting, cost accounting, and financial reporting\n   - Knowledge of Ethiopian tax laws and financial reporting requirements\n   - Strong analytical and numerical skills\n   - Excellent knowledge of accounting principles and financial reporting\n   - Proficiency in accounting software and Microsoft Excel\n   - High attention to detail and accuracy\n   - Problem‑solving and decision‑making skills\n   - Good communication and coordination skills\n   - Integrity, confidentiality, and accountability\n   - Ability to meet deadlines and work under pressure\n\n📅 Deadline: December 5th, 2026\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: solomonAsegd@gmail.com",
       "posted": "2026-11-05T13:11:04.151203Z"
-    },
-    {
-      "id": "2adf752d7912e633990f2f4d4378a8079f24ebb4499b4e2e2ebd9913a00f8139",
-      "company": "Ethiopian Red Cross Society",
-      "about": "A humanitarian organization that provides emergency relief, health services, and community support across Ethiopia.",
-      "positions": [
-        "Head Chef"
-      ],
-      "category": [
-        "Healthcare"
-      ],
-      "deadline": "Nov 12, 2026",
-      "link": "https://t.me/ethiojobsofficial/15767",
-      "contact": "",
-      "application_method": "See the original vacancy announcement",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/ethiojobsofficial/15767",
-      "apply_href": "https://t.me/ethiojobsofficial/15767",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/2adf752d7912e633990f2f4d4378a8079f24ebb4499b4e2e2ebd9913a00f8139.jpg",
-      "text": "🏷️ NGO / International\n\n🏢 Company: Ethiopian Red Cross Society\n🏬 About: A humanitarian organization that provides emergency relief, health services, and community support across Ethiopia.\n\n💼 Positions:\n1. Head Chef\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Second or First degree in Food Preparation, Cooking, or Culinary Management\n   - Basic computer skills\n   - 6–8 years of work experience in food preparation\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 12, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15767",
-      "posted": "2026-11-05T13:10:43.820768Z"
     }
   ]
 }
