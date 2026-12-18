@@ -1,6 +1,49 @@
 {
-  "updated": "2026-12-18T04:55:44.193772Z",
+  "updated": "2026-12-18T04:55:58.068763Z",
   "jobs": [
+    {
+      "id": "bff3cd8f0ecba532d57f0dc390d6988e127f3b940024940f6a8f07097747ee0a",
+      "type": "opportunity",
+      "company": "Sapienza University of Rome",
+      "positions": [
+        "Sapienza University Italy 2027/28 Scholarships"
+      ],
+      "title": "Sapienza University Italy 2027/28 Scholarships",
+      "organizer": "Sapienza University of Rome",
+      "about": "English‑taught Bachelor’s and Master’s programs open for Fall 2027.",
+      "category": [
+        "Scholarship"
+      ],
+      "benefits": [
+        "100% tuition waiver (DiSCo Lazio)",
+        "€7,500+ yearly stipend",
+        "Housing and meals included",
+        "€0 tuition deposit before visa interview",
+        "Reduced flat tuition fee for Ethiopian students"
+      ],
+      "eligibility": [
+        "Grade 12 (ESSLCE) + transcripts for Bachelor applicants",
+        "Bachelor’s degree + transcripts for Master applicants",
+        "English B2 (IELTS/TOEFL/Cambridge) certificate",
+        "Passport, CV and required documents",
+        "Apply to up to 2 programs"
+      ],
+      "location": "Rome, Italy",
+      "funding": "fully funded",
+      "duration": "",
+      "deadline": "Apr 30, 2027",
+      "application_method": "Apply via the official page",
+      "link": "https://sapienza.gomovein.com",
+      "contact": "",
+      "apply_type": "link",
+      "apply_value": "https://sapienza.gomovein.com",
+      "apply_href": "https://sapienza.gomovein.com",
+      "source_url": "https://sapienza.gomovein.com",
+      "telegram_post": "https://t.me/ethioscholarshipopportunity/1134",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/bff3cd8f0ecba532d57f0dc390d6988e127f3b940024940f6a8f07097747ee0a.jpg",
+      "text": "🏷️ Scholarship\n\n🎓 Title: Sapienza University Italy 2027/28 Scholarships\n🏫 Organizer: Sapienza University of Rome\n📖 About: English‑taught Bachelor’s and Master’s programs open for Fall 2027.\n🎁 Benefits:\n- 100% tuition waiver (DiSCo Lazio)\n- €7,500+ yearly stipend\n- Housing and meals included\n- €0 tuition deposit before visa interview\n- Reduced flat tuition fee for Ethiopian students\n✅ Eligibility:\n- Grade 12 (ESSLCE) + transcripts for Bachelor applicants\n- Bachelor’s degree + transcripts for Master applicants\n- English B2 (IELTS/TOEFL/Cambridge) certificate\n- Passport, CV and required documents\n- Apply to up to 2 programs\n🌍 Location: Rome, Italy\n💰 Funding: fully funded\n📅 Deadline: Apr 30, 2027\n\n📝 Application Method: Apply via the official page\n🔗 Link: https://sapienza.gomovein.com",
+      "posted": "2026-12-18T04:55:53.531001Z"
+    },
     {
       "id": "ba95d4873d315b046cf442f4aaace772305b94aa79c225cfe094441ecef9a735",
       "type": "opportunity",
@@ -7564,28 +7607,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/2adf752d7912e633990f2f4d4378a8079f24ebb4499b4e2e2ebd9913a00f8139.jpg",
       "text": "🏷️ NGO / International\n\n🏢 Company: Ethiopian Red Cross Society\n🏬 About: A humanitarian organization that provides emergency relief, health services, and community support across Ethiopia.\n\n💼 Positions:\n1. Head Chef\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Second or First degree in Food Preparation, Cooking, or Culinary Management\n   - Basic computer skills\n   - 6–8 years of work experience in food preparation\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 12, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15767",
       "posted": "2026-11-05T13:10:43.820768Z"
-    },
-    {
-      "id": "afb6c46e14b978a2e8a47a6b9ba89e738206a261cebbc1f409bafba961d2971c",
-      "company": "Ethiopian Red Cross Society (ERCS)",
-      "about": "A humanitarian organization that provides emergency relief, health services, and community support across Ethiopia.",
-      "positions": [
-        "Cook"
-      ],
-      "category": [
-        "Healthcare"
-      ],
-      "deadline": "Nov 12, 2026",
-      "link": "https://t.me/ethiojobsofficial/15766",
-      "contact": "",
-      "application_method": "See the original vacancy announcement",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/ethiojobsofficial/15766",
-      "apply_href": "https://t.me/ethiojobsofficial/15766",
-      "source_url": "",
-      "image": null,
-      "text": "🏷️ NGO / International | Private Sector\n\n🏢 Company: Ethiopian Red Cross Society (ERCS)\n🏬 About: A humanitarian organization that provides emergency relief, health services, and community support across Ethiopia.\n\n💼 Positions:\n1. Cook\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - First degree, Diploma, Level IV, or Level III in Food Preparation, Pastry & Bakery, Culinary & Confectionery\n   - 2, 4, or 6 years of work experience in food preparation, culinary, and confectionery\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 12, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15766",
-      "posted": "2026-11-05T13:10:22.302546Z"
     }
   ]
 }
