@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-18T07:11:03.188067Z",
+  "updated": "2026-12-18T07:11:31.212470Z",
   "jobs": [
+    {
+      "id": "c9d26fdb36c6660cfc14590d6e5180397173834d59f3e2b8e9c9ec0c373156ad",
+      "company": "Top Beverage Industries & Trading",
+      "about": "A private company operating in the beverage manufacturing and trading sector in Ethiopia.",
+      "positions": [
+        "Sales and Marketing Officer (TBIT Representative)"
+      ],
+      "category": [
+        "Private Sector"
+      ],
+      "deadline": "December 19, 2026",
+      "link": "https://ethiojobshub.com/top-beverages-industries-trading-vacancy/",
+      "contact": "",
+      "application_method": "Apply via source job page",
+      "apply_type": "link",
+      "apply_value": "https://ethiojobshub.com/top-beverages-industries-trading-vacancy/",
+      "apply_href": "https://ethiojobshub.com/top-beverages-industries-trading-vacancy/",
+      "source_url": "https://ethiojobshub.com/top-beverages-industries-trading-vacancy/",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/c9d26fdb36c6660cfc14590d6e5180397173834d59f3e2b8e9c9ec0c373156ad.jpg",
+      "text": "🏷️ Private Sector\n\n🏢 Company: Top Beverage Industries & Trading\n🏬 About: A private company operating in the beverage manufacturing and trading sector in Ethiopia.\n\n💼 Positions:\n1. Sales and Marketing Officer (TBIT Representative)\n   📍 Location: Addis Ababa – All Sub-Cities and Woredas\n   🎓 Requirements:\n   - Bachelor’s Degree in Marketing, Business Administration, Management, Commerce, Economics, Communications, or a related field; OR Diploma in a relevant field.\n   - Minimum 1 year of relevant experience for Bachelor’s Degree holders OR minimum 2 years of relevant experience for Diploma holders.\n\n📊 Vacancy Count: 119\n📅 Deadline: December 19, 2026\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://ethiojobshub.com/top-beverages-industries-trading-vacancy/",
+      "posted": "2026-12-18T07:11:25.666644Z"
+    },
     {
       "id": "30dc702201717eea29da300aafa9de2ccb013e580cca53e4378497cab6712b21",
       "company": "Ethiopian Capital Market Authority",
@@ -7663,31 +7685,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/7cbc8a770d985f74e1c2b7e0844e659698e1160a5660d1b46b5ede2cfce8551b.jpg",
       "text": "🏷️ Healthcare | NGO / International\n\n🏢 Company: Common Vision for Development Association\n🏬 About: A development-focused non‑governmental organization that implements health and community programs in Ethiopia.\n\n💼 Positions:\n1. Clinic Nurse\n   📍 Location: CVDA Medium Clinic, Hawassa City\n   🎓 Requirements:\n   - Bachelor’s Degree (BSc) in Nursing from a recognized higher education institution\n   - Minimum of 3 years of clinical experience in OPD/emergency nursing services and minor surgery\n   - Experience in public and private clinic settings (preferred)\n   - Competency in patient assessment, vital signs monitoring, and nursing care plan implementation\n   - Experience in NGO‑supported health programs, especially HIV programs\n   - Experience in private clinics or cost‑share health facilities providing outpatient services\n   - Experience in clinical data recording, reporting systems, and health information management\n   - Valid and renewed professional nursing license from the relevant regulatory authority\n\n📊 Vacancy Count: 1\n💼 Employment Type: Mid Level\n📅 Deadline: Nov 10, 2026\n📍 Location: Hawassa City\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15793",
       "posted": "2026-11-05T13:15:05.267220Z"
-    },
-    {
-      "id": "17d8ce67924a4f23fed38186e2f838a7ac11ebc69dc560f8e3b8c3e357ffb462",
-      "company": "The Well in Action",
-      "about": "The Well in Action is an international non‑governmental organization delivering health, water, sanitation and hygiene programs in Ethiopia.",
-      "positions": [
-        "Finance and Administration Officer",
-        "WASH Officer",
-        "Health Officer",
-        "Health Coordinator"
-      ],
-      "category": [
-        "NGO / International"
-      ],
-      "deadline": "",
-      "link": "",
-      "contact": "recruitment@ethiopia.hi.org",
-      "application_method": "Send your CV/application via email",
-      "apply_type": "email",
-      "apply_value": "recruitment@ethiopia.hi.org",
-      "apply_href": "mailto:recruitment@ethiopia.hi.org",
-      "source_url": "https://www.harmeejobs.com",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/17d8ce67924a4f23fed38186e2f838a7ac11ebc69dc560f8e3b8c3e357ffb462.jpg",
-      "text": "🏷️ NGO / International | Healthcare\n\n🏢 Company: The Well in Action\n🏬 About: The Well in Action is an international non‑governmental organization delivering health, water, sanitation and hygiene programs in Ethiopia.\n\n💼 Positions:\n1. Finance and Administration Officer\n   📍 Location: Tigray Region\n\n2. WASH Officer\n   📍 Location: Tigray Region\n\n3. Health Officer\n   📍 Location: Tigray Region\n\n4. Health Coordinator\n   📍 Location: Tigray Region\n\n📍 Location: Tigray Region\n📝 Description: The Well in Action is hiring for several key positions to support its health and WASH programs in the Tigray region.\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: recruitment@ethiopia.hi.org",
-      "posted": "2026-11-05T13:14:40.750263Z"
     }
   ]
 }
