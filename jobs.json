@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-18T04:45:24.887577Z",
+  "updated": "2026-12-18T04:45:49.940837Z",
   "jobs": [
+    {
+      "id": "924d4103f993383b630468bf8410809621c27d6218f5d44e0720a0e949b5fc41",
+      "company": "Ascensor General plc",
+      "about": "Ascensor General plc is a private Ethiopian company.",
+      "positions": [
+        "Junior Sales",
+        "Senior Sales"
+      ],
+      "category": [
+        "Private Sector"
+      ],
+      "deadline": "January 16th, 2027",
+      "link": "",
+      "contact": "info@ascensorplc.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "info@ascensorplc.com",
+      "apply_href": "mailto:info@ascensorplc.com",
+      "source_url": "https://elelanajobs.com/2026/12/17/ascensor-general-plc/",
+      "image": null,
+      "text": "🏷️ Fresh Graduate | Private Sector\n\n🏢 Company: Ascensor General plc\n🏬 About: Ascensor General plc is a private Ethiopian company.\n\n💼 Positions:\n1. Junior Sales\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree in Marketing, Business Administration, Management, or a related field\n   - Good communication, negotiation, and interpersonal skills\n   - Basic computer skills\n   - Ability to meet sales targets and work independently\n   - Problem‑solving and customer service abilities\n   - Previous sales or customer relationship experience is an advantage\n\n2. Senior Sales\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree in Marketing, Business Administration, Management, or a related field\n   - Strong communication, negotiation, and interpersonal skills\n   - Proven ability to meet sales targets and lead sales initiatives\n   - Excellent problem‑solving and customer service abilities\n   - Basic computer skills\n   - Prior sales or customer relationship management experience preferred\n\n📅 Deadline: January 16th, 2027\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: info@ascensorplc.com",
+      "posted": "2026-12-18T04:45:45.848622Z"
+    },
     {
       "id": "e91796451b2a4b83052e371481e55a329ff9770fb1bb439756fee3e84309df50",
       "company": "Helmes General Trading plc",
@@ -7643,29 +7666,6 @@
       "image": null,
       "text": "🏷️ Banking & Finance | Technology & IT\n\n🏢 Company: Fast Track Import\n🏬 About: Fast Track Import is a private company operating in the import and trade sector in Ethiopia.\n\n💼 Positions:\n1. Junior Accountant\n\n2. Senior Mobile Application Developer (Flutter / React Native)\n\n📅 Deadline: December 5th, 2026\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://elelanajobs.com/2026/11/04/fast-track-import-4/",
       "posted": "2026-11-05T12:22:53.667733Z"
-    },
-    {
-      "id": "df3d2e529bca68021ade15f80b92de302d960deb0ea75da67a9b76a0f253e82f",
-      "company": "Environiqa Engineering PLC",
-      "about": "Environiqa Engineering PLC is a private engineering firm in Ethiopia that provides environmental and engineering consulting services.",
-      "positions": [
-        "GIS, Field Data & IT Specialist"
-      ],
-      "category": [
-        "Construction & Engineering",
-        "Technology & IT"
-      ],
-      "deadline": "Dec 05, 2026",
-      "link": "https://t.me/ethiojobsofficial/15754",
-      "contact": "",
-      "application_method": "See the original vacancy announcement",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/ethiojobsofficial/15754",
-      "apply_href": "https://t.me/ethiojobsofficial/15754",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/df3d2e529bca68021ade15f80b92de302d960deb0ea75da67a9b76a0f253e82f.jpg",
-      "text": "🏷️ Technology & IT | Fresh Graduate\n\n🏢 Company: Environiqa Engineering PLC\n🏬 About: Environiqa Engineering PLC is a private engineering firm in Ethiopia that provides environmental and engineering consulting services.\n\n💼 Positions:\n1. GIS, Field Data & IT Specialist\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree in Information Technology, Computer Science, GIS, Geomatics, Surveying, or a related field\n   - Preferably 2 or more years of relevant professional experience\n   - Practical experience with GIS software and/or digital data collection tools\n   - Strong computer skills, particularly Excel, file organization, data processing, and troubleshooting\n   - Basic understanding of geographic coordinates, maps, and GPS/GNSS technology\n   - Ability to work independently and solve technical problems\n   - Good communication skills in English and Amharic\n   - Strong IT skills with some GIS or data collection experience\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 05, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15754",
-      "posted": "2026-11-05T12:22:28.503686Z"
     }
   ]
 }
