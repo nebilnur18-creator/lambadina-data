@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-18T04:57:30.555609Z",
+  "updated": "2026-12-18T07:05:41.338423Z",
   "jobs": [
+    {
+      "id": "8c804bb530a88c787ed490a956b52ac22fca198f302fde52e54e425b6550aa63",
+      "company": "Ghion Gas PLC",
+      "about": "A private company operating in the gas distribution sector in Ethiopia.",
+      "positions": [
+        "Outdoor Sales"
+      ],
+      "category": [
+        "Private Sector"
+      ],
+      "deadline": "Jan 17, 2027",
+      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_589957",
+      "contact": "",
+      "application_method": "Open the vacancy on the job site",
+      "apply_type": "bot_link",
+      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_589957",
+      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_589957",
+      "source_url": "",
+      "image": null,
+      "text": "🏷️ Private Sector\n\n🏢 Company: Ghion Gas PLC\n🏬 About: A private company operating in the gas distribution sector in Ethiopia.\n\n💼 Positions:\n1. Outdoor Sales\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - TVET Certificate (Level I–III) in Finishing / Painting or proven trade apprenticeship\n   - 1–2 years field sales experience with strong negotiation skills, client networking (contractors, offices, hotels), and product knowledge\n\n📍 Location: Addis Ababa\n📊 Vacancy Count: 1\n📅 Deadline: Jan 17, 2027\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_589957",
+      "posted": "2026-12-18T07:05:23.968346Z"
+    },
     {
       "id": "1ca4e10ea07a56caba88484a3a6b8eb3e5e43f3261246476766fb9f89b3fb949",
       "type": "opportunity",
@@ -7666,28 +7688,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/6da1f45aae1c617e16dd00d333b26ce473b3ab074f50047f314e122877a5f1bf.jpg",
       "text": "🏷️ Construction & Engineering\n\n🏢 Company: Ethiopian Construction Works Corporation (ECWC)\n🏬 About: A state-owned enterprise in Ethiopia that undertakes construction projects, including infrastructure and building works.\n\n💼 Positions:\n1. Senior Design/BIM Highway Engineer\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - MSc and BSc degree in Civil Engineering, Highway Engineering, or a related field\n   - 0-2 years of work experience in highway/road geometric design\n   - Direct experience producing BIM-based road corridor models (not only 2D CAD)\n   - Advanced proficiency in AutoCAD, Civil 3D, and InfraWorks\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 05, 2026\n📝 Description: Responsible for highway design and creating BIM-based road corridor models using advanced CAD and BIM software.\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15779",
       "posted": "2026-11-05T13:12:33.079499Z"
-    },
-    {
-      "id": "e071becab9428a78d196fd5e34aa2cd5dbd9309434bd19a72c8aa77f0b002e9d",
-      "company": "Wheellol Car Rentals PLC",
-      "about": "Wheellol Car Rentals PLC is a private company providing car rental and transportation services in Ethiopia.",
-      "positions": [
-        "Senior Accountant"
-      ],
-      "category": [
-        "Logistics & Supply Chain"
-      ],
-      "deadline": "Nov 15, 2026",
-      "link": "https://t.me/ethiojobsofficial/15778",
-      "contact": "",
-      "application_method": "See the original vacancy announcement",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/ethiojobsofficial/15778",
-      "apply_href": "https://t.me/ethiojobsofficial/15778",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/e071becab9428a78d196fd5e34aa2cd5dbd9309434bd19a72c8aa77f0b002e9d.jpg",
-      "text": "🏷️ Private Sector | Logistics & Supply Chain\n\n🏢 Company: Wheellol Car Rentals PLC\n🏬 About: Wheellol Car Rentals PLC is a private company providing car rental and transportation services in Ethiopia.\n\n💼 Positions:\n1. Senior Accountant\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor's degree in Accounting, Accounting and Finance, or a related field.\n   - A master's degree or professional qualification such as ACCA or CPA is an advantage.\n   - At least 3 years of relevant accounting and finance experience.\n   - At least 1 year of experience in a senior accountant, supervisory, or equivalent role.\n   - Demonstrated experience in financial reporting, tax compliance, budgeting, and internal controls.\n   - Experience in a service, transportation, logistics, or car‑rental business is an advantage.\n   - Good knowledge of applicable Ethiopian accounting, tax, and financial reporting requirements.\n   - Practical experience with Peach accounting software.\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 15, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15778",
-      "posted": "2026-11-05T13:12:12.581532Z"
     }
   ]
 }
