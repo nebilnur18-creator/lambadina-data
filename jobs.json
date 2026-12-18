@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-18T07:06:29.892828Z",
+  "updated": "2026-12-18T07:06:46.400079Z",
   "jobs": [
+    {
+      "id": "5e6985a1f012abfb80607566ff2b20b4fdb96c73ac4077de45e60d086d686f73",
+      "company": "East Africa Business Group",
+      "about": "A regional business group operating across East Africa, engaged in various commercial activities.",
+      "positions": [
+        "General Manager",
+        "General Manager – Construction"
+      ],
+      "category": [
+        "Construction & Engineering",
+        "Executive"
+      ],
+      "deadline": "January 15th, 2027",
+      "link": "",
+      "contact": "@Gopak1",
+      "application_method": "Apply by contacting via Telegram",
+      "apply_type": "telegram",
+      "apply_value": "@Gopak1",
+      "apply_href": "https://t.me/Gopak1",
+      "source_url": "https://elelanajobs.com/2026/12/15/east-africa-business-group-2/",
+      "image": null,
+      "text": "🏷️ Executive | Private Sector\n\n🏢 Company: East Africa Business Group\n🏬 About: A regional business group operating across East Africa, engaged in various commercial activities.\n\n💼 Positions:\n1. General Manager\n2. General Manager – Construction\n\n📅 Deadline: January 15th, 2027\n\n📝 Application Method: Apply by contacting via Telegram\n📞 Contact: @Gopak1",
+      "posted": "2026-12-18T07:06:43.658591Z"
+    },
     {
       "id": "cc9693be12d2a517e400214a9463e4a60460e502bef08b5e7aeb99581fdd94ee",
       "company": "Dashen Bank",
@@ -7667,28 +7691,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/eed033b0e1b9f2b26f868ec1a11a2ee2a5dde091afa7b7e6e3c7931b7c7baacf.jpg",
       "text": "🏷️ Banking & Finance | Private Sector\n\n🏢 Company: Abay Investment Holding\n🏬 About: A private investment holding company operating in Ethiopia, managing diversified assets across multiple sectors.\n\n💼 Positions:\n1. Finance Specialist (Cost and Budget)\n   📍 Location: Head Office, Bahir Dar, Amhara Region, Ethiopia\n   🎓 Requirements:\n   - University degree (Bachelor’s or Master’s) in Accounting, Finance, or related field\n   - 3-5 years of relevant professional experience in corporate finance, budgeting, cost management, or financial planning\n   - Experience in holding companies, financial institutions, or large enterprises is highly desirable\n   - Comprehensive knowledge of financial planning, cost control, budgeting frameworks, and public/corporate accounting principles\n   - High ethical standards, personal integrity, and accountability\n   - Strong analytical skills and proficiency in financial reporting systems and ERP tools\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 15, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15785",
       "posted": "2026-11-05T13:13:35.097289Z"
-    },
-    {
-      "id": "d2763940b3f348eb7549aff17f5fb533a4bcdc239b7a088a6f40439f56d2da67",
-      "company": "HH Consulting Architects Engineering PLC",
-      "about": "A private consulting firm offering architectural and engineering services in Ethiopia.",
-      "positions": [
-        "Structural Engineer"
-      ],
-      "category": [
-        "Construction & Engineering"
-      ],
-      "deadline": "Dec 06, 2026",
-      "link": "https://t.me/ethiojobsofficial/15783",
-      "contact": "",
-      "application_method": "See the original vacancy announcement",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/ethiojobsofficial/15783",
-      "apply_href": "https://t.me/ethiojobsofficial/15783",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/d2763940b3f348eb7549aff17f5fb533a4bcdc239b7a088a6f40439f56d2da67.jpg",
-      "text": "🏷️ Construction & Engineering | Private Sector\n\n🏢 Company: HH Consulting Architects Engineering PLC\n🏬 About: A private consulting firm offering architectural and engineering services in Ethiopia.\n\n💼 Positions:\n1. Structural Engineer\n   📍 Location: Addis Ababa, Ethiopia\n   🎓 Requirements:\n   - BSc in Civil Engineering\n   - Minimum 1 year of experience\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 06, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15783",
-      "posted": "2026-11-05T13:13:15.487433Z"
     }
   ]
 }
