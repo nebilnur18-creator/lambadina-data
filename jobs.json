@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-18T04:41:40.265713Z",
+  "updated": "2026-12-18T04:41:57.614101Z",
   "jobs": [
+    {
+      "id": "1e6ba87a47d1e8e6064e69cf18ca0ce3032ac4422513b9d407e1db6d82ef2db1",
+      "company": "Alvima Foods Complex PLC",
+      "about": "A private company operating in the food manufacturing sector in Ethiopia.",
+      "positions": [
+        "Sales Representative"
+      ],
+      "category": [
+        "Private Sector"
+      ],
+      "deadline": "Dec 22, 2026",
+      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_589931",
+      "contact": "",
+      "application_method": "Open the vacancy on the job site",
+      "apply_type": "bot_link",
+      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_589931",
+      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_589931",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/1e6ba87a47d1e8e6064e69cf18ca0ce3032ac4422513b9d407e1db6d82ef2db1.jpg",
+      "text": "🏷️ Private Sector\n\n🏢 Company: Alvima Foods Complex PLC\n🏬 About: A private company operating in the food manufacturing sector in Ethiopia.\n\n💼 Positions:\n1. Sales Representative\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - BA degree in Marketing and Sales, Marketing Management, Accounting, or a related field.\n   - Minimum 2 years of experience, preferably in a food manufacturing or water bottling industry.\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 22, 2026\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_589931",
+      "posted": "2026-12-18T04:41:51.596660Z"
+    },
     {
       "id": "88d89eb06b51f71db494b4a30d24a6acc8ad54e0969fc4abe91f7dcc63a5295a",
       "company": "Médecins Sans Frontières - Holland",
@@ -7645,28 +7667,6 @@
       "image": null,
       "text": "🏷️ Private Sector\n\n🏢 Company: Ten Senses Perennial Crops Production P.L.C\n🏬 About: A private company operating in the agricultural sector, focusing on the production of perennial crops in Ethiopia.\n\n💼 Positions:\n1. Junior Accountant\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree or MA in Accounting and Finance, or Accounting from a recognized university\n   - Satisfactory cumulative GPA\n   - 2 to 4 years relevant work experience in accounting and finance\n   - Female applicants highly encouraged\n   - Excellent command of English and Amharic (written and spoken)\n   - Proficiency in Peachtree accounting software or any ERP, Microsoft Office (especially Excel)\n   - Good understanding of accounting principles, financial records, bank reconciliation, accounts payable/receivable, payroll, tax, and financial reporting\n   - Strong attention to detail, accuracy, integrity, confidentiality, and ability to meet deadlines\n   - Good interpersonal and communication skills; ability to work effectively in a team or independently\n   - Professionalism, responsibility, honesty, willingness to learn, and commitment to organization’s objectives\n   - Decision‑making, analytical thinking and problem‑solving skills\n\n📝 Description: The Junior Accountant will handle accounting and finance tasks, ensuring accurate financial records, reconciliations, payroll, tax, and reporting while collaborating with the team.\n\n📅 Deadline: November 13th, 2026\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: hrtseplc@gmail.com",
       "posted": "2026-11-05T12:16:53.535023Z"
-    },
-    {
-      "id": "d1e4ae97149f338d3723528a29c755f49f188214fa1e54b1e3e01f16efa0f7b3",
-      "company": "BAManufacturing",
-      "about": "A manufacturing company operating in Ethiopia.",
-      "positions": [
-        "Junior Chemist / Chemical Engineer"
-      ],
-      "category": [
-        "Construction & Engineering"
-      ],
-      "deadline": "December 5th, 2026",
-      "link": "https://elelanajobs.com/2026/11/04/bamanufacturing/",
-      "contact": "",
-      "application_method": "Apply via source job page",
-      "apply_type": "link",
-      "apply_value": "https://elelanajobs.com/2026/11/04/bamanufacturing/",
-      "apply_href": "https://elelanajobs.com/2026/11/04/bamanufacturing/",
-      "source_url": "https://elelanajobs.com/2026/11/04/bamanufacturing/",
-      "image": null,
-      "text": "🏷️ Fresh Graduate | Private Sector\n\n🏢 Company: BAManufacturing\n🏬 About: A manufacturing company operating in Ethiopia.\n\n💼 Positions:\n1. Junior Chemist / Chemical Engineer\n   🎓 Requirements:\n   - Bachelor’s Degree (BSc) in Chemistry or Chemical Engineering\n\n📅 Deadline: December 5th, 2026\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://elelanajobs.com/2026/11/04/bamanufacturing/",
-      "posted": "2026-11-05T12:15:03.077130Z"
     }
   ]
 }
