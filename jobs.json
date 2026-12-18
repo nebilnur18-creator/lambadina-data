@@ -1,6 +1,49 @@
 {
-  "updated": "2026-12-18T04:55:30.186050Z",
+  "updated": "2026-12-18T04:55:44.193772Z",
   "jobs": [
+    {
+      "id": "ba95d4873d315b046cf442f4aaace772305b94aa79c225cfe094441ecef9a735",
+      "type": "opportunity",
+      "company": "Università degli Studi di Roma “Tor Vergata”",
+      "positions": [
+        "DiSCo Lazio Scholarship – Tor Vergata 2027/28"
+      ],
+      "title": "DiSCo Lazio Scholarship – Tor Vergata 2027/28",
+      "organizer": "Università degli Studi di Roma “Tor Vergata”",
+      "about": "English‑taught MSc, BSc and single‑cycle programs in Rome with full tuition waivers and living support.",
+      "category": [
+        "Scholarship"
+      ],
+      "benefits": [
+        "100% tuition waiver",
+        "Up to €7,557 yearly living stipend",
+        "Meals and housing included",
+        "Access to 600‑ha modern research campus",
+        "QS‑ranked university environment"
+      ],
+      "eligibility": [
+        "High school diploma or Bachelor’s degree (≈70% GPA)",
+        "English B2 proof (or MOI)",
+        "€30 application fee (€50 for selected Economics tracks)",
+        "Accepted for 2027/28 intake",
+        "Open to international students"
+      ],
+      "location": "Rome, Italy",
+      "funding": "fully funded",
+      "duration": "",
+      "deadline": "",
+      "application_method": "Send your application via email",
+      "link": "",
+      "contact": "international.students@uniroma2.it",
+      "apply_type": "email",
+      "apply_value": "international.students@uniroma2.it",
+      "apply_href": "mailto:international.students@uniroma2.it",
+      "source_url": "https://web.uniroma2.it/en/percorso/admissions",
+      "telegram_post": "https://t.me/ethioscholarshipopportunity/1131",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/ba95d4873d315b046cf442f4aaace772305b94aa79c225cfe094441ecef9a735.jpg",
+      "text": "🏷️ Scholarship\n\n🎓 Title: DiSCo Lazio Scholarship – Tor Vergata 2027/28\n🏫 Organizer: Università degli Studi di Roma “Tor Vergata”\n📖 About: English‑taught MSc, BSc and single‑cycle programs in Rome with full tuition waivers and living support.\n🎁 Benefits:\n- 100% tuition waiver\n- Up to €7,557 yearly living stipend\n- Meals and housing included\n- Access to 600‑ha modern research campus\n- QS‑ranked university environment\n✅ Eligibility:\n- High school diploma or Bachelor’s degree (≈70% GPA)\n- English B2 proof (or MOI)\n- €30 application fee (€50 for selected Economics tracks)\n- Accepted for 2027/28 intake\n- Open to international students\n🌍 Location: Rome, Italy\n💰 Funding: fully funded\n\n📝 Application Method: Send your application via email\n📞 Contact: international.students@uniroma2.it",
+      "posted": "2026-12-18T04:55:39.837900Z"
+    },
     {
       "id": "75d38f4582bfe201fe98d6d4e41c05efed6dbc146c02eb144552f093d251f1b7",
       "type": "opportunity",
@@ -7543,29 +7586,6 @@
       "image": null,
       "text": "🏷️ NGO / International | Private Sector\n\n🏢 Company: Ethiopian Red Cross Society (ERCS)\n🏬 About: A humanitarian organization that provides emergency relief, health services, and community support across Ethiopia.\n\n💼 Positions:\n1. Cook\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - First degree, Diploma, Level IV, or Level III in Food Preparation, Pastry & Bakery, Culinary & Confectionery\n   - 2, 4, or 6 years of work experience in food preparation, culinary, and confectionery\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 12, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15766",
       "posted": "2026-11-05T13:10:22.302546Z"
-    },
-    {
-      "id": "8a58de20696e6675279dbb82ae48d8a8b324288e4318687b18b21d0942c28e7c",
-      "company": "Premier Switch Solutions S. Co.",
-      "about": "A pioneering electronic payment processing company in Ethiopia, established by major private banks to deliver digital payment solutions.",
-      "positions": [
-        "Junior IT Officer"
-      ],
-      "category": [
-        "Fresh Graduate",
-        "Construction & Engineering"
-      ],
-      "deadline": "November 11th, 2026",
-      "link": "",
-      "contact": "pss.hr@pss-ethiopia.com",
-      "application_method": "Send your CV/application via email",
-      "apply_type": "email",
-      "apply_value": "pss.hr@pss-ethiopia.com",
-      "apply_href": "mailto:pss.hr@pss-ethiopia.com",
-      "source_url": "https://elelanajobs.com/2026/11/05/premier-switch-solutions-s-co-4/",
-      "image": null,
-      "text": "🏷️ Fresh Graduate | Technology & IT\n\n🏢 Company: Premier Switch Solutions S. Co.\n🏬 About: A pioneering electronic payment processing company in Ethiopia, established by major private banks to deliver digital payment solutions.\n\n💼 Positions:\n1. Junior IT Officer\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s Degree in ICT, Computer Science, Information Systems, Computer Engineering, or a related field\n   - Graduates of 2025 or 2026 (G.C.) with a CGPA of 3.0 or higher\n   - No prior experience required (entry‑level)\n   - Skills: Communication, attention to detail\n\n📅 Deadline: November 11th, 2026\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: pss.hr@pss-ethiopia.com",
-      "posted": "2026-11-05T13:10:03.966998Z"
     }
   ]
 }
