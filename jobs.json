@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-18T04:45:49.940837Z",
+  "updated": "2026-12-18T04:46:09.753493Z",
   "jobs": [
+    {
+      "id": "8315d55777d309698ea781704a0379510f267a1b76a4b4dabef6e182a611b058",
+      "company": "Eurika",
+      "about": "Eurika is a private organization operating in Ethiopia, focusing on environmental, social and governance consulting.",
+      "positions": [
+        "Consultant – ESG Framework Development"
+      ],
+      "category": [
+        "NGO / International"
+      ],
+      "deadline": "Dec 26, 2026",
+      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_589985",
+      "contact": "",
+      "application_method": "Open the vacancy on the job site",
+      "apply_type": "bot_link",
+      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_589985",
+      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_589985",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/8315d55777d309698ea781704a0379510f267a1b76a4b4dabef6e182a611b058.jpg",
+      "text": "🏷️ NGO / International\n\n🏢 Company: Eurika\n🏬 About: Eurika is a private organization operating in Ethiopia, focusing on environmental, social and governance consulting.\n\n💼 Positions:\n1. Consultant – ESG Framework Development\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Valid and renewed business license, TIN certificate, and tax clearance (for firms) or equivalent documentation for individual consultants\n   - Minimum of four (4) years of proven experience in developing ESG manuals, ESMS, safeguarding frameworks, or institutional governance policies for NGOs/CSOs in Ethiopia\n   - Strong familiarity with Ethiopian CSO regulations (ACSO), national environmental and labour laws, and major international donor compliance standards\n   - Hold at least a Master’s degree in Environmental Science, Development Studies, Law, or a related field\n   - Senior career level with 5‑8 years of relevant experience\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 26, 2026\n📝 Description: Consultancy service to develop Eurika’s Environmental, Social and Governance (ESG) framework and operational manual under the Inclusive Gender Equity and Empowerment Project.\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_589985",
+      "posted": "2026-12-18T04:46:07.498674Z"
+    },
     {
       "id": "924d4103f993383b630468bf8410809621c27d6218f5d44e0720a0e949b5fc41",
       "company": "Ascensor General plc",
@@ -7642,30 +7664,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/fcb910cb477a83d38f198fde0e96b2139c2e98f30206b5dbae40d87125853659.jpg",
       "text": "🏷️ Construction & Engineering | Technology & IT\n\n🏢 Company: Lydetco Plc\n🏬 About: Lydetco Plc is a private Ethiopian company specializing in solar energy solutions and technology development.\n\n💼 Positions:\n1. Solar Energy Technical Head of Technology, Design & Product Innovation\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - BSc/MSc degree in Electrical Engineering, Renewable Energy, or related fields\n   - Minimum 6 years (or 4 years) of direct experience in solar PV design, installation, and project management\n   - Proven track record managing large‑scale solar projects (utility, commercial, or donor‑funded)\n   - Strong knowledge of PV systems, battery storage, hybrid systems, and grid integration\n   - Leadership ability to lead multidisciplinary teams and manage cross‑departmental collaboration\n   - Familiarity with Ethiopian energy regulations and international standards\n   - Experience with ERP systems and digital tools for solar projects\n   - Senior career level (5‑8 years of experience)\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 15, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15757",
       "posted": "2026-11-05T12:24:15.249388Z"
-    },
-    {
-      "id": "6323cdee27c211e42d374da731060455c240d838dce885520695f8d95202c28f",
-      "company": "Fast Track Import",
-      "about": "Fast Track Import is a private company operating in the import and trade sector in Ethiopia.",
-      "positions": [
-        "Junior Accountant",
-        "Senior Mobile Application Developer (Flutter / React Native)"
-      ],
-      "category": [
-        "Logistics & Supply Chain",
-        "Technology & IT"
-      ],
-      "deadline": "December 5th, 2026",
-      "link": "https://elelanajobs.com/2026/11/04/fast-track-import-4/",
-      "contact": "",
-      "application_method": "Apply via source job page",
-      "apply_type": "link",
-      "apply_value": "https://elelanajobs.com/2026/11/04/fast-track-import-4/",
-      "apply_href": "https://elelanajobs.com/2026/11/04/fast-track-import-4/",
-      "source_url": "https://elelanajobs.com/2026/11/04/fast-track-import-4/",
-      "image": null,
-      "text": "🏷️ Banking & Finance | Technology & IT\n\n🏢 Company: Fast Track Import\n🏬 About: Fast Track Import is a private company operating in the import and trade sector in Ethiopia.\n\n💼 Positions:\n1. Junior Accountant\n\n2. Senior Mobile Application Developer (Flutter / React Native)\n\n📅 Deadline: December 5th, 2026\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://elelanajobs.com/2026/11/04/fast-track-import-4/",
-      "posted": "2026-11-05T12:22:53.667733Z"
     }
   ]
 }
