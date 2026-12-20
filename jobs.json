@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-20T08:57:31.973931Z",
+  "updated": "2026-12-20T08:57:56.451227Z",
   "jobs": [
+    {
+      "id": "80ab73e61fcfb71cbaeb6f77e4e6ac26bbd0bea57a122bae2d2fbe9b667631ab",
+      "company": "Rope Technology PLC",
+      "about": "A private technology company operating in Ethiopia, providing software and IT services.",
+      "positions": [
+        "Outbound Call Agent"
+      ],
+      "category": [
+        "Fresh Graduate"
+      ],
+      "deadline": "Jan 18, 2027",
+      "link": "",
+      "contact": "apply@ropetechet.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "apply@ropetechet.com",
+      "apply_href": "mailto:apply@ropetechet.com",
+      "source_url": "",
+      "image": null,
+      "text": "🏷️ Fresh Graduate | Private Sector\n\n🏢 Company: Rope Technology PLC\n🏬 About: A private technology company operating in Ethiopia, providing software and IT services.\n\n💼 Positions:\n1. Outbound Call Agent\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Native speaker of Oromo (Afaan Oromoo) and fluent in Amharic\n   - Native Amharic speaker\n   - Educational background: completed Grade 12, diploma, or a fresh graduate with a bachelor's degree\n   - Good communication and interpersonal skills\n   - Ability to perform effectively in a fast‑paced work environment\n   - Prior experience in a call center or survey data collection is a plus\n\n📊 Vacancy Count: 10\n📅 Deadline: Jan 18, 2027\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: apply@ropetechet.com",
+      "posted": "2026-12-20T08:57:40.660100Z"
+    },
     {
       "id": "c967e9572bc7a0390cccc538bb817d070c7d12aba9effc337812fad74646abf7",
       "company": "Luna Export Slaughterhouse PLC",
@@ -7704,28 +7726,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/e8df872e03175fe474f2a397ad4c09f67ae37aac53f0fef7635a91e24ac9db4b.jpg",
       "text": "🏷️ Logistics & Supply Chain\n\n🏢 Company: Ethioder Pvt. Ltd. Co.\n🏬 About: Ethioder Pvt. Ltd. Co. is a private company operating in the logistics and transportation sector in Ethiopia.\n\n💼 Positions:\n1. Logistics Technical / Fleet Assistant\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - High school diploma or equivalent (required)\n   - Certificate or diploma in Logistics & Supply Chain Management, Transport Management, Fleet Management, or Automotive/Mechanical Studies (advantage)\n   - Basic knowledge of vehicle maintenance and servicing schedules\n   - Understanding of fleet operations and transport regulations\n   - Ability to keep accurate records (fuel usage, mileage, service logs)\n   - Basic computer skills (Excel, Word, fleet or logistics software)\n   - Knowledge of inventory and spare-parts tracking\n   - 3-5 years’ experience in logistics, transport, or fleet support\n   - Experience assisting with vehicle inspections\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 06, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15816",
       "posted": "2026-11-05T13:18:49.972633Z"
-    },
-    {
-      "id": "baeaf21c3e42b57c5ab680e39b14041ee211b44d5fec0ce44fb7b94b1b63cbf4",
-      "company": "Awash Wine Share Company",
-      "about": "A private company operating in the FMCG sector, specializing in wine production and distribution in Ethiopia.",
-      "positions": [
-        "Storekeeper"
-      ],
-      "category": [
-        "Logistics & Supply Chain"
-      ],
-      "deadline": "Nov 30, 2026",
-      "link": "https://t.me/ethiojobsofficial/15815",
-      "contact": "",
-      "application_method": "See the original vacancy announcement",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/ethiojobsofficial/15815",
-      "apply_href": "https://t.me/ethiojobsofficial/15815",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/baeaf21c3e42b57c5ab680e39b14041ee211b44d5fec0ce44fb7b94b1b63cbf4.jpg",
-      "text": "🏷️ Logistics & Supply Chain | Private Sector\n\n🏢 Company: Awash Wine Share Company\n🏬 About: A private company operating in the FMCG sector, specializing in wine production and distribution in Ethiopia.\n\n💼 Positions:\n1. Storekeeper\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Education: TVET Level III or TVET Level II in Logistics or related fields with competency certification.\n   - Experience: 2 years of work experience for TVET Level III, or 4 years of work experience for TVET Level II in warehouse management or a related field.\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 30, 2026\n\n📍 Location: Addis Ababa\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15815",
-      "posted": "2026-11-05T13:18:22.334414Z"
     }
   ]
 }
