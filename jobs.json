@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-20T08:58:19.834473Z",
+  "updated": "2026-12-20T08:58:39.879660Z",
   "jobs": [
+    {
+      "id": "c736e5992c236e7a91231697e14fc33ccdec6dc0a25507af8e28ed7cf765cbd9",
+      "company": "Teklehaimanot General Hospital",
+      "about": "Teklehaimanot General Hospital is a private healthcare facility providing medical services in Addis Ababa, Ethiopia.",
+      "positions": [
+        "Marketing and Brand Officer/GP"
+      ],
+      "category": [
+        "Healthcare"
+      ],
+      "deadline": "Dec 31, 2026",
+      "link": "",
+      "contact": "hr@teklehaimanothospital.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "hr@teklehaimanothospital.com",
+      "apply_href": "mailto:hr@teklehaimanothospital.com",
+      "source_url": "",
+      "image": null,
+      "text": "🏷️ Healthcare | Private Sector\n\n🏢 Company: Teklehaimanot General Hospital\n🏬 About: Teklehaimanot General Hospital is a private healthcare facility providing medical services in Addis Ababa, Ethiopia.\n\n💼 Positions:\n1. Marketing and Brand Officer/GP\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Qualification: Medical Doctor\n   - 2–4 years of marketing or communications experience\n   - Content creation\n   - Social media management\n   - Coordination skills\n   - Creativity\n   - Attention to detail\n\n📊 Vacancy Count: 1\n💼 Employment Type: Junior Level (1-3 years)\n📅 Deadline: Dec 31, 2026\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: hr@teklehaimanothospital.com",
+      "posted": "2026-12-20T08:58:29.024520Z"
+    },
     {
       "id": "cd1b121518c4e11ec2c7a38b0fdc5b20d63bd84a17914d1d0e9fd4441111f596",
       "company": "Aspire Microfinance Institution S.C",
@@ -7702,29 +7724,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/1cf3807f3f7ac9bbefa8c01a4186d2c884bb118ffd3849baa0f91a59e73d5f05.jpg",
       "text": "🏷️ Construction & Engineering | Private Sector\n\n🏢 Company: Golden Star Business Group\n🏬 About: A private business group operating in Ethiopia, engaged in construction and related services.\n\n💼 Positions:\n1. Site Engineer\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - BSc in Civil Engineering or Diploma in Building Construction\n   - Minimum 4 years of relevant experience in building construction\n   - Strong foundation in engineering principles\n   - Knowledge of construction methods, processes, structural design, and building materials\n   - Familiarity with relevant construction regulations\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 12, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15824",
       "posted": "2026-11-05T13:19:41.413993Z"
-    },
-    {
-      "id": "879ab139e386f8b8441f35807242a4b3c077330bbb521b02a67bb2490ec5a0c1",
-      "company": "Camara Education Ethiopia",
-      "about": "Camara Education Ethiopia is a non‑profit organization delivering educational technology solutions and capacity‑building programs across Ethiopia.",
-      "positions": [
-        "IT & Training Officer"
-      ],
-      "category": [
-        "Construction & Engineering",
-        "Technology & IT"
-      ],
-      "deadline": "Nov 23, 2026",
-      "link": "https://t.me/ethiojobsofficial/15819",
-      "contact": "",
-      "application_method": "See the original vacancy announcement",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/ethiojobsofficial/15819",
-      "apply_href": "https://t.me/ethiojobsofficial/15819",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/879ab139e386f8b8441f35807242a4b3c077330bbb521b02a67bb2490ec5a0c1.jpg",
-      "text": "🏷️ Technology & IT | Education\n\n🏢 Company: Camara Education Ethiopia\n🏬 About: Camara Education Ethiopia is a non‑profit organization delivering educational technology solutions and capacity‑building programs across Ethiopia.\n\n💼 Positions:\n1. IT & Training Officer\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s Degree in Artificial Intelligence, Data Science, Software Engineering, Computer Science, Computer Engineering, Information Technology, Educational Technology, or a related field\n   - 0–2 years of relevant professional experience (candidates with no work experience must show relevant volunteer/internship experience with a recognized organization, or outstanding academic performance)\n   - Desirable: experience delivering training or capacity‑building programmes\n   - Desirable: experience working with schools or educational institutions\n   - Desirable: involvement in educational technology projects\n   - Desirable: ICT support, networking, and troubleshooting skills\n   - Desirable: digital content development experience\n\n📊 Vacancy Count: 2\n📅 Deadline: Nov 23, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15819",
-      "posted": "2026-11-05T13:19:12.989247Z"
     }
   ]
 }
