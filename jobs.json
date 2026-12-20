@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-20T08:55:54.658621Z",
+  "updated": "2026-12-20T08:56:15.425850Z",
   "jobs": [
+    {
+      "id": "9510cbf11e81d122a26a1deab71cbe880a276df57f9a7c813865dc0b39abe65a",
+      "company": "Repi Soap & Detergent PLC",
+      "about": "A publicly listed company producing soaps and detergents in Ethiopia.",
+      "positions": [
+        "Senior IT Administrator"
+      ],
+      "category": [
+        "Construction & Engineering",
+        "Technology & IT"
+      ],
+      "deadline": "Jan 14, 2027",
+      "link": "",
+      "contact": "hana.seyum@et.wilmar-intl.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "hana.seyum@et.wilmar-intl.com",
+      "apply_href": "mailto:hana.seyum@et.wilmar-intl.com",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/9510cbf11e81d122a26a1deab71cbe880a276df57f9a7c813865dc0b39abe65a.jpg",
+      "text": "🏷️ Technology & IT | Private Sector\n\n🏢 Company: Repi Soap & Detergent PLC\n🏬 About: A publicly listed company producing soaps and detergents in Ethiopia.\n\n💼 Positions:\n1. Senior IT Administrator\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s Degree in Computer Science, Computer Engineering, Communications Engineering, Software Engineering, Information Technology, Information Systems, or a related field\n   - Minimum 5 years of experience in IT infrastructure administration, system and network support, IT helpdesk operations, and business application support\n   - At least 2 years in a senior role\n\n📊 Vacancy Count: 1\n📅 Deadline: Jan 14, 2027\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: hana.seyum@et.wilmar-intl.com",
+      "posted": "2026-12-20T08:56:07.416223Z"
+    },
     {
       "id": "819285b60a5142202729e4a3b634e6b75e1e31186ed222ce49845c2ec80099d4",
       "company": "NABU Ethiopia",
@@ -7702,29 +7725,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/fb05355b73204d5ca9dcdd7e5a1cf7b8f7d5f0a73cf78e348cd85840cbc6507f.jpg",
       "text": "🏷️ NGO / International | Healthcare\n\n🏢 Company: Dugda Children’s and Family Charitable Organization (DCFCO)\n🏬 About: A charitable organization in Ethiopia that supports children, families, and community health programs.\n\n💼 Positions:\n1. Quality Improvement (QI) and Knowledge Management (KM) Specialist\n   📍 Location: Meki (frequent travel to supported woredas and SNUs)\n   🎓 Requirements:\n   - Master’s degree in Health Care Quality, Public Health, Epidemiology, Health Informatics, Statistics, or a related field\n   - Minimum 7–8 years of relevant experience in QI, MEL, and/or Knowledge Management, preferably in large‑scale HIV/AIDS programs in Ethiopia\n   - Demonstrated experience designing and implementing CQI/PDSA projects and applying QI tools such as root cause analysis, process mapping, and fishbone analysis\n   - Experience training and mentoring government health facility QI committees and partner staff\n   - Experience conducting RDQAs and strengthening data quality systems\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 15, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15811",
       "posted": "2026-11-05T13:17:58.409360Z"
-    },
-    {
-      "id": "561b67e94fab1a356f47724b0c28515465585c7a863eb71ec58671d1629058d5",
-      "company": "Dega Group Trading PLC",
-      "about": "A private trading company operating in Ethiopia, engaged in import and export activities across various sectors.",
-      "positions": [
-        "Storekeeper"
-      ],
-      "category": [
-        "Healthcare",
-        "Logistics & Supply Chain"
-      ],
-      "deadline": "Nov 11, 2026",
-      "link": "https://t.me/ethiojobsofficial/15805",
-      "contact": "",
-      "application_method": "See the original vacancy announcement",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/ethiojobsofficial/15805",
-      "apply_href": "https://t.me/ethiojobsofficial/15805",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/561b67e94fab1a356f47724b0c28515465585c7a863eb71ec58671d1629058d5.jpg",
-      "text": "🏷️ Logistics & Supply Chain | Private Sector\n\n🏢 Company: Dega Group Trading PLC\n🏬 About: A private trading company operating in Ethiopia, engaged in import and export activities across various sectors.\n\n💼 Positions:\n1. Storekeeper\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Previous experience in the pharmaceutical or food industry\n   - Experience in an import and export company (preferred)\n   - Good knowledge of inventory management, stock control, and warehouse procedures\n   - Basic computer skills, including Microsoft Excel; experience with inventory management software (preferred)\n   - High level of honesty, accuracy, accountability, and attention to detail\n   - Good communication and teamwork skills\n   - Ability to manage multiple tasks and maintain accurate records under pressure\n   - Strong numerical, inventory control, stock management, and record‑keeping skills\n   - Good organizational, communication, and reporting abilities\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 11, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15805",
-      "posted": "2026-11-05T13:17:30.022457Z"
     }
   ]
 }
