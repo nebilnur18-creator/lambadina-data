@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-20T09:00:53.424510Z",
+  "updated": "2026-12-20T09:01:04.198212Z",
   "jobs": [
+    {
+      "id": "d8ac464a26a6d072c08164a00d75185232b5846b9e22a378d45f11428d5c62c0",
+      "company": "Teklehaimanot General Hospital",
+      "about": "A public general hospital in Ethiopia providing comprehensive medical services.",
+      "positions": [
+        "Laboratory Technologist",
+        "Laboratory Technician"
+      ],
+      "category": [
+        "Fresh Graduate",
+        "Healthcare"
+      ],
+      "deadline": "Dec 27, 2026",
+      "link": "",
+      "contact": "laboratory@teklehaimanothospital.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "laboratory@teklehaimanothospital.com",
+      "apply_href": "mailto:laboratory@teklehaimanothospital.com",
+      "source_url": "",
+      "image": null,
+      "text": "🏷️ Fresh Graduate | Healthcare\n\n🏢 Company: Teklehaimanot General Hospital  \n🏬 About: A public general hospital in Ethiopia providing comprehensive medical services.  \n\n💼 Positions:  \n1. Laboratory Technologist  \n   📍 Location: Somale Tera, Addis Ababa  \n   🎓 Requirements:  \n   - Degree in Medical Laboratory Technology from a recognized higher education institution  \n   - Valid professional license (mandatory)  \n   - Proficiency in technical laboratory procedures and methodologies  \n   - Ability to perform accurate testing and analysis using clinical skills  \n   - Capability to analyze and interpret complex data to support clinical decisions  \n   - Effective execution of laboratory protocols  \n   - Clear communication with team members and healthcare professionals  \n   - Strong time management to meet testing deadlines  \n   - Attention to detail in all laboratory tasks  \n   - Adaptability to changing laboratory environments and technologies  \n   - Adherence to safety protocols and guidelines  \n\n2. Laboratory Technician  \n   📍 Location: Somale Tera, Addis Ababa  \n   🎓 Requirements:  \n   - Diploma in Laboratory Technology from a recognized higher educational institution  \n   - Valid professional license (mandatory)  \n   - Demonstrate creativity in problem‑solving and developing new techniques  \n   - Manage time effectively to meet deadlines in a fast‑paced environment  \n   - Communicate clearly with team members and patients  \n   - Analyze data accurately and draw meaningful conclusions  \n   - Adapt to changing situations with a flexible approach  \n   - Maintain meticulous records and documentation  \n   - Work collaboratively in a team‑oriented setting  \n   - Conduct thorough research to enhance laboratory practices  \n   - Ensure attention to detail in all tasks and procedures  \n   - Exhibit strong organizational skills to manage multiple responsibilities  \n\n📊 Vacancy Count: 2  \n📅 Deadline: Dec 27, 2026  \n\n📝 Application Method: Send your CV/application via email  \n📞 Contact: laboratory@teklehaimanothospital.com",
+      "posted": "2026-12-20T09:01:01.630202Z"
+    },
     {
       "id": "1bc0cc7426e30123781103def5e1e8fe3f62134a24b6224169a88c5b67ba0f32",
       "company": "Link Trading One Member Plc",
@@ -7700,29 +7724,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/5f3d947be5d4e4f5fce1df50629c8175ebb820e7a78fdefd084bcdf1085b1beb.jpg",
       "text": "🏷️ Construction & Engineering | Private Sector\n\n🏢 Company: Golden Star Business Group\n🏬 About: Golden Star Business Group is a private company operating in the construction and engineering sector in Ethiopia.\n\n💼 Positions:\n1. Building Electrician\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Diploma in Electrical Engineering or related fields\n   - 4+ years of relevant experience as an Electrical Engineer\n   - Ability to diagnose complex technical issues quickly\n   - Ability to explain technical details to clients and colleagues\n   - Precision in electrical installations\n   - Ability to work under demanding on-site conditions\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 12, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15825",
       "posted": "2026-11-05T13:53:04.744837Z"
-    },
-    {
-      "id": "377f36c79d2e47535f69ed4407ba90652a8c20af80091cbc80183a5d99faf782",
-      "company": "Camara Education Ethiopia",
-      "about": "Camara Education Ethiopia provides digital education solutions and promotes technology-driven learning across Ethiopia.",
-      "positions": [
-        "Technology Specialist"
-      ],
-      "category": [
-        "Construction & Engineering",
-        "Technology & IT"
-      ],
-      "deadline": "Nov 23, 2026",
-      "link": "https://t.me/ethiojobsofficial/15820",
-      "contact": "",
-      "application_method": "See the original vacancy announcement",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/ethiojobsofficial/15820",
-      "apply_href": "https://t.me/ethiojobsofficial/15820",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/377f36c79d2e47535f69ed4407ba90652a8c20af80091cbc80183a5d99faf782.jpg",
-      "text": "🏷️ Technology & IT | Education\n\n🏢 Company: Camara Education Ethiopia\n🏬 About: Camara Education Ethiopia provides digital education solutions and promotes technology-driven learning across Ethiopia.\n\n💼 Positions:\n1. Technology Specialist\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s Degree in Computer Science, Software Engineering, Computer Engineering, Information Technology, Information Systems, Electrical/Electronics Engineering, Data Science, Artificial Intelligence, Educational Technology, or a related field\n   - Master’s Degree in a relevant field is an advantage\n   - 3–4 years of professional experience in AI, software, systems, Educational Technology, or related roles\n   - Demonstrated experience in software development, deployment, or support of ICT systems in multiple locations, preferably including field or low‑connectivity settings\n   - Proven experience designing and delivering digital skills and AI training\n\n📊 Vacancy Count: 2\n📅 Deadline: Nov 23, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15820",
-      "posted": "2026-11-05T13:51:26.198555Z"
     }
   ]
 }
