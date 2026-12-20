@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-20T08:59:02.600789Z",
+  "updated": "2026-12-20T08:59:49.273932Z",
   "jobs": [
+    {
+      "id": "7e598c54671bfc21b4a7a2845311f4c1c79d569b0cac3c83fdb7a2c922a851cd",
+      "company": "Xyz engineering & Trading PLC",
+      "about": "A private Ethiopian company providing engineering services and trading solutions.",
+      "positions": [
+        "Electrical Engineer",
+        "Technician (Electrician)"
+      ],
+      "category": [
+        "Construction & Engineering"
+      ],
+      "deadline": "Dec 28, 2026",
+      "link": "",
+      "contact": "",
+      "application_method": "Apply in person — o meet the requirements should register in person within 10 consecutive working days from the date of this announcement. Please bring your original educational credentials, along with a photocopy, plus any work experience and training documents and a copy of your National ID, to Bole Abyssinia Plaza Building, Office No. 104.",
+      "apply_type": "in_person",
+      "apply_value": "",
+      "apply_href": "",
+      "source_url": "",
+      "image": null,
+      "text": "🏷️ Construction & Engineering\n\n🏢 Company: Xyz engineering & Trading PLC\n🏬 About: A private Ethiopian company providing engineering services and trading solutions.\n\n💼 Positions:\n1. Electrical Engineer\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree in Electrical Engineering or a related field\n   - Minimum 1 year of experience in electrical power control, electrical installation, or a similar field\n   - Any gender (priority given to women)\n   - Salary: Negotiable\n\n2. Technician (Electrician)\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Graduate of a technical and vocational program (TVET) in Electrical Installation and Industrial Installation, Level 2 or above\n   - Minimum 6 months of experience in building installation, industrial installation, or control systems (preferred)\n   - Any gender\n   - Salary: Negotiable\n\n📊 Vacancy Count: 20\n📅 Deadline: Dec 28, 2026\n\n📝 Application Method: Apply in person — o meet the requirements should register in person within 10 consecutive working days from the date of this announcement. Please bring your original educational credentials, along with a photocopy, plus any work experience and training documents and a copy of your National ID, to Bole Abyssinia Plaza Building, Office No. 104.",
+      "posted": "2026-12-20T08:59:42.840882Z"
+    },
     {
       "id": "15ab70c1a155b5dc77feccd81b71fdcc35434a3847e90f2aa8faba12dd17c0dc",
       "company": "Micro Pharma PLC",
@@ -7699,31 +7722,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/a00a1b92f052690f73287d8dbb91a412887ba75a6b8aaa8a335406b2121d742b.jpg",
       "text": "🏷️ Construction & Engineering | Private Sector\n\n🏢 Company: Top Beverages Industries Trading\n🏬 About: A private company operating in the beverage industry in Ethiopia.\n\n💼 Positions:\n1. Office Engineer\n   📍 Location: Mettu, Jimma, Bishoftu, Adama\n   🎓 Requirements:\n   - BSc degree in Civil Engineering, Construction Engineering, or related engineering fields\n   - Minimum 4 years of relevant work experience\n\n📊 Vacancy Count: 5\n💼 Employment Type: Mid Level (3-5 years)\n📅 Deadline: Nov 05, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15718",
       "posted": "2026-11-05T13:49:24.458981Z"
-    },
-    {
-      "id": "3c852f83a8dcf1950a80ea2f385f383bb847041964cf467c8c7185275616175b",
-      "company": "International Committee of the Red Cross (ICRC)",
-      "about": "A neutral, independent humanitarian organization that provides protection and assistance to victims of armed conflict and other situations of violence.",
-      "positions": [
-        "ICT Specialist",
-        "Amharic, Oromo & Tigrinya Interpreter",
-        "Economic Security Generalist",
-        "Supervisor"
-      ],
-      "category": [
-        "Private Sector"
-      ],
-      "deadline": "",
-      "link": "https://harmeejobs.com/jobs",
-      "contact": "",
-      "application_method": "Apply via source job page",
-      "apply_type": "link",
-      "apply_value": "https://harmeejobs.com/jobs",
-      "apply_href": "https://harmeejobs.com/jobs",
-      "source_url": "https://👇👇👉www.harmeejobs.com",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/3c852f83a8dcf1950a80ea2f385f383bb847041964cf467c8c7185275616175b.jpg",
-      "text": "🏷️ NGO / International | Technology & IT\n\n🏢 Company: International Committee of the Red Cross (ICRC)\n🏬 About: A neutral, independent humanitarian organization that provides protection and assistance to victims of armed conflict and other situations of violence.\n\n💼 Positions:\n1. ICT Specialist\n   🎓 Requirements:\n   - (No specific requirements listed)\n\n2. Amharic, Oromo & Tigrinya Interpreter\n   🎓 Requirements:\n   - (No specific requirements listed)\n\n3. Economic Security Generalist\n   🎓 Requirements:\n   - (No specific requirements listed)\n\n4. Supervisor\n   🎓 Requirements:\n   - (No specific requirements listed)\n\n📝 Description: The International Committee of the Red Cross (ICRC) is recruiting for several vacant positions across various functional areas.\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://harmeejobs.com/jobs\n\nSOURCE JOB PAGE:\nhttps://harmeejobs.com",
-      "posted": "2026-11-05T13:20:58.344334Z"
     }
   ]
 }
