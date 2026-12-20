@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-20T08:58:50.322851Z",
+  "updated": "2026-12-20T08:59:02.600789Z",
   "jobs": [
+    {
+      "id": "15ab70c1a155b5dc77feccd81b71fdcc35434a3847e90f2aa8faba12dd17c0dc",
+      "company": "Micro Pharma PLC",
+      "about": "A private pharmaceutical company operating in Ethiopia, manufacturing and distributing medicines.",
+      "positions": [
+        "Pharmaceutical Warehouse Officer"
+      ],
+      "category": [
+        "Healthcare",
+        "Logistics & Supply Chain"
+      ],
+      "deadline": "Dec 29, 2026",
+      "link": "",
+      "contact": "hr@micro-pharma.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "hr@micro-pharma.com",
+      "apply_href": "mailto:hr@micro-pharma.com",
+      "source_url": "",
+      "image": null,
+      "text": "🏷️ Healthcare | Logistics & Supply Chain\n\n🏢 Company: Micro Pharma PLC\n🏬 About: A private pharmaceutical company operating in Ethiopia, manufacturing and distributing medicines.\n\n💼 Positions:\n1. Pharmaceutical Warehouse Officer\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Diploma or Degree in Pharmacy (Druggist or Pharmacy Technician preferred)\n   - 1-2 years of experience in pharmaceutical warehouse management, medical supply storage, or pharmaceutical inventory control\n   - Good knowledge of pharmaceutical storage standards and regulatory requirements\n   - Familiarity with import documentation and batch tracking systems (advantage)\n   - Proficiency in MS Excel and inventory management systems\n   - Strong attention to detail and accuracy\n   - Good organizational and communication skills\n   - High level of integrity and accountability\n   - Competencies: inventory control, regulatory compliance, documentation accuracy, analytical and reporting skills, time management, teamwork and coordination\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 29, 2026\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: hr@micro-pharma.com",
+      "posted": "2026-12-20T08:58:58.064886Z"
+    },
     {
       "id": "36369e8704036827d69f36ae5efe5bcbf12d368fae483e2acabb9ca2c61aa37e",
       "company": "Maedot",
@@ -7701,29 +7724,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/3c852f83a8dcf1950a80ea2f385f383bb847041964cf467c8c7185275616175b.jpg",
       "text": "🏷️ NGO / International | Technology & IT\n\n🏢 Company: International Committee of the Red Cross (ICRC)\n🏬 About: A neutral, independent humanitarian organization that provides protection and assistance to victims of armed conflict and other situations of violence.\n\n💼 Positions:\n1. ICT Specialist\n   🎓 Requirements:\n   - (No specific requirements listed)\n\n2. Amharic, Oromo & Tigrinya Interpreter\n   🎓 Requirements:\n   - (No specific requirements listed)\n\n3. Economic Security Generalist\n   🎓 Requirements:\n   - (No specific requirements listed)\n\n4. Supervisor\n   🎓 Requirements:\n   - (No specific requirements listed)\n\n📝 Description: The International Committee of the Red Cross (ICRC) is recruiting for several vacant positions across various functional areas.\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://harmeejobs.com/jobs\n\nSOURCE JOB PAGE:\nhttps://harmeejobs.com",
       "posted": "2026-11-05T13:20:58.344334Z"
-    },
-    {
-      "id": "c674df5245321930010577f69f795cb363710f7a712c367a928e44b8fa1afa70",
-      "company": "Oromia Bank S.C.",
-      "about": "Oromia Bank S.C. is a commercial bank in Ethiopia, offering a range of banking services including interest‑free banking.",
-      "positions": [
-        "Associate Branch Sales & Customer Service Officer (Fresh Graduates)"
-      ],
-      "category": [
-        "Fresh Graduate",
-        "Banking & Finance"
-      ],
-      "deadline": "Nov 7, 2026",
-      "link": "",
-      "contact": "@share",
-      "application_method": "Apply by contacting via Telegram",
-      "apply_type": "telegram",
-      "apply_value": "@share",
-      "apply_href": "https://t.me/share",
-      "source_url": "https://effoysira.com/oromia-bank-s-c-job-vacancy-2026",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/c674df5245321930010577f69f795cb363710f7a712c367a928e44b8fa1afa70.jpg",
-      "text": "🏷️ Fresh Graduate | Banking & Finance\n\n🏢 Company: Oromia Bank S.C.\n🏬 About: Oromia Bank S.C. is a commercial bank in Ethiopia, offering a range of banking services including interest‑free banking.\n\n💼 Positions:\n1. Associate Branch Sales & Customer Service Officer (Fresh Graduates)\n   📍 Location: Nekemte District\n   🎓 Requirements:\n   - BA degree in Accounting, Finance, Management, Business Management, Marketing, Economics, Banking & Finance, Entrepreneurship, Investment Management, Cooperative Accounting, Auditing, Cooperative Business Management, Public Administration, or related fields.\n   - Must be a 2026 graduate who passed the exit examination.\n   - Age not over 30 years.\n   - Proficiency in Afaan Oromo (mandatory); knowledge of Amharic and English preferred.\n   - Knowledge of Sharia law and interest‑free banking is encouraged.\n   - No prior work experience required.\n   - Core competencies: perseverance, continuous learning, teamwork, integrity and trust, customer focus.\n   - Individual competencies: action oriented, interpersonal skills, problem solving.\n   - Technical competencies: customer service, IFB operations, products and services, knowledge of Sharia principles.\n\n📍 Location: Nekemte District\n💰 Salary: According to Oromia Bank’s salary and benefit policy.\n📝 Description: Oromia Bank invites qualified fresh graduates to join as Associate Branch Sales & Customer Service Officers at its branches in Nekemte District.\n💼 Employment Type: Permanent employment after satisfactory completion of the probation period.\n📅 Deadline: Nov 7, 2026\n\n📝 Application Method: Apply by contacting via Telegram\n📞 Contact: @share",
-      "posted": "2026-11-05T13:20:28.731632Z"
     }
   ]
 }
