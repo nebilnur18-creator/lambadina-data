@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-20T09:01:04.198212Z",
+  "updated": "2026-12-20T09:01:17.160388Z",
   "jobs": [
+    {
+      "id": "f337b39e07284dd34849672b167e3ae9674f3fd8bd8342fdc3d5978b5b5b81e4",
+      "company": "Coffeenet Trading PLC",
+      "about": "Coffeenet Trading PLC is a private trading company operating in Ethiopia.",
+      "positions": [
+        "Tender Technical & Documentation Officer"
+      ],
+      "category": [
+        "Fresh Graduate",
+        "Construction & Engineering"
+      ],
+      "deadline": "Dec 31, 2026",
+      "link": "",
+      "contact": "coffeenettradingplc@gmail.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "coffeenettradingplc@gmail.com",
+      "apply_href": "mailto:coffeenettradingplc@gmail.com",
+      "source_url": "",
+      "image": null,
+      "text": "🏷️ Private Sector | Fresh Graduate\n\n🏢 Company: Coffeenet Trading PLC\n🏬 About: Coffeenet Trading PLC is a private trading company operating in Ethiopia.\n\n💼 Positions:\n1. Tender Technical & Documentation Officer\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree in Engineering, Supply Chain, Business Administration, or a related field\n   - 1–2 years of experience in tender preparation, bid compilation, or procurement support (detail‑oriented fresh graduates with strong Excel and documentation skills are also considered)\n   - Proficiency in Microsoft Office suite\n   - Strong written and spoken English and Amharic\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 31, 2026\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: coffeenettradingplc@gmail.com",
+      "posted": "2026-12-20T09:01:11.961656Z"
+    },
     {
       "id": "d8ac464a26a6d072c08164a00d75185232b5846b9e22a378d45f11428d5c62c0",
       "company": "Teklehaimanot General Hospital",
@@ -7702,28 +7725,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/ff2c7655f5c24f8fff13c72ca1e44f97020ff70775889d207960fc73863cc409.jpg",
       "text": "🏷️ Healthcare | NGO / International\n\n🏢 Company: Pharo Foundation\n🏬 About: Pharo Foundation is a non‑profit organization focused on health and community development in Ethiopia.\n\n💼 Positions:\n1. Clinical Officer\n   📍 Location: Homosha, Ethiopia - BGRS\n   🎓 Requirements:\n   - Degree in Clinical Medicine and Surgery or Clinical Medicine and Community Health from a recognized institution\n   - Valid registration with the Clinical Officers' Council (or equivalent regulatory body) and a current practicing license\n   - Certificate in Computer Application Skills from a recognized institution\n   - Current First Aid and CPR certification\n   - Minimum of two (2) years of clinical experience post‑registration\n   - Experience working with adolescents or in a school, residential, or community health setting (strongly preferred)\n   - Prior experience in a boarding school or residential institution (added advantage)\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 06, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15832",
       "posted": "2026-11-05T13:53:47.382318Z"
-    },
-    {
-      "id": "5f3d947be5d4e4f5fce1df50629c8175ebb820e7a78fdefd084bcdf1085b1beb",
-      "company": "Golden Star Business Group",
-      "about": "Golden Star Business Group is a private company operating in the construction and engineering sector in Ethiopia.",
-      "positions": [
-        "Building Electrician"
-      ],
-      "category": [
-        "Construction & Engineering"
-      ],
-      "deadline": "Nov 12, 2026",
-      "link": "https://t.me/ethiojobsofficial/15825",
-      "contact": "",
-      "application_method": "See the original vacancy announcement",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/ethiojobsofficial/15825",
-      "apply_href": "https://t.me/ethiojobsofficial/15825",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/5f3d947be5d4e4f5fce1df50629c8175ebb820e7a78fdefd084bcdf1085b1beb.jpg",
-      "text": "🏷️ Construction & Engineering | Private Sector\n\n🏢 Company: Golden Star Business Group\n🏬 About: Golden Star Business Group is a private company operating in the construction and engineering sector in Ethiopia.\n\n💼 Positions:\n1. Building Electrician\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Diploma in Electrical Engineering or related fields\n   - 4+ years of relevant experience as an Electrical Engineer\n   - Ability to diagnose complex technical issues quickly\n   - Ability to explain technical details to clients and colleagues\n   - Precision in electrical installations\n   - Ability to work under demanding on-site conditions\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 12, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15825",
-      "posted": "2026-11-05T13:53:04.744837Z"
     }
   ]
 }
