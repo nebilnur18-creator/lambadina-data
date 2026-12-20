@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-20T09:03:30.329543Z",
+  "updated": "2026-12-20T09:03:41.009690Z",
   "jobs": [
+    {
+      "id": "d6b32f2e0d2bb21febfa94197a796e7dd3e4ffb679b4e757328d3eb0df6099a2",
+      "company": "Yonathan BT PLC",
+      "about": "Yonathan BT PLC is a private limited company operating in the FMCG sector, specializing in furniture manufacturing.",
+      "positions": [
+        "Marketing Manager"
+      ],
+      "category": [
+        "Executive"
+      ],
+      "deadline": "Dec 29, 2026",
+      "link": "https://forms.gle/G6AvXGeCqo5S913x5",
+      "contact": "",
+      "application_method": "Apply by filling out the Google Form",
+      "apply_type": "form",
+      "apply_value": "https://forms.gle/G6AvXGeCqo5S913x5",
+      "apply_href": "https://forms.gle/G6AvXGeCqo5S913x5",
+      "source_url": "",
+      "image": null,
+      "text": "🏷️ Private Sector\n\n🏢 Company: Yonathan BT PLC\n🏬 About: Yonathan BT PLC is a private limited company operating in the FMCG sector, specializing in furniture manufacturing.\n\n💼 Positions:\n1. Marketing Manager\n   📍 Location: Addis Ababa, Winget\n   🎓 Requirements:\n   - Bachelor’s or Master’s degree in Marketing Management, Business Administration, or a related field\n   - Minimum 5 years of relevant work experience\n   - At least 3 years of managerial or supervisory experience\n   - Experience in furniture manufacturing or related industries is an advantage\n   - Strong marketing and business development skills\n   - Excellent communication and negotiation skills\n   - Leadership and team management abilities\n   - Market research and analytical skills\n   - Customer relationship management skills\n   - Financial and budget management skills\n\n📊 Vacancy Count: 2\n📅 Deadline: Dec 29, 2026\n\n📝 Application Method: Apply by filling out the Google Form\n🔗 Link: https://forms.gle/G6AvXGeCqo5S913x5",
+      "posted": "2026-12-20T09:03:37.847676Z"
+    },
     {
       "id": "38158806061f278c9c87138811e1d581ba3d79524a180b65e04c97fb36526f0a",
       "company": "Digaf & Micro-Credit Provider SC",
@@ -7699,33 +7721,6 @@
       "image": null,
       "text": "🏷️ Construction & Engineering | Private Sector\n\n🏢 Company: Individual/Private Employer\n🏬 About: A private construction firm operating in Ethiopia, specializing in civil engineering projects.\n\n💼 Positions:\n1. Project Manager\n   📍 Location: Bonga, Jijiga\n   🎓 Requirements:\n   - Bachelor’s Degree in Civil Engineering or related field\n   - Minimum 6 years of relevant work experience\n   - Ability to prepare and update work programs, schedules, resource plans, and budgets\n   - Experience mobilizing and managing staff, equipment, and materials\n   - Strong coordination skills with foremen, engineers, surveyors, and operators\n   - Proficiency in preparing progress reports and managing costs, fuel use, and equipment utilization\n   - Effective communication with clients, consultants, and subcontractors\n\n📊 Vacancy Count: 2\n📅 Deadline: November 10, 2026\n\n📝 Application Method: Apply by contacting via Telegram\n📞 Contact: @hahujobs_bot",
       "posted": "2026-11-06T05:39:37.514507Z"
-    },
-    {
-      "id": "3f9782f9bae597fb8f078acae1faf604ed85e3955f93e7a65b96706294ada964",
-      "company": "Cooperative Bank of Oromia",
-      "about": "A regional commercial bank operating in Ethiopia, providing banking and financial services.",
-      "positions": [
-        "Information Security Risk and Compliance Analyst",
-        "Senior Information Security Risk and Compliance Analyst",
-        "Valuation Auditor",
-        "Senior Information Security Engineer",
-        "Principal Information Security Engineer",
-        "Data Protection Specialist"
-      ],
-      "category": [
-        "Banking & Finance"
-      ],
-      "deadline": "November 12, 2026",
-      "link": "https://effoysira.com/cooperative-bank-of-oromia-vacancy-2026/",
-      "contact": "",
-      "application_method": "Apply via source job page",
-      "apply_type": "link",
-      "apply_value": "https://effoysira.com/cooperative-bank-of-oromia-vacancy-2026/",
-      "apply_href": "https://effoysira.com/cooperative-bank-of-oromia-vacancy-2026/",
-      "source_url": "https://effoysira.com/cooperative-bank-of-oromia-vacancy-2026/",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/3f9782f9bae597fb8f078acae1faf604ed85e3955f93e7a65b96706294ada964.jpg",
-      "text": "🏷️ Technology & IT | Banking & Finance\n\n🏢 Company: Cooperative Bank of Oromia\n🏬 About: A regional commercial bank operating in Ethiopia, providing banking and financial services.\n\n💼 Positions:\n1. Information Security Risk and Compliance Analyst\n2. Senior Information Security Risk and Compliance Analyst\n3. Valuation Auditor\n4. Senior Information Security Engineer\n5. Principal Information Security Engineer\n6. Data Protection Specialist\n\n📝 Description: Cooperative Bank of Oromia is seeking qualified professionals for multiple information security, audit, and engineering roles.\n\n📅 Deadline: November 12, 2026\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://effoysira.com/cooperative-bank-of-oromia-vacancy-2026/",
-      "posted": "2026-11-06T05:39:23.216975Z"
     }
   ]
 }
