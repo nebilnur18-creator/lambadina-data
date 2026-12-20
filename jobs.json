@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-20T09:01:28.270799Z",
+  "updated": "2026-12-20T09:01:40.595710Z",
   "jobs": [
+    {
+      "id": "90c19a1ad80d11dc9509d8c67c717b65ad3165bd7b97cc0c098274f98075fb4d",
+      "company": "Private Company-T",
+      "about": "A private company operating in the automotive engineering sector in Ethiopia.",
+      "positions": [
+        "Technical Services Manager"
+      ],
+      "category": [
+        "Construction & Engineering",
+        "Executive"
+      ],
+      "deadline": "Jan 01, 2027",
+      "link": "https://forms.gle/WP5eeCa3VmsNY41v5",
+      "contact": "",
+      "application_method": "Apply by filling out the Google Form",
+      "apply_type": "form",
+      "apply_value": "https://forms.gle/WP5eeCa3VmsNY41v5",
+      "apply_href": "https://forms.gle/WP5eeCa3VmsNY41v5",
+      "source_url": "",
+      "image": null,
+      "text": "🏷️ Construction & Engineering | Technology & IT\n\n🏢 Company: Private Company-T\n🏬 About: A private company operating in the automotive engineering sector in Ethiopia.\n\n💼 Positions:\n1. Technical Services Manager\n   📍 Location: Addis Ababa, Ethiopia\n   🎓 Requirements:\n   - Educational level: BSc or MSc in Automotive Engineering, Mechanical Engineering, or a related field\n   - Experience: 10 years (BSc) or 8 years (MSc)\n   - Leadership, analytical, problem‑solving, and communication skills\n\n📊 Vacancy Count: 1\n📅 Deadline: Jan 01, 2027\n\n📝 Application Method: Apply by filling out the Google Form\n🔗 Link: https://forms.gle/WP5eeCa3VmsNY41v5",
+      "posted": "2026-12-20T09:01:36.122968Z"
+    },
     {
       "id": "88ef87d7ebd78f074f1c9764746dbba3b8843fa6c4fd72e8fec54f209fc4ac4b",
       "company": "Repi Soap & Detergent PLC",
@@ -7701,29 +7724,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/e6337def14fc0c5046ce6f629fb82db59aaa76262cb440d8ff7efb6cfd69d7d6.jpg",
       "text": "🏷️ Healthcare | NGO / International\n\n🏢 Company: Common Vision for Development Association\n🏬 About: A development‑focused non‑governmental organization that implements health and community projects in Ethiopia.\n\n💼 Positions:\n1. Midwifery Nurse\n   📍 Location: CVDA Medium Clinic, Hawassa City\n   🎓 Requirements:\n   - BSc Degree in Midwifery from a recognized and accredited higher education institution; OR Diploma in Midwifery from a recognized and accredited institution.\n   - Valid and renewed professional midwifery license/registration from the relevant Ethiopian regulatory authority; authorized to practice within the scope of qualification and license.\n   - BSc Midwife: at least two years of relevant clinical experience after graduation and professional licensing.\n   - Diploma Midwife: at least three years of relevant clinical experience after graduation and professional licensing.\n   - Experience in maternal and child health, antenatal care, postnatal care, family planning, reproductive health or hospital/health centre settings.\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 10, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15796",
       "posted": "2026-11-06T05:36:02.719896Z"
-    },
-    {
-      "id": "4ee41709d68457625dcd6bda90bb5c07cf8f956759d12ac8de421f0911f98078",
-      "company": "ZamZam Bank",
-      "about": "ZamZam Bank is a private Ethiopian bank providing interest‑free banking and financial inclusion services.",
-      "positions": [
-        "Store Keeper I"
-      ],
-      "category": [
-        "Banking & Finance",
-        "Logistics & Supply Chain"
-      ],
-      "deadline": "Nov 11, 2026",
-      "link": "https://t.me/ethiojobsofficial/15833",
-      "contact": "",
-      "application_method": "See the original vacancy announcement",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/ethiojobsofficial/15833",
-      "apply_href": "https://t.me/ethiojobsofficial/15833",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/4ee41709d68457625dcd6bda90bb5c07cf8f956759d12ac8de421f0911f98078.jpg",
-      "text": "🏷️ Banking & Finance | Logistics & Supply Chain\n\n🏢 Company: ZamZam Bank\n🏬 About: ZamZam Bank is a private Ethiopian bank providing interest‑free banking and financial inclusion services.\n\n💼 Positions:\n1. Store Keeper I\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Diploma/Level IV in Supply Chain & Logistic Management, Property Management, Management, Accounting or related business fields\n   - Minimum 3 years of relevant experience\n   - COC certificate\n   - Mid‑level (3‑5 years) experience\n\n📍 Location: Addis Ababa\n📝 Description: Purpose‑Driven Career – contribute to the development of interest‑free banking and financial inclusion in Ethiopia. Professional Growth – develop leadership, technical and professional capabilities. Innovation – participate in digital transformation and modern banking services. Impact – help expand access to financial services and economic opportunity. Purposeful Culture – work in an organization founded on ethical values, professionalism, inclusiveness and social responsibility.\n📊 Vacancy Count: 1\n📅 Deadline: Nov 11, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15833",
-      "posted": "2026-11-05T13:54:13.848029Z"
     }
   ]
 }
