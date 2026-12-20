@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-20T09:00:25.591181Z",
+  "updated": "2026-12-20T09:00:37.643280Z",
   "jobs": [
+    {
+      "id": "3dfec9d896fce2f23d7ba1fa0982a4db95bab800d611586abf484485d744cacd",
+      "company": "Tana Engineering PLC",
+      "about": "A private engineering company operating in Ethiopia, providing construction and engineering services.",
+      "positions": [
+        "Senior Accountant"
+      ],
+      "category": [
+        "Construction & Engineering"
+      ],
+      "deadline": "Dec 29, 2026",
+      "link": "",
+      "contact": "hrecdd@gmail.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "hrecdd@gmail.com",
+      "apply_href": "mailto:hrecdd@gmail.com",
+      "source_url": "",
+      "image": null,
+      "text": "🏷️ Banking & Finance | Private Sector\n\n🏢 Company: Tana Engineering PLC\n🏬 About: A private engineering company operating in Ethiopia, providing construction and engineering services.\n\n💼 Positions:\n1. Senior Accountant\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - BA in Accounting or Finance\n   - Minimum 5 years of relevant experience\n   - Experience with Odoo software is advantageous\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 29, 2026\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: hrecdd@gmail.com",
+      "posted": "2026-12-20T09:00:33.296962Z"
+    },
     {
       "id": "7508c61b9cdf561019335c4dd192fbc3c61acdfa0767e608af12a801e96f135a",
       "company": "Brothers of Good Work Women Empowerment Center (BGW-WEC)",
@@ -7701,29 +7723,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/2a8419b8ea073a48748d4413cc7ba2e46e141e38299715e54940801ff073113d.jpg",
       "text": "🏷️ Healthcare | Education\n\n🏢 Company: Dugda Children’s and Family Charitable Organization (DCFCO)\n🏬 About: A charitable organization dedicated to improving health and education outcomes for children and families in Ethiopia.\n\n💼 Positions:\n1. Capacity Building Specialist\n   📍 Location: Meki (travel to supported woredas and SNUs)\n   🎓 Requirements:\n   - Bachelor’s degree in Public Health, Nursing, Health Services Management, Education/Training, or a related field (Master’s degree advantageous)\n   - Minimum 5 years of experience in public health, HIV programming, capacity building, or health systems strengthening\n   - Proven experience in capacity assessment, training design and delivery, and mentoring or supportive supervision\n   - Experience working with woreda health offices, health facilities, and community structures\n   - Experience in donor‑funded HIV programs (highly desirable)\n   - Experience with transition or sustainability work (advantageous)\n   - Strong facilitation, coordination, and reporting skills\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 15, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15812",
       "posted": "2026-11-05T13:50:59.469815Z"
-    },
-    {
-      "id": "2ceb98086ee77504a9aff11728911fb7ed417d3550c5cb7d01ed080fcf0a5a40",
-      "company": "Common Vision for Development Association",
-      "about": "A development-focused non-governmental organization that implements health and community projects in Ethiopia.",
-      "positions": [
-        "Clinical Head"
-      ],
-      "category": [
-        "NGO / International",
-        "Healthcare"
-      ],
-      "deadline": "Nov 10, 2026",
-      "link": "https://t.me/ethiojobsofficial/15795",
-      "contact": "",
-      "application_method": "See the original vacancy announcement",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/ethiojobsofficial/15795",
-      "apply_href": "https://t.me/ethiojobsofficial/15795",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/2ceb98086ee77504a9aff11728911fb7ed417d3550c5cb7d01ed080fcf0a5a40.jpg",
-      "text": "🏷️ Healthcare | NGO / International\n\n🏢 Company: Common Vision for Development Association\n🏬 About: A development-focused non-governmental organization that implements health and community projects in Ethiopia.\n\n💼 Positions:\n1. Clinical Head\n   📍 Location: CVDA Medium Clinic, Hawassa City\n   🎓 Requirements:\n   - Bachelor’s Degree (BSc) in Medical Laboratory Science from a recognized institution\n   - Minimum of 3 years post‑qualification experience in clinical laboratory services, preferably in primary health care, NGO‑supported, or private clinic settings\n   - Experience with HIV programs, including CD4 and viral load testing (highly desirable)\n   - Valid professional license or certification to practice as a Laboratory Technologist\n   - Practical skills in specimen collection, labeling, processing, storage, transportation, disposal, and routine laboratory testing within the authorized test menu\n   - Knowledge of hematology, clinical chemistry, urinalysis, parasitology, serology/immunology and microbiology\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 10, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15795",
-      "posted": "2026-11-05T13:50:36.857677Z"
     }
   ]
 }
