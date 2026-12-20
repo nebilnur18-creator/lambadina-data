@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-20T09:03:41.009690Z",
+  "updated": "2026-12-20T09:03:55.492650Z",
   "jobs": [
+    {
+      "id": "8f0c51f8cb741e34a74bb93256ac4bbbd52f9d7304fd577991fdb6260d3811e5",
+      "company": "BoldKore Consult PLC",
+      "about": "BoldKore Consult PLC is a private consulting firm offering economic research, advisory services, and expertise in gender equality, social inclusion, peacebuilding, and conflict studies in Ethiopia.",
+      "positions": [
+        "Economic Researcher",
+        "Consultant – Expert Roster (Gender Equality and Social Inclusion, Peacebuilding and Conflict Studies)"
+      ],
+      "category": [
+        "Fresh Graduate",
+        "Technology & IT"
+      ],
+      "deadline": "Dec 25, 2026",
+      "link": "",
+      "contact": "careers@boldkore.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "careers@boldkore.com",
+      "apply_href": "mailto:careers@boldkore.com",
+      "source_url": "",
+      "image": null,
+      "text": "🏷️ Fresh Graduate | Technology & IT\n\n🏢 Company: BoldKore Consult PLC  \n🏬 About: BoldKore Consult PLC is a private consulting firm offering economic research, advisory services, and expertise in gender equality, social inclusion, peacebuilding, and conflict studies in Ethiopia.  \n\n💼 Positions:  \n1. Economic Researcher  \n   📍 Location: Addis Ababa (Estimated)  \n   🎓 Requirements:  \n   - MA or BA in Economics (required)  \n   - Fresh graduates encouraged; prior professional experience not mandatory  \n   - Academic, research, or consulting experience is an advantage  \n   - Strong understanding of economic theory, econometrics, research methods, and quantitative & qualitative data analysis  \n   - Knowledge of statistical tools such as Stata, R, SPSS, NVivo, or advanced Excel (advantage)  \n   - Familiarity with digital data collection platforms like KoboToolbox or ODK (advantage)  \n   - Excellent written and spoken English; ability to prepare clear professional documents  \n   - Good analytical and research reporting skills  \n\n2. Consultant – Expert Roster (Gender Equality and Social Inclusion, Peacebuilding and Conflict Studies)  \n   📍 Location: Addis Ababa (Estimated)  \n   🎓 Requirements:  \n   - Strong analytical, critical‑thinking and technical report‑writing skills  \n   - Excellent written and verbal communication, stakeholder engagement and coordination skills  \n   - Ability to lead or collaborate with multidisciplinary teams and deliver high‑quality outputs within agreed timelines  \n   - Commitment to research ethics, confidentiality, safeguarding and context‑sensitive engagement  \n\n📊 Vacancy Count: 3  \n💼 Employment Type: Entry Level  \n📅 Deadline: Dec 25, 2026  \n\n📝 Application Method: Send your CV/application via email  \n📞 Contact: careers@boldkore.com",
+      "posted": "2026-12-20T09:03:49.526279Z"
+    },
     {
       "id": "d6b32f2e0d2bb21febfa94197a796e7dd3e4ffb679b4e757328d3eb0df6099a2",
       "company": "Yonathan BT PLC",
@@ -7698,29 +7722,6 @@
       "image": null,
       "text": "🏷️ Construction & Engineering | Private Sector\n\n🏢 Company: Dreamland Construction\n🏬 About: A construction company specializing in road and infrastructure projects in Ethiopia.\n\n💼 Positions:\n1. Asphalt and Structure Foreman\n   📍 Location: Bonga, Jijiga\n   🎓 Requirements:\n   - Diploma or Certificate in Road Construction Maintenance and Management, Civil & Urban Engineering, or related field\n   - 4 to 6 years of relevant work experience\n   - Ability to prepare surfaces, supervise asphalt laying, control mix temperature and thickness, supervise concrete work, build culverts and walls, check dimensions, and coordinate material delivery\n\n📊 Vacancy Count: 3\n📅 Deadline: November 10, 2026\n\n📝 Application Method: Apply by contacting via Telegram\n📞 Contact: @hahujobs_bot",
       "posted": "2026-11-06T05:39:53.640538Z"
-    },
-    {
-      "id": "8d48e081c040629f713ca2aefefd50054d97db149580ecb1f86c891c9297090e",
-      "company": "Individual/Private Employer",
-      "about": "A private construction firm operating in Ethiopia, specializing in civil engineering projects.",
-      "positions": [
-        "Project Manager"
-      ],
-      "category": [
-        "Construction & Engineering",
-        "Executive"
-      ],
-      "deadline": "November 10, 2026",
-      "link": "",
-      "contact": "@hahujobs_bot",
-      "application_method": "Apply by contacting via Telegram",
-      "apply_type": "telegram",
-      "apply_value": "@hahujobs_bot",
-      "apply_href": "https://t.me/hahujobs_bot",
-      "source_url": "https://hahu.jobs/jobs/0CX3uLrSZ76ArPK0",
-      "image": null,
-      "text": "🏷️ Construction & Engineering | Private Sector\n\n🏢 Company: Individual/Private Employer\n🏬 About: A private construction firm operating in Ethiopia, specializing in civil engineering projects.\n\n💼 Positions:\n1. Project Manager\n   📍 Location: Bonga, Jijiga\n   🎓 Requirements:\n   - Bachelor’s Degree in Civil Engineering or related field\n   - Minimum 6 years of relevant work experience\n   - Ability to prepare and update work programs, schedules, resource plans, and budgets\n   - Experience mobilizing and managing staff, equipment, and materials\n   - Strong coordination skills with foremen, engineers, surveyors, and operators\n   - Proficiency in preparing progress reports and managing costs, fuel use, and equipment utilization\n   - Effective communication with clients, consultants, and subcontractors\n\n📊 Vacancy Count: 2\n📅 Deadline: November 10, 2026\n\n📝 Application Method: Apply by contacting via Telegram\n📞 Contact: @hahujobs_bot",
-      "posted": "2026-11-06T05:39:37.514507Z"
     }
   ]
 }
