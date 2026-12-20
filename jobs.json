@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-20T08:58:39.879660Z",
+  "updated": "2026-12-20T08:58:50.322851Z",
   "jobs": [
+    {
+      "id": "36369e8704036827d69f36ae5efe5bcbf12d368fae483e2acabb9ca2c61aa37e",
+      "company": "Maedot",
+      "about": "Maedot is an organization dedicated to delivering social services and community development programs across Ethiopia.",
+      "positions": [
+        "Social Service Worker (SSW)"
+      ],
+      "category": [
+        "Education"
+      ],
+      "deadline": "Dec 25, 2026",
+      "link": "",
+      "contact": "maedot.eth@gmail.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "maedot.eth@gmail.com",
+      "apply_href": "mailto:maedot.eth@gmail.com",
+      "source_url": "",
+      "image": null,
+      "text": "🏷️ NGO / International\n\n🏢 Company: Maedot\n🏬 About: Maedot is an organization dedicated to delivering social services and community development programs across Ethiopia.\n\n💼 Positions:\n1. Social Service Worker (SSW)\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - University degree in social work, sociology, public health or related social sciences.\n   - Minimum three years of relevant professional experience.\n   - Experience in OVC programming, case management, HIV/AIDS services, child protection, community health, volunteer engagement, stakeholder coordination, monitoring, and reporting.\n   - Ability to speak the local language and understand local culture; familiarity with the assigned woreda/kebele is an advantage.\n   - Proficiency with case‑management forms, assessment tools, referral records, and basic program reporting tools.\n   - Strong communication skills.\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 25, 2026\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: maedot.eth@gmail.com",
+      "posted": "2026-12-20T08:58:47.706737Z"
+    },
     {
       "id": "c736e5992c236e7a91231697e14fc33ccdec6dc0a25507af8e28ed7cf765cbd9",
       "company": "Teklehaimanot General Hospital",
@@ -7702,28 +7724,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/c674df5245321930010577f69f795cb363710f7a712c367a928e44b8fa1afa70.jpg",
       "text": "🏷️ Fresh Graduate | Banking & Finance\n\n🏢 Company: Oromia Bank S.C.\n🏬 About: Oromia Bank S.C. is a commercial bank in Ethiopia, offering a range of banking services including interest‑free banking.\n\n💼 Positions:\n1. Associate Branch Sales & Customer Service Officer (Fresh Graduates)\n   📍 Location: Nekemte District\n   🎓 Requirements:\n   - BA degree in Accounting, Finance, Management, Business Management, Marketing, Economics, Banking & Finance, Entrepreneurship, Investment Management, Cooperative Accounting, Auditing, Cooperative Business Management, Public Administration, or related fields.\n   - Must be a 2026 graduate who passed the exit examination.\n   - Age not over 30 years.\n   - Proficiency in Afaan Oromo (mandatory); knowledge of Amharic and English preferred.\n   - Knowledge of Sharia law and interest‑free banking is encouraged.\n   - No prior work experience required.\n   - Core competencies: perseverance, continuous learning, teamwork, integrity and trust, customer focus.\n   - Individual competencies: action oriented, interpersonal skills, problem solving.\n   - Technical competencies: customer service, IFB operations, products and services, knowledge of Sharia principles.\n\n📍 Location: Nekemte District\n💰 Salary: According to Oromia Bank’s salary and benefit policy.\n📝 Description: Oromia Bank invites qualified fresh graduates to join as Associate Branch Sales & Customer Service Officers at its branches in Nekemte District.\n💼 Employment Type: Permanent employment after satisfactory completion of the probation period.\n📅 Deadline: Nov 7, 2026\n\n📝 Application Method: Apply by contacting via Telegram\n📞 Contact: @share",
       "posted": "2026-11-05T13:20:28.731632Z"
-    },
-    {
-      "id": "1cf3807f3f7ac9bbefa8c01a4186d2c884bb118ffd3849baa0f91a59e73d5f05",
-      "company": "Golden Star Business Group",
-      "about": "A private business group operating in Ethiopia, engaged in construction and related services.",
-      "positions": [
-        "Site Engineer"
-      ],
-      "category": [
-        "Construction & Engineering"
-      ],
-      "deadline": "Nov 12, 2026",
-      "link": "https://t.me/ethiojobsofficial/15824",
-      "contact": "",
-      "application_method": "See the original vacancy announcement",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/ethiojobsofficial/15824",
-      "apply_href": "https://t.me/ethiojobsofficial/15824",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/1cf3807f3f7ac9bbefa8c01a4186d2c884bb118ffd3849baa0f91a59e73d5f05.jpg",
-      "text": "🏷️ Construction & Engineering | Private Sector\n\n🏢 Company: Golden Star Business Group\n🏬 About: A private business group operating in Ethiopia, engaged in construction and related services.\n\n💼 Positions:\n1. Site Engineer\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - BSc in Civil Engineering or Diploma in Building Construction\n   - Minimum 4 years of relevant experience in building construction\n   - Strong foundation in engineering principles\n   - Knowledge of construction methods, processes, structural design, and building materials\n   - Familiarity with relevant construction regulations\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 12, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15824",
-      "posted": "2026-11-05T13:19:41.413993Z"
     }
   ]
 }
