@@ -1,6 +1,32 @@
 {
-  "updated": "2026-12-25T16:39:46.130841Z",
+  "updated": "2026-12-25T16:40:03.453111Z",
   "jobs": [
+    {
+      "id": "8515088594b3a5d1015c30ba046971cf43b853488b50ccc1fcd8a3762a60896e",
+      "company": "MSA Trading PLC",
+      "about": "A private Ethiopian trading and manufacturing company established in 2006, operating a factory in Kombolcha.",
+      "positions": [
+        "Accountant",
+        "Auditor",
+        "Audit Section Head",
+        "Manager – Commercial Import Execution Division"
+      ],
+      "category": [
+        "Logistics & Supply Chain",
+        "Executive"
+      ],
+      "deadline": "December 30, 2026",
+      "link": "",
+      "contact": "humanresource@msaethiopia.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "humanresource@msaethiopia.com",
+      "apply_href": "mailto:humanresource@msaethiopia.com",
+      "source_url": "https://effoysira.com/msa-trading-vacancy-fresh-graduates/",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/8515088594b3a5d1015c30ba046971cf43b853488b50ccc1fcd8a3762a60896e.jpg",
+      "text": "🏷️ Logistics & Supply Chain | Executive\n\n🏢 Company: MSA Trading PLC  \n🏬 About: A private Ethiopian trading and manufacturing company established in 2006, operating a factory in Kombolcha.  \n\n💼 Positions:  \n1. Accountant  \n   📍 Location: Addis Ababa (Estimated)  \n   🎓 Requirements:  \n   - First Degree in Accounting and Finance or related field  \n   - Minimum 1 year relevant work experience  \n\n2. Auditor  \n   📍 Location: Addis Ababa (Estimated)  \n   🎓 Requirements:  \n   - First Degree in Accounting or Accounting and Finance  \n   - At least 1 year experience in internal audit within manufacturing, transport, import/export, or external audit  \n\n3. Audit Section Head  \n   📍 Location: Kombolcha (Estimated)  \n   🎓 Requirements:  \n   - MA/BA in Accounting and Finance  \n   - 6 years relevant experience in manufacturing, transport, or import/export  \n   - 1 year supervisory experience  \n\n4. Manager – Commercial Import Execution Division  \n   📍 Location: Addis Ababa (Estimated)  \n   🎓 Requirements:  \n   - MA/BA in Business Administration or related field  \n   - 6–8 years relevant experience  \n   - 1 year supervisory experience  \n\n💰 Salary: Negotiable  \n📅 Deadline: December 30, 2026\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: humanresource@msaethiopia.com",
+      "posted": "2026-12-25T16:40:01.687229Z"
+    },
     {
       "id": "c1e2a2ad56db1aca1c4345e89f8030a01dd3a640b02479bc81ee357bc5406015",
       "company": "LR Ethiopia Medical Manufacturing PLC",
@@ -7701,29 +7727,6 @@
       "image": null,
       "text": "🏷️ NGO / International\n\n🏢 Company: International Rescue Committee\n🏬 About: A global humanitarian organization delivering emergency assistance, development programs, and advocacy for vulnerable populations.\n\n💼 Positions:\n1. Cash Programming Officer\n   🎓 Requirements:\n   - Bachelor’s degree and postgraduate degree in social science (economics, agricultural economics, marketing, rural development, banking, project management) or a related field\n   - Relevant experience as required by the position\n\n📅 Deadline: November 8th, 2026\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://elelanajobs.com/2026/11/04/international-rescue-committee-irc-9/",
       "posted": "2026-11-06T05:43:04.083252Z"
-    },
-    {
-      "id": "1064102f78fb49bbbb904712cec24ef37be27e106cbaade5f42fc4f09e7bdb57",
-      "company": "Individual/Private Employer",
-      "about": "A private employer operating in the auditing and financial services sector in Ethiopia.",
-      "positions": [
-        "Junior Internal Auditor",
-        "Internal Auditor"
-      ],
-      "category": [
-        "Private Sector"
-      ],
-      "deadline": "December 4, 2026",
-      "link": "https://elelanajobs.com/2026/11/04/talent-search-12/",
-      "contact": "",
-      "application_method": "Apply via source job page",
-      "apply_type": "link",
-      "apply_value": "https://elelanajobs.com/2026/11/04/talent-search-12/",
-      "apply_href": "https://elelanajobs.com/2026/11/04/talent-search-12/",
-      "source_url": "https://elelanajobs.com/2026/11/04/talent-search-12/",
-      "image": null,
-      "text": "🏷️ Banking & Finance | Fresh Graduate\n\n🏢 Company: Individual/Private Employer\n🏬 About: A private employer operating in the auditing and financial services sector in Ethiopia.\n\n💼 Positions:\n1. Junior Internal Auditor\n2. Internal Auditor\n\n📅 Deadline: December 4, 2026\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://elelanajobs.com/2026/11/04/talent-search-12/",
-      "posted": "2026-11-06T05:42:42.149383Z"
     }
   ]
 }
