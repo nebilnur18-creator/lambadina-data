@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-25T16:38:39.205562Z",
+  "updated": "2026-12-25T16:39:05.048828Z",
   "jobs": [
+    {
+      "id": "5d320b41cbea300abf7b23434eb40d15a1b39a3da33c8d59c099fe5652adbd8f",
+      "company": "Virtual Equb PLC",
+      "about": "Virtual Equb PLC is a fintech company offering digital savings and credit solutions in Ethiopia.",
+      "positions": [
+        "Finance Manager"
+      ],
+      "category": [
+        "Banking & Finance",
+        "Executive"
+      ],
+      "deadline": "Dec 29, 2026",
+      "link": "",
+      "contact": "info@ethioimpact.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "info@ethioimpact.com",
+      "apply_href": "mailto:info@ethioimpact.com",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/5d320b41cbea300abf7b23434eb40d15a1b39a3da33c8d59c099fe5652adbd8f.jpg",
+      "text": "🏷️ Banking & Finance | Executive\n\n🏢 Company: Virtual Equb PLC\n🏬 About: Virtual Equb PLC is a fintech company offering digital savings and credit solutions in Ethiopia.\n\n💼 Positions:\n1. Finance Manager\n   📍 Location: Addis Ababa, Meskel Flower\n   🎓 Requirements:\n   - Advanced Excel proficiency for financial modeling, pivot tables, advanced formulas, data analysis, and reporting.\n   - Strong hands‑on experience with ERP systems and solid understanding of proper accounting treatments.\n   - Relevant experience in banks, micro‑finance, fintech, or other financial institutions.\n   - Proven ability to manage daily reconciliations, payout controls, and fund segregation.\n   - High personal integrity, attention to detail, leadership skills to lead a small team and work under pressure.\n   - Bachelor’s degree in a related field.\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 29, 2026\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: info@ethioimpact.com",
+      "posted": "2026-12-25T16:39:02.494064Z"
+    },
     {
       "id": "8a5cf5e7a42c8cfc7600c5c73343be8db2835b38c9e8d35131b0022a7e3c9226",
       "company": "Habesha Breweries SC",
@@ -7700,28 +7723,6 @@
       "image": null,
       "text": "🏷️ Banking & Finance\n\n🏢 Company: Dashen Bank S.C.\n🏬 About: Dashen Bank S.C. is a private commercial bank in Ethiopia providing a range of banking and financial services.\n\n💼 Positions:\n1. Branch Business Manager I (Hawassa District – Arsi Bale Area, IFB‑Ali Branch)\n   📍 Location: Hawassa District, Arsi Bale Area (IFB‑Ali Branch)\n   🎓 Requirements:\n   - Bachelor’s degree in a business‑related field such as Marketing Management, Accounting, Management, Economics, Business Administration, Information Technology, or an equivalent discipline.\n\n📅 Deadline: November 12, 2026\n📝 Application Method: Apply via source job page\n🔗 Link: https://elelanajobs.com/2026/11/03/dashen-bank-s-cdashen-bank-s-c/",
       "posted": "2026-11-06T05:40:40.893175Z"
-    },
-    {
-      "id": "dd97eb7ea6c2dbe277f5a5a2c9ea50358d28f95101914366f0c2c0626d448505",
-      "company": "Individual/Private Employer",
-      "about": "An individual private employer seeking a skilled assistant mechanic.",
-      "positions": [
-        "Assistant Mechanic"
-      ],
-      "category": [
-        "Private Sector"
-      ],
-      "deadline": "",
-      "link": "",
-      "contact": "dagmawigirma08@gmail.com",
-      "application_method": "Send your CV/application via email",
-      "apply_type": "email",
-      "apply_value": "dagmawigirma08@gmail.com",
-      "apply_href": "mailto:dagmawigirma08@gmail.com",
-      "source_url": "",
-      "image": null,
-      "text": "🏷️ Private Sector\n\n🏢 Company: Individual/Private Employer\n🏬 About: An individual private employer seeking a skilled assistant mechanic.\n\n💼 Positions:\n1. Assistant Mechanic\n   📍 Location: Megenagna, Addis Ababa (Estimated)\n   🎓 Requirements:\n   - 1–1.5 years of relevant work experience\n   - Basic knowledge of mechanical work and vehicle maintenance\n   - Residence within approximately 7 km of Megenagna, Addis Ababa\n   - Willingness to learn and work as part of a team\n   - Punctual, responsible, and hardworking\n\n📍 Location: Megenagna, Addis Ababa (Estimated)\n💰 Salary: ETB 7,000 per month\n📝 Description: Assist with vehicle repairs and maintenance, identify mechanical problems, prepare tools, perform basic tasks under supervision, and maintain a clean, safe work environment.\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: dagmawigirma08@gmail.com",
-      "posted": "2026-11-06T05:40:18.299852Z"
     }
   ]
 }
