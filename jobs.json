@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-25T16:40:03.453111Z",
+  "updated": "2026-12-25T16:40:16.159775Z",
   "jobs": [
+    {
+      "id": "f6a05cb309519c9b29a4d779889df70f37c35233819cc2b4ef1908ab88df92e7",
+      "company": "MSA Trading PLC",
+      "about": "MSA Trading PLC is a private company operating in the trading sector in Ethiopia.",
+      "positions": [
+        "Auditor"
+      ],
+      "category": [
+        "Logistics & Supply Chain"
+      ],
+      "deadline": "Jan 03, 2027",
+      "link": "",
+      "contact": "humanresource@msaethiopia.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "humanresource@msaethiopia.com",
+      "apply_href": "mailto:humanresource@msaethiopia.com",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/f6a05cb309519c9b29a4d779889df70f37c35233819cc2b4ef1908ab88df92e7.jpg",
+      "text": "🏷️ Banking & Finance | Private Sector\n\n🏢 Company: MSA Trading PLC\n🏬 About: MSA Trading PLC is a private company operating in the trading sector in Ethiopia.\n\n💼 Positions:\n1. Auditor\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - 1st Degree in Accounting or Accounting and Finance\n   - At least 1 year of relevant experience in internal audit within manufacturing, transport, import/export, and external audit\n\n📊 Vacancy Count: 1\n📅 Deadline: Jan 03, 2027\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: humanresource@msaethiopia.com",
+      "posted": "2026-12-25T16:40:12.544293Z"
+    },
     {
       "id": "8515088594b3a5d1015c30ba046971cf43b853488b50ccc1fcd8a3762a60896e",
       "company": "MSA Trading PLC",
@@ -7704,29 +7726,6 @@
       "image": null,
       "text": "🏷️ NGO / International | Banking & Finance\n\n🏢 Company: VisionFund Micro-Finance Institution S.C.\n🏬 About: VisionFund is a micro‑finance institution that provides financial services and support to low‑income individuals and small businesses in Ethiopia.\n\n💼 Positions:\n1. Senior Partnership Officer\n   🎓 Requirements:\n   - \n\n2. Financial Controlling and Reporting Officer\n   🎓 Requirements:\n   - \n\n📅 Deadline: November 9th, 2026\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://elelanajobs.com/2026/11/04/visionfund-micro-finance-institution-s-c-14/",
       "posted": "2026-11-06T05:43:47.542717Z"
-    },
-    {
-      "id": "af93a57f72f9bfb537e6a93597ed42856eff6c1a614e8c21b43f7a24392c3568",
-      "company": "International Rescue Committee",
-      "about": "A global humanitarian organization delivering emergency assistance, development programs, and advocacy for vulnerable populations.",
-      "positions": [
-        "Cash Programming Officer"
-      ],
-      "category": [
-        "NGO / International",
-        "Banking & Finance"
-      ],
-      "deadline": "November 8th, 2026",
-      "link": "https://elelanajobs.com/2026/11/04/international-rescue-committee-irc-9/",
-      "contact": "",
-      "application_method": "Apply via source job page",
-      "apply_type": "link",
-      "apply_value": "https://elelanajobs.com/2026/11/04/international-rescue-committee-irc-9/",
-      "apply_href": "https://elelanajobs.com/2026/11/04/international-rescue-committee-irc-9/",
-      "source_url": "https://elelanajobs.com/2026/11/04/international-rescue-committee-irc-9/",
-      "image": null,
-      "text": "🏷️ NGO / International\n\n🏢 Company: International Rescue Committee\n🏬 About: A global humanitarian organization delivering emergency assistance, development programs, and advocacy for vulnerable populations.\n\n💼 Positions:\n1. Cash Programming Officer\n   🎓 Requirements:\n   - Bachelor’s degree and postgraduate degree in social science (economics, agricultural economics, marketing, rural development, banking, project management) or a related field\n   - Relevant experience as required by the position\n\n📅 Deadline: November 8th, 2026\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://elelanajobs.com/2026/11/04/international-rescue-committee-irc-9/",
-      "posted": "2026-11-06T05:43:04.083252Z"
     }
   ]
 }
