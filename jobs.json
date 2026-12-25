@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-25T16:40:55.099843Z",
+  "updated": "2026-12-25T16:41:08.733005Z",
   "jobs": [
+    {
+      "id": "4804ee796386fd21b2cee456fe1e09a7b44e7b48d3e4b951f6f17638372c7b30",
+      "company": "Boston Partners PLC / Kuriftu Resorts",
+      "about": "Boston Partners PLC operates Kuriftu Resorts, a hospitality brand providing hotel and resort services in Ethiopia.",
+      "positions": [
+        "Fast Food Chef"
+      ],
+      "category": [
+        "Healthcare"
+      ],
+      "deadline": "Jan 08, 2027",
+      "link": "",
+      "contact": "careers@kurifturesorts.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "careers@kurifturesorts.com",
+      "apply_href": "mailto:careers@kurifturesorts.com",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/4804ee796386fd21b2cee456fe1e09a7b44e7b48d3e4b951f6f17638372c7b30.jpg",
+      "text": "🏷️ Private Sector\n\n🏢 Company: Boston Partners PLC / Kuriftu Resorts\n🏬 About: Boston Partners PLC operates Kuriftu Resorts, a hospitality brand providing hotel and resort services in Ethiopia.\n\n💼 Positions:\n1. Fast Food Chef\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Minimum of 5 years of relevant professional experience as a Fast Food Chef.\n   - Proven experience in preparing burgers, pizzas, sandwiches, and other fast food items.\n\n📊 Vacancy Count: 1\n📅 Deadline: Jan 08, 2027\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: careers@kurifturesorts.com",
+      "posted": "2026-12-25T16:41:05.862145Z"
+    },
     {
       "id": "664ea17ef24be726445159a1f29a79807bf09b20cb8e19a7cf75431e63103f6f",
       "company": "Boston Partners PLC / Kuriftu Resorts",
@@ -7705,28 +7727,6 @@
       "image": null,
       "text": "🏷️ Private Sector | Banking & Finance\n\n🏢 Company: ABIG\n🏬 About: ABIG is a private company operating in the finance sector in Ethiopia.\n\n💼 Positions:\n1. Accountant\n   🎓 Requirements:\n   - BA in Accounting & Finance or a related field\n\n📅 Deadline: November 11, 2026\n📝 Application Method: Apply via source job page\n🔗 Link: https://elelanajobs.com/2026/11/05/abig-8/",
       "posted": "2026-11-06T05:53:51.386359Z"
-    },
-    {
-      "id": "49483577e8a2bcdbb18f43ce36268ba93578479db71b99c00ce48963a9aa98c0",
-      "company": "Marta Food Complex",
-      "about": "Marta Food Complex is a private company operating in the food manufacturing and services sector in Ethiopia.",
-      "positions": [
-        "General Manager"
-      ],
-      "category": [
-        "Executive"
-      ],
-      "deadline": "November 9th, 2026",
-      "link": "https://elelanajobs.com/2026/11/05/marta-food-complex/",
-      "contact": "",
-      "application_method": "Apply via source job page",
-      "apply_type": "link",
-      "apply_value": "https://elelanajobs.com/2026/11/05/marta-food-complex/",
-      "apply_href": "https://elelanajobs.com/2026/11/05/marta-food-complex/",
-      "source_url": "https://elelanajobs.com/2026/11/05/marta-food-complex/",
-      "image": null,
-      "text": "🏷️ Executive | Private Sector\n\n🏢 Company: Marta Food Complex\n🏬 About: Marta Food Complex is a private company operating in the food manufacturing and services sector in Ethiopia.\n\n💼 Positions:\n1. General Manager\n   🎓 Requirements:\n   - Master’s degree or higher in Management, Business Administration, Leadership, or a related field\n\n📅 Deadline: November 9th, 2026\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://elelanajobs.com/2026/11/05/marta-food-complex/",
-      "posted": "2026-11-06T05:48:27.234332Z"
     }
   ]
 }
