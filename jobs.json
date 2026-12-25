@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-25T16:42:56.666100Z",
+  "updated": "2026-12-25T16:43:15.202422Z",
   "jobs": [
+    {
+      "id": "0d4507e975dc0422abc9e3c5d4f238fdad474f5579b38fd4ddadb1f2c5880ff8",
+      "company": "REACH Ethiopia",
+      "about": "A non‑governmental organization implementing health programs in Ethiopia, focusing on disease control and public health research.",
+      "positions": [
+        "Consultant – Operational Effectiveness Evaluation of Community-Based TB"
+      ],
+      "category": [
+        "Executive"
+      ],
+      "deadline": "Jan 08, 2027",
+      "link": "",
+      "contact": "procurement@reachet.org.et",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "procurement@reachet.org.et",
+      "apply_href": "mailto:procurement@reachet.org.et",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/0d4507e975dc0422abc9e3c5d4f238fdad474f5579b38fd4ddadb1f2c5880ff8.jpg",
+      "text": "🏷️ Healthcare | Executive\n\n🏢 Company: REACH Ethiopia\n🏬 About: A non‑governmental organization implementing health programs in Ethiopia, focusing on disease control and public health research.\n\n💼 Positions:\n1. Consultant – Operational Effectiveness Evaluation of Community-Based TB\n   📍 Location: Afar\n   🎓 Requirements:\n   - MD or BSc in Health Sciences (or equivalent) with a Master's degree or higher in Public Health, Epidemiology, Biostatistics, or a related discipline.\n   - At least 10 years of relevant experience in TB programming, public health research, operational research, or program evaluation.\n   - Minimum of four TB‑related articles published as principal investigator, first author, or corresponding author in reputable international peer‑reviewed journals.\n   - Demonstrated expertise in designing and leading mixed‑methods evaluations, intervention studies, and implementation research.\n\n📊 Vacancy Count: 1\n📅 Deadline: Jan 08, 2027\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: procurement@reachet.org.et",
+      "posted": "2026-12-25T16:43:06.548980Z"
+    },
     {
       "id": "c211b1810729944a3b5832af6c3d144abdffd3cf4a24e48a7d75b554a30699de",
       "company": "Ethiopian Construction Works Corporation",
@@ -7663,31 +7685,6 @@
       "image": null,
       "text": "🏷️ Private Sector\n\n🏢 Company: Komari Beverage\n🏬 About: A beverage company operating in Ethiopia.\n\n💼 Positions:\n1. Regional Sales Manager (RSM)\n   🎓 Requirements:\n   - BA degree in sales, marketing, or a related field from a recognized institution\n\n📅 Deadline: November 21st, 2026\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://elelanajobs.com/2026/11/05/komari-beverage-8/",
       "posted": "2026-11-06T06:23:16.290098Z"
-    },
-    {
-      "id": "bf6a1de4e01edb724214559a49cfd62e05125cb0ba8293a1e8b59496a8ea494b",
-      "company": "Oromia Bank",
-      "about": "Oromia Bank is a commercial bank in Ethiopia offering a range of banking and financial services.",
-      "positions": [
-        "Administrative Assistant",
-        "CCTV Camera Operator",
-        "Legal Clerk",
-        "Driver I"
-      ],
-      "category": [
-        "Banking & Finance"
-      ],
-      "deadline": "11/11/2026",
-      "link": "https://elelanajobs.com/2026/11/05/oromia-bank-2/",
-      "contact": "",
-      "application_method": "Apply via source job page",
-      "apply_type": "link",
-      "apply_value": "https://elelanajobs.com/2026/11/05/oromia-bank-2/",
-      "apply_href": "https://elelanajobs.com/2026/11/05/oromia-bank-2/",
-      "source_url": "https://elelanajobs.com/2026/11/05/oromia-bank-2/",
-      "image": null,
-      "text": "🏷️ Banking & Finance | Private Sector\n\n🏢 Company: Oromia Bank\n🏬 About: Oromia Bank is a commercial bank in Ethiopia offering a range of banking and financial services.\n\n💼 Positions:\n1. Administrative Assistant\n\n2. CCTV Camera Operator\n\n3. Legal Clerk\n\n4. Driver I\n\n📅 Deadline: 11/11/2026\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://elelanajobs.com/2026/11/05/oromia-bank-2/",
-      "posted": "2026-11-06T06:22:51.113201Z"
     }
   ]
 }
