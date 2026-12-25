@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-25T16:40:42.573838Z",
+  "updated": "2026-12-25T16:40:55.099843Z",
   "jobs": [
+    {
+      "id": "664ea17ef24be726445159a1f29a79807bf09b20cb8e19a7cf75431e63103f6f",
+      "company": "Boston Partners PLC / Kuriftu Resorts",
+      "about": "A private hospitality company operating Kuriftu Resorts and providing tourism services across Ethiopia.",
+      "positions": [
+        "Head of Tour Operations"
+      ],
+      "category": [
+        "Healthcare",
+        "Executive"
+      ],
+      "deadline": "Dec 25, 2026",
+      "link": "",
+      "contact": "careers@kurifturesorts.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "careers@kurifturesorts.com",
+      "apply_href": "mailto:careers@kurifturesorts.com",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/664ea17ef24be726445159a1f29a79807bf09b20cb8e19a7cf75431e63103f6f.jpg",
+      "text": "🏷️ Private Sector | Executive\n\n🏢 Company: Boston Partners PLC / Kuriftu Resorts\n🏬 About: A private hospitality company operating Kuriftu Resorts and providing tourism services across Ethiopia.\n\n💼 Positions:\n1. Head of Tour Operations\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree in Tourism Management, Hospitality Management, Business Administration, or a related field\n   - 7–10 years of relevant experience in tourism, travel, or tour operations\n   - Minimum 3 years in a managerial or leadership role\n   - Strong knowledge of Ethiopian, African, and international tourism destinations\n   - Experience in tour package development, sales, budgeting, pricing, and business development\n   - Established relationships with travel agencies, tour operators, hotels, and tourism stakeholders (advantageous)\n   - Excellent leadership, communication, negotiation, planning, and customer relationship management skills\n   - Strong English communication skills\n\n📝 Description: Oversees all aspects of tour operations, including package development, sales, budgeting, pricing, and business development, while leading a team and maintaining stakeholder relationships.\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 25, 2026\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: careers@kurifturesorts.com",
+      "posted": "2026-12-25T16:40:53.165176Z"
+    },
     {
       "id": "22f9b8768ecd146140f909d9c51eaae2d364e76f9d5f8de78d08aee5748a72b6",
       "company": "Medrafa IT Solution plc",
@@ -7704,28 +7727,6 @@
       "image": null,
       "text": "🏷️ Executive | Private Sector\n\n🏢 Company: Marta Food Complex\n🏬 About: Marta Food Complex is a private company operating in the food manufacturing and services sector in Ethiopia.\n\n💼 Positions:\n1. General Manager\n   🎓 Requirements:\n   - Master’s degree or higher in Management, Business Administration, Leadership, or a related field\n\n📅 Deadline: November 9th, 2026\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://elelanajobs.com/2026/11/05/marta-food-complex/",
       "posted": "2026-11-06T05:48:27.234332Z"
-    },
-    {
-      "id": "3dee3e69a4775d535c71d02cce820622fc66bef319b3a561e85046ecc22a7819",
-      "company": "A and M Engineering PLC",
-      "about": "A and M Engineering PLC is a private engineering firm operating in Ethiopia.",
-      "positions": [
-        "Executive Secretary"
-      ],
-      "category": [
-        "Construction & Engineering"
-      ],
-      "deadline": "November 18th, 2026",
-      "link": "https://elelanajobs.com/2026/11/04/a-and-m-engineering-plc-6/",
-      "contact": "",
-      "application_method": "Apply via source job page",
-      "apply_type": "link",
-      "apply_value": "https://elelanajobs.com/2026/11/04/a-and-m-engineering-plc-6/",
-      "apply_href": "https://elelanajobs.com/2026/11/04/a-and-m-engineering-plc-6/",
-      "source_url": "https://elelanajobs.com/2026/11/04/a-and-m-engineering-plc-6/",
-      "image": null,
-      "text": "🏷️ Private Sector\n\n🏢 Company: A and M Engineering PLC\n🏬 About: A and M Engineering PLC is a private engineering firm operating in Ethiopia.\n\n💼 Positions:\n1. Executive Secretary\n   🎓 Requirements:\n   - BA degree in Administration, Secretarial, Clerical Business and Administration or a related field.\n\n📅 Deadline: November 18th, 2026\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://elelanajobs.com/2026/11/04/a-and-m-engineering-plc-6/",
-      "posted": "2026-11-06T05:44:49.562897Z"
     }
   ]
 }
