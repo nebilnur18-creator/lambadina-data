@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-25T16:42:13.203014Z",
+  "updated": "2026-12-25T16:42:30.094479Z",
   "jobs": [
+    {
+      "id": "7b199d6171259179c45beff8a329e577dd3c2a5add38faaef61b43e60dbb7e73",
+      "company": "Kurmuk Gold Mine PLC",
+      "about": "A gold mining company operating the Kurmuk Gold Mine in Benishangul Gumuz, Ethiopia.",
+      "positions": [
+        "Senior Mine Planning Engineer"
+      ],
+      "category": [
+        "Construction & Engineering"
+      ],
+      "deadline": "Jan 11, 2027",
+      "link": "",
+      "contact": "kurmuk.hr@alliedgold.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "kurmuk.hr@alliedgold.com",
+      "apply_href": "mailto:kurmuk.hr@alliedgold.com",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/7b199d6171259179c45beff8a329e577dd3c2a5add38faaef61b43e60dbb7e73.jpg",
+      "text": "🏷️ Private Sector | Construction & Engineering\n\n🏢 Company: Kurmuk Gold Mine PLC\n🏬 About: A gold mining company operating the Kurmuk Gold Mine in Benishangul Gumuz, Ethiopia.\n\n💼 Positions:\n1. Senior Mine Planning Engineer\n   📍 Location: Benishangul Gumuz, Asosa Zone, Kurmuk Woreda Project Site\n   🎓 Requirements:\n   - Bachelor’s or master’s degree in mining engineering or a related field from a recognized and accredited institution.\n   - Strong operational and technical background in mine planning and mining operations.\n   - 5–8 years of relevant experience in the mining industry, heavy industry, or cement factory, including at least one year in a technical advisory, coordination, or supervisory role.\n   - Experience in mine planning, operational coordination, and technical support within a mining environment (highly desirable).\n   - Sound knowledge of mining technologies, mining operations, and associated technical activities.\n   - Good understanding of mine planning principles.\n\n📊 Vacancy Count: 1\n📅 Deadline: Jan 11, 2027\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: kurmuk.hr@alliedgold.com",
+      "posted": "2026-12-25T16:42:24.058559Z"
+    },
     {
       "id": "eb010c8f4fca9052a3bd9bc888a65e5b8b52cc3b738129fca64b456933d8523b",
       "company": "Medin Fana Transport, Logistics & Trade Share Company",
@@ -7665,29 +7687,6 @@
       "image": null,
       "text": "🏷️ Construction & Engineering\n\n🏢 Company: Individual/Private Employer\n🏬 About: A private employer operating in the construction sector in Ethiopia.\n\n💼 Positions:\n1. Operator\n   📍 Location: Bonga, Jijiga\n   🎓 Requirements:\n   - Minimum 10th grade completion\n   - Relevant work experience (6 to 10 years)\n\n📝 Description: Responsibilities include compacting subgrade, base courses, and asphalt layers; operating rollers as instructed; timing and temperature control for asphalt compaction; digging ditches, drains, culvert trenches, and foundations; safely loading tipper trucks; supporting bush clearing, shoulder works, and drainage clearing.\n\n📊 Vacancy Count: 3\n📅 Deadline: November 10, 2026\n\n📝 Application Method: Apply by contacting via Telegram\n📞 Contact: @hahujobs_bot",
       "posted": "2026-11-06T06:22:03.090898Z"
-    },
-    {
-      "id": "ae2b7b0510ccc01799f07aa0a26ccd681f7681a307d6eea576fa61afd5ce8f11",
-      "company": "Markos Pvt.Ltd.Co.",
-      "about": "A private company operating in the veterinary and animal health sector in Ethiopia.",
-      "positions": [
-        "Animal Health Technician"
-      ],
-      "category": [
-        "Healthcare",
-        "Education"
-      ],
-      "deadline": "Nov 12, 2026",
-      "link": "https://t.me/ethiojobsofficial/15843",
-      "contact": "",
-      "application_method": "See the original vacancy announcement",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/ethiojobsofficial/15843",
-      "apply_href": "https://t.me/ethiojobsofficial/15843",
-      "source_url": "",
-      "image": null,
-      "text": "🏷️ Healthcare\n\n🏢 Company: Markos Pvt.Ltd.Co.\n🏬 About: A private company operating in the veterinary and animal health sector in Ethiopia.\n\n💼 Positions:\n1. Animal Health Technician\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - College Diploma or BSc in Veterinary Science, Veterinary Pharmacy, or any related field\n   - For diploma holders: minimum 2 years of work experience\n   - No experience required for degree holders\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 12, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15843",
-      "posted": "2026-11-06T06:20:56.479740Z"
     }
   ]
 }
