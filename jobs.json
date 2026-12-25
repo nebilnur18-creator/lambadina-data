@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-25T16:40:29.777480Z",
+  "updated": "2026-12-25T16:40:42.573838Z",
   "jobs": [
+    {
+      "id": "22f9b8768ecd146140f909d9c51eaae2d364e76f9d5f8de78d08aee5748a72b6",
+      "company": "Medrafa IT Solution plc",
+      "about": "A private IT solutions company providing software and digital services in Ethiopia.",
+      "positions": [
+        "Sales Officer – National E‑Invoicing Campaign"
+      ],
+      "category": [
+        "Construction & Engineering",
+        "Technology & IT"
+      ],
+      "deadline": "Dec 30, 2026",
+      "link": "https://forms.gle/8wG1uNXPoc73GVLJ8",
+      "contact": "",
+      "application_method": "Apply by filling out the Google Form",
+      "apply_type": "form",
+      "apply_value": "https://forms.gle/8wG1uNXPoc73GVLJ8",
+      "apply_href": "https://forms.gle/8wG1uNXPoc73GVLJ8",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/22f9b8768ecd146140f909d9c51eaae2d364e76f9d5f8de78d08aee5748a72b6.jpg",
+      "text": "🏷️ Technology & IT | Private Sector\n\n🏢 Company: Medrafa IT Solution plc\n🏬 About: A private IT solutions company providing software and digital services in Ethiopia.\n\n💼 Positions:\n1. Sales Officer – National E‑Invoicing Campaign\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Diploma or Bachelor's degree in IT and Computing, Marketing, Sales, Business Administration, or a related field\n   - Previous experience in field sales, direct marketing, or customer acquisition is an advantage\n   - Excellent communication, presentation, and negotiation skills\n   - Strong interpersonal skills and ability to engage business owners and decision‑makers\n   - Self‑motivated, target‑oriented, and willing to undertake field activities\n   - Basic computer literacy and familiarity with digital applications\n   - Fluency in English and Amharic; knowledge of additional local languages is an advantage\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 30, 2026\n\n📝 Application Method: Apply by filling out the Google Form\n🔗 Link: https://forms.gle/8wG1uNXPoc73GVLJ8",
+      "posted": "2026-12-25T16:40:39.931484Z"
+    },
     {
       "id": "fd0a794e507bde55f26f4965f41a8acc6f8fc0fbe6a132bda9bb6b06a99337c9",
       "company": "K.Mikedem Impex PLC (Minso SuperMarket)",
@@ -7703,29 +7726,6 @@
       "image": null,
       "text": "🏷️ Private Sector\n\n🏢 Company: A and M Engineering PLC\n🏬 About: A and M Engineering PLC is a private engineering firm operating in Ethiopia.\n\n💼 Positions:\n1. Executive Secretary\n   🎓 Requirements:\n   - BA degree in Administration, Secretarial, Clerical Business and Administration or a related field.\n\n📅 Deadline: November 18th, 2026\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://elelanajobs.com/2026/11/04/a-and-m-engineering-plc-6/",
       "posted": "2026-11-06T05:44:49.562897Z"
-    },
-    {
-      "id": "4deeb3e71e9259b41e55215137cc9356df710f8a6d50f2a77d0cb0ae317e0193",
-      "company": "JR Petroleum PLC",
-      "about": "A petroleum company operating in Ethiopia's oil and gas sector.",
-      "positions": [
-        "Rolling Mill Supervisor",
-        "Electrical and Control Systems Supervisor"
-      ],
-      "category": [
-        "Private Sector"
-      ],
-      "deadline": "December 5, 2026",
-      "link": "https://elelanajobs.com/2026/11/04/jr-petroleum-plc-4/",
-      "contact": "",
-      "application_method": "Apply via source job page",
-      "apply_type": "link",
-      "apply_value": "https://elelanajobs.com/2026/11/04/jr-petroleum-plc-4/",
-      "apply_href": "https://elelanajobs.com/2026/11/04/jr-petroleum-plc-4/",
-      "source_url": "https://elelanajobs.com/2026/11/04/jr-petroleum-plc-4/",
-      "image": null,
-      "text": "🏷️ Construction & Engineering | Private Sector\n\n🏢 Company: JR Petroleum PLC\n🏬 About: A petroleum company operating in Ethiopia's oil and gas sector.\n\n💼 Positions:\n1. Rolling Mill Supervisor\n   🎓 Requirements:\n   - (No specific requirements listed)\n\n2. Electrical and Control Systems Supervisor\n   🎓 Requirements:\n   - (No specific requirements listed)\n\n📅 Deadline: December 5, 2026\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://elelanajobs.com/2026/11/04/jr-petroleum-plc-4/",
-      "posted": "2026-11-06T05:44:28.610090Z"
     }
   ]
 }
