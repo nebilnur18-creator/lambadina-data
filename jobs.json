@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-25T16:39:16.186162Z",
+  "updated": "2026-12-25T16:39:35.398812Z",
   "jobs": [
+    {
+      "id": "9e57cbdd1dd2852dd2562046a9c58f23f8f3a85f608267b4a62a5d733c252e68",
+      "company": "Hospice Ethiopia",
+      "about": "Hospice Ethiopia is a non‑profit organization delivering palliative and hospice care services across Ethiopia.",
+      "positions": [
+        "Project Officer (PO)",
+        "Junior Palliative Care Nurse (JPCN)"
+      ],
+      "category": [
+        "Technology & IT"
+      ],
+      "deadline": "Dec 31, 2026",
+      "link": "",
+      "contact": "ephremhospice@gmail.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "ephremhospice@gmail.com",
+      "apply_href": "mailto:ephremhospice@gmail.com",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/9e57cbdd1dd2852dd2562046a9c58f23f8f3a85f608267b4a62a5d733c252e68.jpg",
+      "text": "🏷️ Technology & IT\n\n🏢 Company: Hospice Ethiopia  \n🏬 About: Hospice Ethiopia is a non‑profit organization delivering palliative and hospice care services across Ethiopia.  \n\n💼 Positions:  \n1. Project Officer (PO)  \n   📍 Location: Addis Ababa (Estimated)  \n   🎓 Requirements:  \n   - Minimum Bachelor’s degree in Project Management or a relevant health/related field (MSc preferred)  \n   - 1–3 years of experience in project management or coordination  \n   - Strong skills in data collection, organization, management, and analysis  \n   - Proficiency in Microsoft Office (Word, Excel, PowerPoint, Outlook, Teams) and other digital tools  \n   - Excellent report‑writing, documentation, and information management abilities  \n   - High attention to detail with strong organizational and time‑management skills  \n   - Very good written and verbal communication skills  \n   - Ability to work independently  \n\n2. Junior Palliative Care Nurse (JPCN)  \n   📍 Location: Addis Ababa (Estimated)  \n   🎓 Requirements:  \n   - BSc in Nursing  \n   - Minimum five years of relevant nursing experience, preferably in hospital settings  \n   - Interest in palliative/hospice care and resource‑limited environments  \n   - Strong skills in assessing clinical and psychosocial patient needs  \n   - Good verbal and written communication in English  \n   - Valid professional nursing license  \n\n📊 Vacancy Count: 2  \n📅 Deadline: Dec 31, 2026  \n\n📝 Application Method: Send your CV/application via email  \n📞 Contact: ephremhospice@gmail.com",
+      "posted": "2026-12-25T16:39:32.645181Z"
+    },
     {
       "id": "5f00e1e3b996ce4b8c98c57c1aa0ad62b1f3bf19a3a7addd060000b3c5f70597",
       "company": "CCECC Ethiopian Branch",
@@ -7701,28 +7724,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/5e88017084fed0bcd3a8d63fd72b42094892bfd3c5ad3aa1ec593d161f5f9b71.jpg",
       "text": "🏷️ Fresh Graduate | Private Sector\n\n🏢 Company: Annam Marketing Solution PLC\n🏬 About: A private company offering sales, marketing, consultancy, and construction‑related products and services in Ethiopia.\n\n💼 Positions:\n1. Junior Accounting\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Minimum diploma and degree in Accounting and Finance\n   - At least 1 year of experience as a junior accountant\n\n2. Secretary\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Minimum diploma and degree\n   - At least 1 year of experience as a secretary\n\n💰 Salary: By agreement\n📝 Description: Annam Marketing Solution PLC provides sales, marketing, consultancy, and construction‑related products and services, including machinery, real estate, vehicles, cement, and chemical imports.\n📅 Deadline: November 11, 2026\n\n📝 Application Method: Call or send your CV to this number\n📞 Contact: 0911551022",
       "posted": "2026-11-06T05:42:18.829728Z"
-    },
-    {
-      "id": "c76666e19618ab3770f7dbad3461ad5893034e2fe597d48dfa1532a21ab5c8ea",
-      "company": "BEAEKA General Business PLC",
-      "about": "A private Ethiopian company engaged in general business activities.",
-      "positions": [
-        "Accountant"
-      ],
-      "category": [
-        "Private Sector"
-      ],
-      "deadline": "November 11, 2026",
-      "link": "https://elelanajobs.com/2026/11/04/beaeka-general-business-plc-7/",
-      "contact": "",
-      "application_method": "Apply via source job page",
-      "apply_type": "link",
-      "apply_value": "https://elelanajobs.com/2026/11/04/beaeka-general-business-plc-7/",
-      "apply_href": "https://elelanajobs.com/2026/11/04/beaeka-general-business-plc-7/",
-      "source_url": "https://elelanajobs.com/2026/11/04/beaeka-general-business-plc-7/",
-      "image": null,
-      "text": "🏷️ Private Sector | Banking & Finance\n\n🏢 Company: BEAEKA General Business PLC\n🏬 About: A private Ethiopian company engaged in general business activities.\n\n💼 Positions:\n1. Accountant\n   🎓 Requirements:\n   - BA degree in Accounting, Finance, or related fields\n\n📅 Deadline: November 11, 2026\n📝 Application Method: Apply via source job page\n🔗 Link: https://elelanajobs.com/2026/11/04/beaeka-general-business-plc-7/",
-      "posted": "2026-11-06T05:41:50.477784Z"
     }
   ]
 }
