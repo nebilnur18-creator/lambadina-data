@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-26T11:09:59.909571Z",
+  "updated": "2026-12-26T11:10:14.669046Z",
   "jobs": [
+    {
+      "id": "03f246be1289b92f8d88cbf13a485b73531114f190493db031d6636a67c759ba",
+      "company": "Mers Consulting and Construction plc",
+      "about": "Mers Consulting and Construction plc is a private firm offering consulting and construction services in Ethiopia.",
+      "positions": [
+        "Electrical Engineer (MEP)"
+      ],
+      "category": [
+        "Construction & Engineering",
+        "Technology & IT"
+      ],
+      "deadline": "Jan 25, 2027",
+      "link": "",
+      "contact": "hrmers649@gmail.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "hrmers649@gmail.com",
+      "apply_href": "mailto:hrmers649@gmail.com",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/03f246be1289b92f8d88cbf13a485b73531114f190493db031d6636a67c759ba.jpg",
+      "text": "🏷️ Construction & Engineering | Private Sector\n\n🏢 Company: Mers Consulting and Construction plc\n🏬 About: Mers Consulting and Construction plc is a private firm offering consulting and construction services in Ethiopia.\n\n💼 Positions:\n1. Electrical Engineer (MEP)\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - BSc Degree in Electrical Engineering or a related field\n   - Minimum 3–6 years of relevant experience\n   - Proficiency in AutoCAD and electrical design software\n   - Knowledge of ETAP, DIALux, or Revit MEP (advantage)\n   - Experience in electrical design, BOQ preparation, and site supervision\n   - Strong communication, coordination, and problem‑solving skills\n\n📊 Vacancy Count: 1\n📅 Deadline: Jan 25, 2027\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: hrmers649@gmail.com",
+      "posted": "2026-12-26T11:10:10.947401Z"
+    },
     {
       "id": "666f09534c98c38055386dd48153a12d831d6d576afd7c31ebb6745f1e69df42",
       "company": "CESVI",
@@ -7662,28 +7685,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/91173d80b16a6dd573b4480cf8baaff54bbd170c743d5b9256fa5f08c841b63e.jpg",
       "text": "🏷️ Private Sector\n\n🏢 Company: YANGO BY ROADRUNNER\n🏬 About: Yango, operated by Roadrunner, provides ride-hailing and delivery services in Ethiopia.\n\n💼 Positions:\n1. Field Scouts / Sales Officers\n   📍 Location: Addis Ababa, Ethiopia\n   🎓 Requirements:\n   - Certificate, Diploma, or Degree in Sales, Marketing, or a related field\n   - Previous work experience in sales or marketing is an advantage\n   - Good communication and interpersonal skills\n\n📊 Vacancy Count: 10\n📅 Deadline: Dec 07, 2026\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_586023",
       "posted": "2026-11-09T09:36:16.562883Z"
-    },
-    {
-      "id": "3519021dfc229dca3303cef4af8fa9fdc7e1296b1ec050257bfb308c83061b17",
-      "company": "Jiva School",
-      "about": "Jiva School is a private educational institution in Ethiopia offering primary and secondary education.",
-      "positions": [
-        "Sport Teacher"
-      ],
-      "category": [
-        "Education"
-      ],
-      "deadline": "Nov 29, 2026",
-      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_586020",
-      "contact": "",
-      "application_method": "Open the vacancy on the job site",
-      "apply_type": "bot_link",
-      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_586020",
-      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_586020",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/3519021dfc229dca3303cef4af8fa9fdc7e1296b1ec050257bfb308c83061b17.jpg",
-      "text": "🏷️ Education\n\n🏢 Company: Jiva School\n🏬 About: Jiva School is a private educational institution in Ethiopia offering primary and secondary education.\n\n💼 Positions:\n1. Sport Teacher\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - B.Ed. degree or higher\n   - Minimum 1 year of teaching experience\n   - Mid‑level career (3‑5 years of experience)\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 29, 2026\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_586020",
-      "posted": "2026-11-09T09:36:04.558064Z"
     }
   ]
 }
