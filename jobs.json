@@ -1,6 +1,37 @@
 {
-  "updated": "2026-12-26T11:22:28.046702Z",
+  "updated": "2026-12-26T11:22:44.457437Z",
   "jobs": [
+    {
+      "id": "d58949b1598d9e4b652c41e2be4bb4595be7c463677339128f5718db1673ac7b",
+      "type": "opportunity",
+      "company": "University of Marche & University of Genoa",
+      "positions": [
+        "University of Marche & University of Genoa Admission Updates"
+      ],
+      "title": "University of Marche & University of Genoa Admission Updates",
+      "organizer": "University of Marche & University of Genoa",
+      "about": "Admission decisions are being processed; applicants must monitor email and portal for results and document requests.",
+      "category": [
+        "Scholarship"
+      ],
+      "benefits": [],
+      "eligibility": [],
+      "location": "Italy",
+      "funding": "",
+      "duration": "",
+      "deadline": "",
+      "application_method": "See the original announcement",
+      "link": "https://t.me/ethioscholarshipopportunity/1147",
+      "contact": "",
+      "apply_type": "original_post",
+      "apply_value": "https://t.me/ethioscholarshipopportunity/1147",
+      "apply_href": "https://t.me/ethioscholarshipopportunity/1147",
+      "source_url": "",
+      "telegram_post": "https://t.me/ethioscholarshipopportunity/1147",
+      "image": null,
+      "text": "🏷️ Other Opportunity\n\n🎓 Title: University of Marche & University of Genoa Admission Updates\n🏫 Organizer: University of Marche & University of Genoa\n📖 About: Admission decisions are being processed; applicants must monitor email and portal for results and document requests.\n🌍 Location: Italy\n\n📝 Application Method: See the original announcement\n🔗 Link: https://t.me/ethioscholarshipopportunity/1147",
+      "posted": "2026-12-26T11:22:36.728238Z"
+    },
     {
       "id": "3ba74867d854e4b45bef33793a29f58242dc57f2340569bdabc22db389ef3e07",
       "type": "opportunity",
@@ -7687,28 +7718,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/e704ae0f6b32d6c9a63e01a26ef65ac20c42eb5763ecc13b8ddbb400cd4dabcb.jpg",
       "text": "🏷️ Logistics & Supply Chain | Private Sector\n\n🏢 Company: VITA/RTI Ethiopia\n🏬 About: A private company operating in Ethiopia, providing supply chain and logistics solutions.\n\n💼 Positions:\n1. Polythene Tube Supplier (Bid)\n   📍 Location: Ethiopia\n   🎓 Requirements:\n   - Legally registered and licensed to operate in Ethiopia\n   - Valid 2019 EC and renewed business/trade license for the supplied item\n   - Valid Tax Identification Number (TIN) and VAT registration certificate (if applicable)\n   - Proven experience in supplying similar products\n   - Capacity to deliver the required quantity within the specified timeframe\n   - Ability to provide complete technical specifications meeting size, thickness, and quality standards\n   - Willingness to submit product samples upon request\n   - Information on previous relevant supply contracts\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 16, 2026\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_586476",
       "posted": "2026-11-15T15:21:25.060506Z"
-    },
-    {
-      "id": "d4fa3dbc07e882174703222c36cecc3663487a7ebbabf06f4137d631da53db14",
-      "company": "VITA/RTI Ethiopia",
-      "about": "VITA/RTI Ethiopia is a consultancy and training firm operating in the automotive sector in Ethiopia.",
-      "positions": [
-        "Motorbike Supplier (Injection)"
-      ],
-      "category": [
-        "Private Sector"
-      ],
-      "deadline": "Dec 14, 2026",
-      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_586687",
-      "contact": "",
-      "application_method": "Open the vacancy on the job site",
-      "apply_type": "bot_link",
-      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_586687",
-      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_586687",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/d4fa3dbc07e882174703222c36cecc3663487a7ebbabf06f4137d631da53db14.jpg",
-      "text": "🏷️ Private Sector\n\n🏢 Company: VITA/RTI Ethiopia\n🏬 About: VITA/RTI Ethiopia is a consultancy and training firm operating in the automotive sector in Ethiopia.\n\n💼 Positions:\n1. Motorbike Supplier (Injection)\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Legally registered and licensed to operate in Ethiopia\n   - Relevant experience in supplying motorbikes or similar products\n   - Ability to submit complete technical specifications and warranty information\n   - Demonstrated availability of after‑sales services and spare parts in the Ethiopian market\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 14, 2026\n📝 Description: Open bid for supplying injection‑type motorbikes for VITA/RTI Ethiopia.\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_586687",
-      "posted": "2026-11-15T15:20:59.278763Z"
     }
   ]
 }
