@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-26T11:04:16.150923Z",
+  "updated": "2026-12-26T11:04:34.762514Z",
   "jobs": [
+    {
+      "id": "c49ea6b2e6c56c70d8cb5126d7f7c88a833064e5deff643170df16e23579dc89",
+      "company": "Pharo Foundation",
+      "about": "Pharo Foundation is a non‑profit organization focused on health, development, and humanitarian projects across Ethiopia.",
+      "positions": [
+        "Senior Nurse",
+        "Senior Finance Officer"
+      ],
+      "category": [
+        "Government",
+        "Healthcare"
+      ],
+      "deadline": "Jan 08, 2027",
+      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_590696",
+      "contact": "",
+      "application_method": "Open the vacancy on the job site",
+      "apply_type": "bot_link",
+      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_590696",
+      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_590696",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/c49ea6b2e6c56c70d8cb5126d7f7c88a833064e5deff643170df16e23579dc89.jpg",
+      "text": "🏷️ Government | Healthcare\n\n🏢 Company: Pharo Foundation\n🏬 About: Pharo Foundation is a non‑profit organization focused on health, development, and humanitarian projects across Ethiopia.\n\n💼 Positions:\n1. Senior Nurse\n   📍 Location: Assosa, Ethiopia (Estimated)\n   🎓 Requirements:\n   - Bachelor of Science in Nursing (BSc Nursing) from a recognized and accredited institution.\n   - Additional training in emergency care, cardiology, endoscopy, IPC, or nursing leadership is an advantage.\n   - Valid and active professional license to practice as a Nurse, issued by the Regional Health Bureau or the Ministry of Health, Ethiopia.\n   - Minimum 5+ years of clinical nursing experience in a hospital, health center, or specialty clinic.\n   - Demonstrated experience leading shifts or supervising and mentoring nursing staff.\n   - Experience in inpatient, emergency, endoscopy, or cardiology care is highly desirable.\n   - Strong assessment, IV therapy, emergency response, and resuscitation skills.\n2. Senior Finance Officer\n   📍 Location: Assosa, Ethiopia (Estimated)\n   🎓 Requirements:\n   - Bachelor’s degree in Accounting, Finance, or a related field from a recognized and accredited institution.\n   - Full or partial qualification in ACCA, CPA, or an equivalent program (highly desirable).\n   - Minimum 5+ years of progressive experience in accounting or finance, including at least 2 years in a senior or supervisory role.\n   - Experience with month‑end closing, reconciliations, budgeting, Ethiopian tax filing, and audit preparation.\n   - Knowledge of IFRS, internal controls, and Ethiopian tax and pension regulations.\n   - Experience in healthcare, commercial business, or NGOs with income‑generating activities is an advantage.\n\n📅 Deadline: Jan 08, 2027\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_590696",
+      "posted": "2026-12-26T11:04:30.560595Z"
+    },
     {
       "id": "9908e16d552c1cfc9cf4eaa401251079e8ea8f9261789376d8f5b2107f390593",
       "company": "MoDreams Trading PLC",
@@ -7663,28 +7687,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/6734d6cd97bdf2953e2bcf5ad94c684be1f9ae46e648845c6dcf42a511a4d819.jpg",
       "text": "🏷️ Private Sector\n\n🏢 Company: MAG Addis Trading PLC\n🏬 About: A private company operating coffee shops and healthy eating outlets in Ethiopia.\n\n💼 Positions:\n1. Accounting & Finance Officer\n   🎓 Requirements:\n   - Bachelor’s or Master’s degree in Accounting and Finance or a related field.\n   - 4–5 years of relevant work experience, preferably in cafés, restaurants, hotels, or the hospitality industry.\n\n📝 Description: MAG Addis Trading PLC (Milli’s Coffee & Healthy Eating) is hiring an Accounting & Finance Officer.\n\n📅 Deadline: November 15, 2026\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://effoysira.com/mag-addis-trading-plc-vacancy-2026/",
       "posted": "2026-11-06T06:38:53.220491Z"
-    },
-    {
-      "id": "740cd885b5d667cc86b2de0433423a32925477af50b6373d2225c8b020e4c1bc",
-      "company": "Trade Ethiopia Business Group",
-      "about": "A private company operating in the trade and business sector in Ethiopia.",
-      "positions": [
-        "Customer Service and Sales Officer"
-      ],
-      "category": [
-        "Private Sector"
-      ],
-      "deadline": "November 28, 2026",
-      "link": "",
-      "contact": "hr@tradethiopia.com",
-      "application_method": "Send your CV/application via email",
-      "apply_type": "email",
-      "apply_value": "hr@tradethiopia.com",
-      "apply_href": "mailto:hr@tradethiopia.com",
-      "source_url": "",
-      "image": null,
-      "text": "🏷️ Private Sector | Fresh Graduate\n\n🏢 Company: Trade Ethiopia Business Group\n🏬 About: A private company operating in the trade and business sector in Ethiopia.\n\n💼 Positions:\n1. Customer Service and Sales Officer\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s Degree (or above) in Business Administration, Marketing, Sales and Customer Management, Management, Accounting, Economics, Public Relations, or a related field\n   - Good communication and interpersonal skills\n   - Ability to work with customers and meet sales targets\n   - Basic computer skills\n   - Minimum 6 months of relevant work experience in customer service or sales\n   - Experience in a similar role is an advantage\n\n💼 Employment Type: Full-time / Part-time\n📅 Deadline: November 28, 2026\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: hr@tradethiopia.com",
-      "posted": "2026-11-06T06:38:11.177242Z"
     }
   ]
 }
