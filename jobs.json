@@ -1,6 +1,37 @@
 {
-  "updated": "2026-12-26T11:22:44.457437Z",
+  "updated": "2026-12-26T11:23:07.614570Z",
   "jobs": [
+    {
+      "id": "d7b1a05d03d83be096e01590e452aeeea48d7da3a34d12521b10764037934e07",
+      "type": "opportunity",
+      "company": "Embassy of Italy, Addis Ababa",
+      "positions": [
+        "Embassy of Italy Addis Ababa Holiday Closure"
+      ],
+      "title": "Embassy of Italy Addis Ababa Holiday Closure",
+      "organizer": "Embassy of Italy, Addis Ababa",
+      "about": "The embassy is closed through Dec 25, 2026 and will resume services on Dec 29, 2026.",
+      "category": [
+        "Scholarship"
+      ],
+      "benefits": [],
+      "eligibility": [],
+      "location": "Addis Ababa, Ethiopia",
+      "funding": "",
+      "duration": "",
+      "deadline": "",
+      "application_method": "Apply by contacting via Telegram",
+      "link": "",
+      "contact": "@Ethioconsults",
+      "apply_type": "telegram",
+      "apply_value": "@Ethioconsults",
+      "apply_href": "https://t.me/Ethioconsults",
+      "source_url": "",
+      "telegram_post": "https://t.me/ethioscholarshipopportunity/1148",
+      "image": null,
+      "text": "🏷️ Other Opportunity\n\n🎓 Title: Embassy of Italy Addis Ababa Holiday Closure\n🏫 Organizer: Embassy of Italy, Addis Ababa\n📖 About: The embassy is closed through Dec 25, 2026 and will resume services on Dec 29, 2026.\n🌍 Location: Addis Ababa, Ethiopia\n\n📝 Application Method: Apply by contacting via Telegram\n📞 Contact: @Ethioconsults",
+      "posted": "2026-12-26T11:22:59.902922Z"
+    },
     {
       "id": "d58949b1598d9e4b652c41e2be4bb4595be7c463677339128f5718db1673ac7b",
       "type": "opportunity",
@@ -7696,28 +7727,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/756e0da4bda87ea9759be615012f0dbd1fb1fdacc5aa4aa71b2816134c706dda.jpg",
       "text": "🏷️ Healthcare\n\n🏢 Company: KADISCO General Hospital\n🏬 About: KADISCO General Hospital is a private healthcare facility in Addis Ababa offering a range of medical and surgical services.\n\n💼 Positions:\n1. Senior Operating Room (OR) Nurse\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Experience in one or more surgical specialties such as General Surgery, Orthopedic Surgery, Neurosurgery, Cardiothoracic Surgery, Vascular Surgery, Urology, Obstetrics and Gynecology (OB/GYN), ENT Surgery, Ophthalmic Surgery, Plastic and Reconstructive Surgery, Laparoscopic (Minimally Invasive) Surgery, or Endoscopic Procedures\n   - Organizing and managing operating room workflows\n   - Infection Prevention and Control (IPC) practices in the Operating Room\n   - Surgical instrument management and sterilization processes\n   - Operating advanced surgical equipment and electrosurgical devices\n   - Excellent knowledge of perioperative nursing standards and sterile techniques\n   - Strong critical thinking and problem‑solving skills\n\n📊 Vacancy Count: 10\n📅 Deadline: Dec 14, 2026\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_586694",
       "posted": "2026-11-15T15:22:00.709623Z"
-    },
-    {
-      "id": "e704ae0f6b32d6c9a63e01a26ef65ac20c42eb5763ecc13b8ddbb400cd4dabcb",
-      "company": "VITA/RTI Ethiopia",
-      "about": "A private company operating in Ethiopia, providing supply chain and logistics solutions.",
-      "positions": [
-        "Polythene Tube Supplier (Bid)"
-      ],
-      "category": [
-        "Logistics & Supply Chain"
-      ],
-      "deadline": "Nov 16, 2026",
-      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_586476",
-      "contact": "",
-      "application_method": "Open the vacancy on the job site",
-      "apply_type": "bot_link",
-      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_586476",
-      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_586476",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/e704ae0f6b32d6c9a63e01a26ef65ac20c42eb5763ecc13b8ddbb400cd4dabcb.jpg",
-      "text": "🏷️ Logistics & Supply Chain | Private Sector\n\n🏢 Company: VITA/RTI Ethiopia\n🏬 About: A private company operating in Ethiopia, providing supply chain and logistics solutions.\n\n💼 Positions:\n1. Polythene Tube Supplier (Bid)\n   📍 Location: Ethiopia\n   🎓 Requirements:\n   - Legally registered and licensed to operate in Ethiopia\n   - Valid 2019 EC and renewed business/trade license for the supplied item\n   - Valid Tax Identification Number (TIN) and VAT registration certificate (if applicable)\n   - Proven experience in supplying similar products\n   - Capacity to deliver the required quantity within the specified timeframe\n   - Ability to provide complete technical specifications meeting size, thickness, and quality standards\n   - Willingness to submit product samples upon request\n   - Information on previous relevant supply contracts\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 16, 2026\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_586476",
-      "posted": "2026-11-15T15:21:25.060506Z"
     }
   ]
 }
