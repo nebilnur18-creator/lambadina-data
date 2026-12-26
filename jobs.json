@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-26T11:04:51.942765Z",
+  "updated": "2026-12-26T11:05:12.127861Z",
   "jobs": [
+    {
+      "id": "fb396a1ba38af7306a89560bd9df43186d4f0fed413e442cb367741692ed5558",
+      "company": "GIZ Sequa gGmbH",
+      "about": "GIZ Sequa gGmbH is a German development organization that provides business incubation and capacity‑building support for micro, small and medium enterprises in Ethiopia.",
+      "positions": [
+        "Business Incubation and Capacity‑Building Support for MSMEs in the Restaurant, Café and Cafeteria Sector"
+      ],
+      "category": [
+        "Private Sector"
+      ],
+      "deadline": "Jan 10, 2027",
+      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_590709",
+      "contact": "",
+      "application_method": "Open the vacancy on the job site",
+      "apply_type": "bot_link",
+      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_590709",
+      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_590709",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/fb396a1ba38af7306a89560bd9df43186d4f0fed413e442cb367741692ed5558.jpg",
+      "text": "🏷️ NGO / International\n\n🏢 Company: GIZ Sequa gGmbH\n🏬 About: GIZ Sequa gGmbH is a German development organization that provides business incubation and capacity‑building support for micro, small and medium enterprises in Ethiopia.\n\n💼 Positions:\n1. Business Incubation and Capacity‑Building Support for MSMEs in the Restaurant, Café and Cafeteria Sector\n   📍 Location: Addis Ababa, Hawassa, Bahir Dar, Arba Minch, Jimma\n   🎓 Requirements:\n   - Be an established and actively operating restaurant, café or cafeteria in one of the listed cities\n   - Currently prepare and sell cappuccino, macchiato or other milk‑based beverages\n   - Have an established customer base and potential to introduce soy‑milk‑based beverages\n   - Demonstrate genuine interest and commitment to promoting locally processed soy‑milk\n   - Be willing to participate in training, technical orientation and practical demonstrations\n   - Have adequate facilities and basic food‑handling practices for safe soy‑milk production, storage or utilization\n   - Willingness to comply with project requirements\n\n📍 Location: Addis Ababa, Hawassa, Bahir Dar, Arba Minch, Jimma\n📊 Vacancy Count: 1\n📅 Deadline: Jan 10, 2027\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_590709",
+      "posted": "2026-12-26T11:05:03.943370Z"
+    },
     {
       "id": "2e49d645412c9b2491dd73771d4e2dc36d73adb292457d83e1b072be531b25df",
       "company": "Kurmuk Gold Mine PLC",
@@ -7664,29 +7686,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/0345f415b2743a2b98ad10b42f9f17bd3cf558c2411fc34d5302ee77eeb1b596.jpg",
       "text": "🏷️ Construction & Engineering | Private Sector\n\n🏢 Company: Golden Star Business Group\n🏬 About: Golden Star Business Group is a private company operating in the construction and engineering sector in Ethiopia.\n\n💼 Positions:\n1. Construction Site Foreman\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - BSc in Civil Engineering or Diploma in Building Construction\n   - Minimum 3 years of relevant work experience\n   - Knowledge of building codes and safety regulations\n   - Project management skills\n   - Leadership and communication skills\n   - Decision‑making abilities\n   - Knowledge of construction methods\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 12, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15828",
       "posted": "2026-11-06T06:47:55.376074Z"
-    },
-    {
-      "id": "039ad5cdb33fa1be0f86e42e4d03688aa952b53e5643ccc5cb8c97dbad06a300",
-      "company": "BA Manufacturing PLC",
-      "about": "A manufacturing company operating in Ethiopia.",
-      "positions": [
-        "Junior Sales and Marketing Specialist"
-      ],
-      "category": [
-        "Fresh Graduate",
-        "Construction & Engineering"
-      ],
-      "deadline": "November 9, 2026",
-      "link": "https://effoysira.com/ba-manufacturing-plc-job-vacancy-2026/",
-      "contact": "",
-      "application_method": "Apply via source job page",
-      "apply_type": "link",
-      "apply_value": "https://effoysira.com/ba-manufacturing-plc-job-vacancy-2026/",
-      "apply_href": "https://effoysira.com/ba-manufacturing-plc-job-vacancy-2026/",
-      "source_url": "https://effoysira.com/ba-manufacturing-plc-job-vacancy-2026/",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/039ad5cdb33fa1be0f86e42e4d03688aa952b53e5643ccc5cb8c97dbad06a300.jpg",
-      "text": "🏷️ Fresh Graduate | Private Sector\n\n🏢 Company: BA Manufacturing PLC\n🏬 About: A manufacturing company operating in Ethiopia.\n\n💼 Positions:\n1. Junior Sales and Marketing Specialist\n   🎓 Requirements:\n   - Bachelor’s Degree (BSc) in Chemistry or Chemical Engineering.\n   - Fresh graduates are encouraged to apply.\n\n📅 Deadline: November 9, 2026\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://effoysira.com/ba-manufacturing-plc-job-vacancy-2026/",
-      "posted": "2026-11-06T06:40:22.609240Z"
     }
   ]
 }
