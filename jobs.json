@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-26T11:06:39.263601Z",
+  "updated": "2026-12-26T11:06:55.069673Z",
   "jobs": [
+    {
+      "id": "65ca1ae88a68e84f6ca61efe9389772f4a428aa9f1536df9604eb85e0ce6da92",
+      "company": "Yusra Homes",
+      "about": "Yusra Homes is a private real estate development company in Ethiopia, focusing on residential housing projects.",
+      "positions": [
+        "Digital Marketer"
+      ],
+      "category": [
+        "Fresh Graduate",
+        "Technology & IT"
+      ],
+      "deadline": "Jan 25, 2027",
+      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_590747",
+      "contact": "",
+      "application_method": "Apply via Ethiojobs",
+      "apply_type": "bot_link",
+      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_590747",
+      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_590747",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/65ca1ae88a68e84f6ca61efe9389772f4a428aa9f1536df9604eb85e0ce6da92.jpg",
+      "text": "🏷️ Technology & IT | Private Sector\n\n🏢 Company: Yusra Homes\n🏬 About: Yusra Homes is a private real estate development company in Ethiopia, focusing on residential housing projects.\n\n💼 Positions:\n1. Digital Marketer\n   📍 Location: Addis Ababa, Ethiopia\n   🎓 Requirements:\n   - Bachelor's degree in Marketing, Digital Marketing, Communications, Business Administration, Journalism, Media, or a related field\n   - 0–2 years of experience in digital marketing, social media management, content creation, or a related field (fresh graduates with strong practical skills are encouraged)\n   - Strong knowledge of Instagram, Facebook, TikTok, and other social media platforms\n   - Practical experience creating social media content, particularly short‑form video content\n   - Basic knowledge of Meta Business Suite and Meta Ads Manager\n   - Experience with Canva and/or CapCut is highly desirable\n   - Basic understanding of social media analytics and digital advertising\n   - Strong writing skills\n\n📊 Vacancy Count: 1\n📅 Deadline: Jan 25, 2027\n\n📝 Application Method: Apply via Ethiojobs\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_590747",
+      "posted": "2026-12-26T11:06:51.138014Z"
+    },
     {
       "id": "0a3d7a87a80820053569f1f30c8bd512c794cd50f343dfecb1b49787f1f4a698",
       "company": "Nexus Ethiopia",
@@ -7655,28 +7678,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/ff0d57763e6caafc84d0e893db74ef23f7a7ab959c545084113670fa075cd764.jpg",
       "text": "🏷️ Fresh Graduate | Banking & Finance\n\n🏢 Company: Nunhems Ethiopia Plc\n🏬 About: Nunhems Ethiopia Plc is a private agribusiness company operating in Ethiopia, focusing on seed production and agricultural solutions.\n\n💼 Positions:\n1. Finance Intern\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree in finance, accounting, or a related field\n   - Graduation GPA 3.5 or above\n   - Strong attention to detail; careful, reliable, and willing to learn\n   - Basic understanding of financial records\n   - Good communication skills and ability to meet deadlines\n   - Proficiency with Microsoft Office (Word, Excel)\n   - Sufficient level of English (both verbal and written)\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 09, 2026\n\n📝 Application Method: Apply via source job page\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15851",
       "posted": "2026-11-06T07:43:11.889860Z"
-    },
-    {
-      "id": "7e4cf369cb1724e9ec4451fdeb1db02d5bf93c121ace6c21fe3ddb43fe0c5ca4",
-      "company": "Merry Chemicals Manufacturer",
-      "about": "Merry Chemicals Manufacturer is a private company operating in the chemical manufacturing sector in Ethiopia.",
-      "positions": [
-        "Local Purchaser"
-      ],
-      "category": [
-        "Logistics & Supply Chain"
-      ],
-      "deadline": "Nov 17, 2026",
-      "link": "https://t.me/ethiojobsofficial/15849",
-      "contact": "",
-      "application_method": "See the original vacancy announcement",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/ethiojobsofficial/15849",
-      "apply_href": "https://t.me/ethiojobsofficial/15849",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/7e4cf369cb1724e9ec4451fdeb1db02d5bf93c121ace6c21fe3ddb43fe0c5ca4.jpg",
-      "text": "🏷️ Logistics & Supply Chain | Private Sector\n\n🏢 Company: Merry Chemicals Manufacturer\n🏬 About: Merry Chemicals Manufacturer is a private company operating in the chemical manufacturing sector in Ethiopia.\n\n💼 Positions:\n1. Local Purchaser\n   📍 Location: Addis Ababa, Sengatera area\n   🎓 Requirements:\n   - 3 years experience\n   - BA Degree in HRM, Management/Supply chain management or related field\n   - Good communication skill\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 17, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15849",
-      "posted": "2026-11-06T07:41:30.702102Z"
     }
   ]
 }
