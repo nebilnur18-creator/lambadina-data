@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-25T16:43:15.202422Z",
+  "updated": "2026-12-26T11:02:47.560741Z",
   "jobs": [
+    {
+      "id": "67515430fba8d68105c23323464066499d1d2ba6dbec4cac3b8735cbeac44687",
+      "company": "Repi Soap & Detergent PLC",
+      "about": "A publicly listed company manufacturing soap and detergent products in Ethiopia.",
+      "positions": [
+        "Brand Manager"
+      ],
+      "category": [
+        "Executive"
+      ],
+      "deadline": "Jan 16, 2027",
+      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_589857",
+      "contact": "",
+      "application_method": "Open the vacancy on the job site",
+      "apply_type": "bot_link",
+      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_589857",
+      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_589857",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/67515430fba8d68105c23323464066499d1d2ba6dbec4cac3b8735cbeac44687.jpg",
+      "text": "🏷️ Private Sector | Executive\n\n🏢 Company: Repi Soap & Detergent PLC\n🏬 About: A publicly listed company manufacturing soap and detergent products in Ethiopia.\n\n💼 Positions:\n1. Brand Manager\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - MBA or BA degree in Marketing Management or a social science field.\n   - Minimum 6 years of experience for BA holders or 4 years for MBA holders in related fields.\n   - At least three years experience as a Category Brand Manager or Marketing Manager.\n   - Results‑driven mindset.\n   - Strong interpersonal and communication skills.\n   - Commitment to professional excellence.\n\n📊 Vacancy Count: 1\n📅 Deadline: Jan 16, 2027\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_589857",
+      "posted": "2026-12-26T11:02:25.817029Z"
+    },
     {
       "id": "0d4507e975dc0422abc9e3c5d4f238fdad474f5579b38fd4ddadb1f2c5880ff8",
       "company": "REACH Ethiopia",
@@ -7663,28 +7685,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/bc1f250306222b595cf5a9319bde2e42e0187405aa62f8743505dafe1f8ce054.jpg",
       "text": "🏷️ Banking & Finance | Private Sector\n\n🏢 Company: Bunna Bank S.C.\n🏬 About: Bunna Bank is a private commercial bank in Ethiopia, operating since 2009 and providing a range of retail and corporate banking services.\n\n💼 Positions:\n1. Team Leader – Digital Transformation Strategy Implementation Coordination\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - First degree in Computer Science, Software Engineering, Computer Engineering, Electrical Engineering, Information Technology, or a related field (second degree acceptable)\n   - Proven experience in IT project management and coordination\n   - Experience in strategy formulation, implementation, and performance management\n   - Ability to coordinate project portfolios, develop roadmaps, and monitor performance\n   - Strong cross‑functional facilitation and stakeholder management skills\n   - Knowledge of digital transformation, AI adoption, and data‑driven management\n   - Excellent written and verbal communication in English\n   - Strong analytical, organizational, problem‑solving, and time‑management abilities\n\n💰 Salary: As per the Bank’s Salary Scale & Benefits Package\n📝 Description: The Team Leader will convert digital transformation strategy initiatives into actionable implementation roadmaps, coordinate work streams, manage dependencies, maintain initiative trackers, and support change management to ensure successful adoption of digital tools across the bank.\n💼 Employment Type: Full-Time / Permanent\n📅 Deadline: Nov 7, 2026\n\n📝 Application Method: Apply by filling out the Google Form\n🔗 Link: https://forms.gle/b8GPVzAvE2ErxijGA",
       "posted": "2026-11-06T06:29:16.662123Z"
-    },
-    {
-      "id": "547bb5612ae9d1ce64d47bac489e879692040770085d63a47b9800a9bc2aaadc",
-      "company": "Komari Beverage",
-      "about": "A beverage company operating in Ethiopia.",
-      "positions": [
-        "Regional Sales Manager (RSM)"
-      ],
-      "category": [
-        "Executive"
-      ],
-      "deadline": "November 21st, 2026",
-      "link": "https://elelanajobs.com/2026/11/05/komari-beverage-8/",
-      "contact": "",
-      "application_method": "Apply via source job page",
-      "apply_type": "link",
-      "apply_value": "https://elelanajobs.com/2026/11/05/komari-beverage-8/",
-      "apply_href": "https://elelanajobs.com/2026/11/05/komari-beverage-8/",
-      "source_url": "https://elelanajobs.com/2026/11/05/komari-beverage-8/",
-      "image": null,
-      "text": "🏷️ Private Sector\n\n🏢 Company: Komari Beverage\n🏬 About: A beverage company operating in Ethiopia.\n\n💼 Positions:\n1. Regional Sales Manager (RSM)\n   🎓 Requirements:\n   - BA degree in sales, marketing, or a related field from a recognized institution\n\n📅 Deadline: November 21st, 2026\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://elelanajobs.com/2026/11/05/komari-beverage-8/",
-      "posted": "2026-11-06T06:23:16.290098Z"
     }
   ]
 }
