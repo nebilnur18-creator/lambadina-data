@@ -1,6 +1,49 @@
 {
-  "updated": "2026-12-26T11:24:31.792882Z",
+  "updated": "2026-12-26T11:24:48.314093Z",
   "jobs": [
+    {
+      "id": "9e205f4ab5db87f31f5e333cfdba7851c048c9fa2c7b8ec502215228e8321623",
+      "type": "opportunity",
+      "company": "VLIR‑UOS",
+      "positions": [
+        "VLIR‑UOS ICP Connect 2027/28 Scholarship"
+      ],
+      "title": "VLIR‑UOS ICP Connect 2027/28 Scholarship",
+      "organizer": "VLIR‑UOS",
+      "about": "Fully funded scholarships for 12 study programmes at Flemish universities, open to Ethiopian students to gain international qualifications and contribute to sustainable development.",
+      "category": [
+        "Scholarship"
+      ],
+      "benefits": [
+        "Full tuition fee coverage",
+        "Living allowance and accommodation support",
+        "Travel expenses paid",
+        "Health insurance included",
+        "International academic experience in Belgium"
+      ],
+      "eligibility": [
+        "Ethiopian nationals residing in an eligible country",
+        "Meet admission requirements of chosen programme",
+        "≤35 years for bachelor/initial master, ≤45 years for advanced master (as of Jan 1 2027)",
+        "Strong motivation to aid sustainable development at home",
+        "Satisfy any additional programme‑specific criteria"
+      ],
+      "location": "Flanders, Belgium",
+      "funding": "fully funded",
+      "duration": "12, 24 or 36 months",
+      "deadline": "Feb 28, 2027",
+      "application_method": "Apply using the link below",
+      "link": "https://www.vliruos.be/antibot",
+      "contact": "",
+      "apply_type": "link",
+      "apply_value": "https://www.vliruos.be/antibot",
+      "apply_href": "https://www.vliruos.be/antibot",
+      "source_url": "https://www.vliruos.be/get-funded/calls/icp-connect-2027-2028",
+      "telegram_post": "https://t.me/opportunity_alerts/3247",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/9e205f4ab5db87f31f5e333cfdba7851c048c9fa2c7b8ec502215228e8321623.jpg",
+      "text": "🏷️ Scholarship\n\n🎓 Title: VLIR‑UOS ICP Connect 2027/28 Scholarship\n🏫 Organizer: VLIR‑UOS\n📖 About: Fully funded scholarships for 12 study programmes at Flemish universities, open to Ethiopian students to gain international qualifications and contribute to sustainable development.\n🎁 Benefits:\n- Full tuition fee coverage\n- Living allowance and accommodation support\n- Travel expenses paid\n- Health insurance included\n- International academic experience in Belgium\n✅ Eligibility:\n- Ethiopian nationals residing in an eligible country\n- Meet admission requirements of chosen programme\n- ≤35 years for bachelor/initial master, ≤45 years for advanced master (as of Jan 1 2027)\n- Strong motivation to aid sustainable development at home\n- Satisfy any additional programme‑specific criteria\n🌍 Location: Flanders, Belgium\n💰 Funding: fully funded\n⏳ Duration: 12, 24 or 36 months\n📅 Deadline: Feb 28, 2027\n\n📝 Application Method: Apply using the link below\n🔗 Link: https://www.vliruos.be/antibot",
+      "posted": "2026-12-26T11:24:43.558072Z"
+    },
     {
       "id": "d514a22f587268a843d196a332d16728be264d4556206d00fd481b4b9e3b54c1",
       "type": "opportunity",
@@ -7798,28 +7841,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/51a187ae7217b72ddedc29ce91566fde9f09a7a22e2dfd9bebead2c614e5b99a.jpg",
       "text": "🏷️ Construction & Engineering | Private Sector\n\n🏢 Company: Great Abyssinia Group\n🏬 About: A diversified Ethiopian conglomerate involved in manufacturing and industrial services.\n\n💼 Positions:\n1. Senior Maintenance Mechanic\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Diploma in General Mechanics, Industrial Mechanics, Mechanical Technology, or a closely related field (TVET Level IV acceptable with strong practical experience)\n   - Minimum of 3 years hands‑on experience in industrial mechanical maintenance, machinery repair, and preventive maintenance\n   - At least 1 year experience in printing, packaging, converting, or related manufacturing environments\n   - Practical experience maintaining printing presses and finishing or bindery machinery (highly desirable)\n   - Experience in mechanical fabrication, welding, machine alignment, and industrial equipment\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 07, 2026\n📍 Location: Addis Ababa\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_586828",
       "posted": "2026-11-16T14:15:11.405729Z"
-    },
-    {
-      "id": "57590e2a6f9119f1c53ea695589f759c99e188d0dd5a24d6d0c93c8e2961bcaa",
-      "company": "Wb Interior Design+ Built",
-      "about": "A private interior design and construction firm providing design and build services in Ethiopia.",
-      "positions": [
-        "Tender & Price Estimation Specialist"
-      ],
-      "category": [
-        "Construction & Engineering"
-      ],
-      "deadline": "Dec 05, 2026",
-      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_586692",
-      "contact": "",
-      "application_method": "Open the vacancy on the job site",
-      "apply_type": "bot_link",
-      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_586692",
-      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_586692",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/57590e2a6f9119f1c53ea695589f759c99e188d0dd5a24d6d0c93c8e2961bcaa.jpg",
-      "text": "🏷️ Construction & Engineering | Private Sector\n\n🏢 Company: Wb Interior Design+ Built\n🏬 About: A private interior design and construction firm providing design and build services in Ethiopia.\n\n💼 Positions:\n1. Tender & Price Estimation Specialist\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor's degree in Civil Engineering, Construction Technology and Management (COTM) or a related field\n   - Minimum 2 years of relevant experience\n   - Good knowledge of BOQs, cost estimation, construction materials, furniture, and interior finishes\n   - Proficiency in Microsoft Excel; AutoCAD knowledge is an advantage\n   - Strong analytical, communication, and time-management skills\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 05, 2026\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_586692",
-      "posted": "2026-11-15T16:54:59.506583Z"
     }
   ]
 }
