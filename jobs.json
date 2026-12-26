@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-26T12:19:07.110899Z",
+  "updated": "2026-12-26T12:19:26.828545Z",
   "jobs": [
+    {
+      "id": "0fbb9f98210ad2a9a5304300d609327475e1ff39c83641fb83f6b6f54d0151a8",
+      "company": "Danish Refugee Council",
+      "about": "An international humanitarian organization that provides assistance and protection to refugees and displaced persons worldwide.",
+      "positions": [
+        "Human Resources and Administration Manager"
+      ],
+      "category": [
+        "NGO / International",
+        "Executive"
+      ],
+      "deadline": "January 6th, 2027",
+      "link": "https://drc.ngo/jobs/job/?id=177460",
+      "contact": "",
+      "application_method": "Apply using the link below",
+      "apply_type": "link",
+      "apply_value": "https://drc.ngo/jobs/job/?id=177460",
+      "apply_href": "https://drc.ngo/jobs/job/?id=177460",
+      "source_url": "https://elelanajobs.com/2026/12/23/danish-refugee-council-2/",
+      "image": null,
+      "text": "🏷️ NGO / International\n\n🏢 Company: Danish Refugee Council\n🏬 About: An international humanitarian organization that provides assistance and protection to refugees and displaced persons worldwide.\n\n💼 Positions:\n1. Human Resources and Administration Manager\n   📍 Location: Addis Ababa, Ethiopia\n   🎓 Requirements:\n   - Master's degree in human resources management or business administration\n   - Minimum 3 years of people management experience, overseeing at least three direct reports\n   - SHRM-CP or SHRM-SCP certification (asset)\n   - Proven leadership and people management skills\n   - Strong knowledge of HR principles, concepts, and processes\n   - Extensive knowledge of Ethiopian labor law\n   - Excellent ability to handle and advise on complex people management issues\n   - Experience developing HR strategies and policies and implementing them\n   - Experience using an online recruitment system\n   - Proficiency in Amharic (spoken and written)\n   - Full professional proficiency in English (spoken and written)\n\n📅 Deadline: January 6th, 2027\n\n📝 Application Method: Apply using the link below\n🔗 Link: https://drc.ngo/jobs/job/?id=177460",
+      "posted": "2026-12-26T12:19:23.052418Z"
+    },
     {
       "id": "bfab711a9135f61f80476b23c8c9cacbeae0f9420af3a670ffea79cc8a8edcfb",
       "company": "ZamZam Bank",
@@ -7904,28 +7927,6 @@
       "image": null,
       "text": "🏷️ Private Sector\n\n🏢 Company: Zenova Foreign Employment Agent plc  \n🏬 About: A private company operating as a foreign employment agency, facilitating overseas job placements for Ethiopian workers.  \n\n💼 Positions:  \n1. Junior Accountant  \n   📍 Location: Legetafo, Gari Tera, Addis Ababa (Estimated)  \n   🎓 Requirements:  \n   - Bachelor’s degree in Accounting, Accounting and Finance, or a related field  \n   - 0–2 years of relevant work experience  \n   - Basic knowledge of accounting principles and financial procedures  \n   - Familiarity with Microsoft Excel and accounting software (advantageous)  \n   - Good numerical, analytical, and problem‑solving skills  \n   - Strong attention to detail and organizational abilities  \n   - Ability to maintain accurate financial records and meet deadlines  \n   - Ability to work independently  \n   - Good communication and decision‑making skills  \n\n2. Data Encoder  \n   📍 Location: Gerji, Addis Ababa (Estimated)  \n   🎓 Requirements:  \n   - Bachelor’s degree in Information Technology, Computer Science, Management Information Systems, Business Administration, or related field (fresh graduates welcome)  \n   - Female applicants only  \n   - Good typing speed and accuracy  \n   - Basic computer skills and proficiency in Microsoft Office, especially Excel  \n   - Strong attention to detail and data‑entry capabilities  \n   - Ability to organize, manage, and maintain records  \n   - Good communication and teamwork skills  \n   - Willingness to learn and take on new responsibilities  \n   - Good decision‑making and analytical thinking abilities  \n\n💰 Salary: Negotiable  \n📅 Deadline: November 23rd, 2026\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: Zenovapartner@gmail.com",
       "posted": "2026-11-17T07:11:39.629603Z"
-    },
-    {
-      "id": "0bcd13d3682480fb965adf01e492d3f20e76976666bd41c0d781c43aaa9d0222",
-      "company": "ABIG",
-      "about": "ABIG is a private company operating in the dairy and food manufacturing sector in Ethiopia.",
-      "positions": [
-        "Junior Microbiologist"
-      ],
-      "category": [
-        "Private Sector"
-      ],
-      "deadline": "November 19, 2026",
-      "link": "",
-      "contact": "recruitment@ab-ig.com",
-      "application_method": "Send your CV/application via email",
-      "apply_type": "email",
-      "apply_value": "recruitment@ab-ig.com",
-      "apply_href": "mailto:recruitment@ab-ig.com",
-      "source_url": "https://elelanajobs.com/2026/11/14/abig/",
-      "image": null,
-      "text": "🏷️ Private Sector | Fresh Graduate\n\n🏢 Company: ABIG\n🏬 About: ABIG is a private company operating in the dairy and food manufacturing sector in Ethiopia.\n\n💼 Positions:\n1. Junior Microbiologist\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - BSc degree in Microbiology, Applied Biology, Biology or a related field\n   - Minimum one year of experience in microbiological laboratory testing, preferably in the dairy or food manufacturing industry\n   - Ability to adapt and strong attention to detail\n\n📝 Description: Conduct microbiological testing of raw and pasteurized milk, yoghurt, and other dairy products; perform tests such as Total Plate Count, Total Coliform Count, E. coli, yeast and mould; handle samples aseptically; maintain laboratory cleanliness; record results accurately; identify deviations and recommend corrective actions; support food safety and quality assurance standards.\n\n📅 Deadline: November 19, 2026\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: recruitment@ab-ig.com",
-      "posted": "2026-11-17T07:11:08.022412Z"
     }
   ]
 }
