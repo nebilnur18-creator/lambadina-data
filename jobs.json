@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-26T11:05:31.325345Z",
+  "updated": "2026-12-26T11:05:49.136841Z",
   "jobs": [
+    {
+      "id": "dd2d0add14a9a5f0d9791636be98ee44a2e4ec3f345cb4853447abe71c3324b0",
+      "company": "Adil Corporate Group",
+      "about": "Adil Corporate Group is a private company operating in the finance and corporate services sector in Ethiopia.",
+      "positions": [
+        "Senior Accountant"
+      ],
+      "category": [
+        "Private Sector"
+      ],
+      "deadline": "Dec 28, 2026",
+      "link": "",
+      "contact": "sendrias@tns.org",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "sendrias@tns.org",
+      "apply_href": "mailto:sendrias@tns.org",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/dd2d0add14a9a5f0d9791636be98ee44a2e4ec3f345cb4853447abe71c3324b0.jpg",
+      "text": "🏷️ Private Sector | Banking & Finance\n\n🏢 Company: Adil Corporate Group\n🏬 About: Adil Corporate Group is a private company operating in the finance and corporate services sector in Ethiopia.\n\n💼 Positions:\n1. Senior Accountant\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree in finance, accounting, or a related field\n   - Minimum 3 years of experience in financial management and accounting, preferably in a nonprofit organization or association\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 28, 2026\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: sendrias@tns.org",
+      "posted": "2026-12-26T11:05:43.435218Z"
+    },
     {
       "id": "bc83c55459565264d1fd1da90919f78fb9b162f2340a0d44d713a0f63c59a900",
       "company": "Yusra Home",
@@ -7663,29 +7685,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/8a2b2b835ab8435c7287b4ba93771c7fbb4507d1604e6be3d72901ae9ba8b687.jpg",
       "text": "🏷️ NGO / International\n\n🏢 Company: Population Services International (PSI)\n🏬 About: An international non‑governmental organization that works to improve health outcomes in developing countries.\n\n💼 Positions:\n1. Data Collector – Quantitative\n   📍 Location: Afar Region\n2. Qualitative Interviewer and Analyst\n   📍 Location: Afar Region\n\n💼 Employment Type: Full Time\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: Mekdes.Ayenachew@dangote.com",
       "posted": "2026-11-06T07:12:48.965263Z"
-    },
-    {
-      "id": "6467e3e8206e4a61e4eab23f50b02dcd8bc1c2a710e0e7350549b4dc3d58e7d0",
-      "company": "KANYA Business PLC",
-      "about": "KANYA Business PLC is a private company operating in the coffee industry in Ethiopia.",
-      "positions": [
-        "Coffee Cupper and Quality Supervisor"
-      ],
-      "category": [
-        "Construction & Engineering",
-        "Logistics & Supply Chain"
-      ],
-      "deadline": "Nov 18, 2026",
-      "link": "https://t.me/ethiojobsofficial/15846",
-      "contact": "",
-      "application_method": "See the original vacancy announcement",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/ethiojobsofficial/15846",
-      "apply_href": "https://t.me/ethiojobsofficial/15846",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/6467e3e8206e4a61e4eab23f50b02dcd8bc1c2a710e0e7350549b4dc3d58e7d0.jpg",
-      "text": "🏷️ Construction & Engineering\n\n🏢 Company: KANYA Business PLC\n🏬 About: KANYA Business PLC is a private company operating in the coffee industry in Ethiopia.\n\n💼 Positions:\n1. Coffee Cupper and Quality Supervisor\n   📍 Location: Addis Ababa, Ethiopia\n   🎓 Requirements:\n   - Bachelor’s degree in Coffee Science, Food Engineering, or a closely related field.\n   - Minimum of two years of relevant work experience in coffee cupping, quality control, or quality supervision.\n   - Proven practical experience in sensory evaluation (strong advantage).\n   - Strong knowledge of Ethiopian coffee origins, varieties, processing methods, and grading systems.\n   - Ability to identify quality defects and moisture‑related issues.\n   - Good understanding of international export quality requirements.\n   - Proficiency in Microsoft Excel and Word.\n   - Strong analytical, reporting, and communication skills.\n   - Ability to work independently and as part of a team.\n   - Willingness to travel to coffee‑producing areas.\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 18, 2026\n📍 Location: Addis Ababa, Ethiopia\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15846",
-      "posted": "2026-11-06T07:09:01.090147Z"
     }
   ]
 }
