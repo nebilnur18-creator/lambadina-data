@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-26T12:20:48.853882Z",
+  "updated": "2026-12-26T12:21:11.107581Z",
   "jobs": [
+    {
+      "id": "1e011442bbfd064167a881315cffdf96316e86ee10cb50a75a58b21a0d604e4a",
+      "company": "Valam Global Trading PLC",
+      "about": "Valam Global Trading PLC is a private trading company operating in Ethiopia.",
+      "positions": [
+        "Secretary (Maternity Cover)"
+      ],
+      "category": [
+        "Private Sector"
+      ],
+      "deadline": "January 01, 2027",
+      "link": "",
+      "contact": "arsema.g@valamglobal.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "arsema.g@valamglobal.com",
+      "apply_href": "mailto:arsema.g@valamglobal.com",
+      "source_url": "https://elelanajobs.com/2026/12/24/valam-global-trading-plc/",
+      "image": null,
+      "text": "🏷️ Private Sector\n\n🏢 Company: Valam Global Trading PLC\n🏬 About: Valam Global Trading PLC is a private trading company operating in Ethiopia.\n\n💼 Positions:\n1. Secretary (Maternity Cover)\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Degree or Diploma in Secretarial Science or a related field\n   - Relevant work experience\n   - Strong communication skills\n\n📝 Description: Provide administrative and secretarial support to the General Manager and various departments, manage daily office activities, handle emails, correspondence, guest reception, phone calls, draft official documents, maintain filing systems, prepare meeting minutes and reports, and support Human Resources and Administration functions.\n\n📅 Deadline: January 01, 2027\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: arsema.g@valamglobal.com",
+      "posted": "2026-12-26T12:21:07.498675Z"
+    },
     {
       "id": "d7acc009c60560b4eb3518ba6309ac5c173ee78ad8437a8fb96be67488d59ec1",
       "company": "Ditto Engineering and Trading PLC",
@@ -7902,28 +7924,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/b639c8e39af61fbe1809f336e0f1e8858eec6412a15df034f6b9becaf66ebcd8.jpg",
       "text": "🏷️ Construction & Engineering | Private Sector\n\n🏢 Company: China Rail Transit Engineering Consultancy\n🏬 About: A consultancy specializing in engineering design and consulting services for rail transit projects.\n\n💼 Positions:\n1. Civil / Structural Design Engineer\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s Degree in Civil Engineering, Structural Engineering, or a related field\n   - Minimum 3 years of professional experience in structural engineering/design\n   - Practical experience in both steel and reinforced concrete structural design/modeling\n   - Strong experience preparing structural detailing and construction drawings\n   - Proficiency in AutoCAD and relevant structural design/modeling software\n   - Ability to interpret structural calculations and develop accurate construction drawings\n   - Architectural design/drafting experience or exposure is an advantage\n   - Strong attention to detail, communication, and multidisciplinary coordination skills\n\n📊 Vacancy Count: 1\n📅 Deadline: Jan 08, 2027\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_589097",
       "posted": "2026-12-10T13:25:00.108550Z"
-    },
-    {
-      "id": "bdbb843d3e0e5e41676bd2d5d780b51c0cfe95cd9d2c44dbca6fbd0741a96a4e",
-      "company": "BedRock Engineering and Construction",
-      "about": "BedRock Engineering and Construction is a private company operating in the engineering and construction sector in Ethiopia.",
-      "positions": [
-        "General Foreman"
-      ],
-      "category": [
-        "Construction & Engineering"
-      ],
-      "deadline": "Dec 18, 2026",
-      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_589093",
-      "contact": "",
-      "application_method": "Open the vacancy on the job site",
-      "apply_type": "bot_link",
-      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_589093",
-      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_589093",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/bdbb843d3e0e5e41676bd2d5d780b51c0cfe95cd9d2c44dbca6fbd0741a96a4e.jpg",
-      "text": "🏷️ Construction & Engineering | Private Sector\n\n🏢 Company: BedRock Engineering and Construction\n🏬 About: BedRock Engineering and Construction is a private company operating in the engineering and construction sector in Ethiopia.\n\n💼 Positions:\n1. General Foreman\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Diploma in Building Construction or related field\n   - Minimum 5 years relevant experience\n\n📊 Vacancy Count: 4\n📅 Deadline: Dec 18, 2026\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_589093",
-      "posted": "2026-12-10T13:24:34.085511Z"
     }
   ]
 }
