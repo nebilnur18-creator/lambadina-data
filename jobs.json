@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-26T11:05:12.127861Z",
+  "updated": "2026-12-26T11:05:31.325345Z",
   "jobs": [
+    {
+      "id": "bc83c55459565264d1fd1da90919f78fb9b162f2340a0d44d713a0f63c59a900",
+      "company": "Yusra Home",
+      "about": "Yusra Home is a private company operating in the retail sector in Ethiopia.",
+      "positions": [
+        "Junior Sales Person"
+      ],
+      "category": [
+        "Fresh Graduate"
+      ],
+      "deadline": "Jan 25, 2027",
+      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_590710",
+      "contact": "",
+      "application_method": "Apply via source job page",
+      "apply_type": "bot_link",
+      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_590710",
+      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_590710",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/bc83c55459565264d1fd1da90919f78fb9b162f2340a0d44d713a0f63c59a900.jpg",
+      "text": "🏷️ Private Sector | Fresh Graduate\n\n🏢 Company: Yusra Home\n🏬 About: Yusra Home is a private company operating in the retail sector in Ethiopia.\n\n💼 Positions:\n1. Junior Sales Person\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Diploma or Bachelor’s degree in Marketing, Business, or related field\n   - 0–2 years of experience in sales or customer service (fresh graduates encouraged)\n   - Strong communication and interpersonal skills\n   - Customer-focused with a positive attitude\n   - Basic negotiation and selling skills\n   - Presentable and professional appearance\n   - Willingness to learn and grow\n   - Fluent English communication skills (spoken and written)\n\n📊 Vacancy Count: 1\n📅 Deadline: Jan 25, 2027\n\n📝 Application Method: Apply via source job page\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_590710",
+      "posted": "2026-12-26T11:05:23.599774Z"
+    },
     {
       "id": "fb396a1ba38af7306a89560bd9df43186d4f0fed413e442cb367741692ed5558",
       "company": "GIZ Sequa gGmbH",
@@ -7664,28 +7686,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/6467e3e8206e4a61e4eab23f50b02dcd8bc1c2a710e0e7350549b4dc3d58e7d0.jpg",
       "text": "🏷️ Construction & Engineering\n\n🏢 Company: KANYA Business PLC\n🏬 About: KANYA Business PLC is a private company operating in the coffee industry in Ethiopia.\n\n💼 Positions:\n1. Coffee Cupper and Quality Supervisor\n   📍 Location: Addis Ababa, Ethiopia\n   🎓 Requirements:\n   - Bachelor’s degree in Coffee Science, Food Engineering, or a closely related field.\n   - Minimum of two years of relevant work experience in coffee cupping, quality control, or quality supervision.\n   - Proven practical experience in sensory evaluation (strong advantage).\n   - Strong knowledge of Ethiopian coffee origins, varieties, processing methods, and grading systems.\n   - Ability to identify quality defects and moisture‑related issues.\n   - Good understanding of international export quality requirements.\n   - Proficiency in Microsoft Excel and Word.\n   - Strong analytical, reporting, and communication skills.\n   - Ability to work independently and as part of a team.\n   - Willingness to travel to coffee‑producing areas.\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 18, 2026\n📍 Location: Addis Ababa, Ethiopia\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15846",
       "posted": "2026-11-06T07:09:01.090147Z"
-    },
-    {
-      "id": "0345f415b2743a2b98ad10b42f9f17bd3cf558c2411fc34d5302ee77eeb1b596",
-      "company": "Golden Star Business Group",
-      "about": "Golden Star Business Group is a private company operating in the construction and engineering sector in Ethiopia.",
-      "positions": [
-        "Construction Site Foreman"
-      ],
-      "category": [
-        "Construction & Engineering"
-      ],
-      "deadline": "Nov 12, 2026",
-      "link": "https://t.me/ethiojobsofficial/15828",
-      "contact": "",
-      "application_method": "See the original vacancy announcement",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/ethiojobsofficial/15828",
-      "apply_href": "https://t.me/ethiojobsofficial/15828",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/0345f415b2743a2b98ad10b42f9f17bd3cf558c2411fc34d5302ee77eeb1b596.jpg",
-      "text": "🏷️ Construction & Engineering | Private Sector\n\n🏢 Company: Golden Star Business Group\n🏬 About: Golden Star Business Group is a private company operating in the construction and engineering sector in Ethiopia.\n\n💼 Positions:\n1. Construction Site Foreman\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - BSc in Civil Engineering or Diploma in Building Construction\n   - Minimum 3 years of relevant work experience\n   - Knowledge of building codes and safety regulations\n   - Project management skills\n   - Leadership and communication skills\n   - Decision‑making abilities\n   - Knowledge of construction methods\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 12, 2026\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/ethiojobsofficial/15828",
-      "posted": "2026-11-06T06:47:55.376074Z"
     }
   ]
 }
