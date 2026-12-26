@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-26T11:06:04.068126Z",
+  "updated": "2026-12-26T11:06:22.059556Z",
   "jobs": [
+    {
+      "id": "fb01aa7b578fd59657d1508325d77b35304ef04ac9ee5358038e8c1d81bba150",
+      "company": "Dana Machinery & Equipment",
+      "about": "A company that supplies and services machinery and equipment in Ethiopia.",
+      "positions": [
+        "Junior Accountant",
+        "Sales and Marketing Officer"
+      ],
+      "category": [
+        "Technology & IT"
+      ],
+      "deadline": "Jan 25, 2027",
+      "link": "",
+      "contact": "sendrias@tns.org",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "sendrias@tns.org",
+      "apply_href": "mailto:sendrias@tns.org",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/fb01aa7b578fd59657d1508325d77b35304ef04ac9ee5358038e8c1d81bba150.jpg",
+      "text": "🏷️ Technology & IT\n\n🏢 Company: Dana Machinery & Equipment  \n🏬 About: A company that supplies and services machinery and equipment in Ethiopia.  \n\n💼 Positions:  \n1. Junior Accountant  \n   📍 Location: Addis Ababa, Ethiopia (Estimated)  \n   🎓 Requirements:  \n   - Bachelor's degree in Accounting, Finance, or a related field  \n   - Strong attention to detail and accuracy in data entry and record-keeping  \n   - Proficiency in Microsoft Excel and accounting software (e.g., QuickBooks)  \n   - Strong communication skills, both written and verbal  \n   - Ability to work well in a team and meet deadlines  \n   - Eagerness to learn and adapt to new tasks and challenges  \n   - Prior internship or entry‑level accounting experience is a plus  \n\n2. Sales and Marketing Officer  \n   📍 Location: Addis Ababa (Estimated)  \n   🎓 Requirements:  \n   - Bachelor’s degree in Marketing, Business, or a related field  \n   - Proven experience in sales and marketing, with 3-5 years in a similar role  \n   - Strong interpersonal and communication skills  \n   - Creativity and ability to develop innovative marketing campaigns  \n   - Proficiency with digital marketing tools and social media platforms  \n   - Goal‑oriented with a track record of meeting or exceeding sales targets  \n   - Excellent analytical and problem‑solving abilities  \n   - Ability to work independently and as part of a team  \n\n📅 Deadline: Jan 25, 2027  \n\n📝 Application Method: Send your CV/application via email  \n📞 Contact: sendrias@tns.org",
+      "posted": "2026-12-26T11:06:15.738111Z"
+    },
     {
       "id": "bde5f481dc28527d663f5271e2b3bce022d0ccb9a4b6ae55aa17ea748870a2ce",
       "company": "Allied Chemicals S.C.",
@@ -7661,29 +7684,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/0eb0c522b3c079fa8119e9dc11c4ca49883e241b7d8ff898953d301bd6f0917d.jpg",
       "text": "🏷️ Private Sector\n\n🏢 Company: Violet General Business PLC\n🏬 About: Violet General Business PLC is a private company operating in the business sector in Ethiopia.\n\n💼 Positions:\n1. Senior Industrial Maintenance Technician\n\n2. Driver (Auto)\n\n3. Production Supervisor\n\n4. Budget and Control Officer\n\n5. Storekeeper\n\n6. Secretary and Receptionist\n\n7. Sales Truck Driver\n\n8. Finance Head\n\n📅 Deadline: November 12, 2026\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://effoysira.com/violet-general-business-vacancy/",
       "posted": "2026-11-06T07:36:26.786155Z"
-    },
-    {
-      "id": "b1873b5acc0a4354985d92125083de587b98b21ff608eac3f1a0c3933399c46f",
-      "company": "Arkii System Solution",
-      "about": "A private company delivering digital solutions and smart technology applications.",
-      "positions": [
-        "Outdoor Sales Representative"
-      ],
-      "category": [
-        "Technology & IT",
-        "Education"
-      ],
-      "deadline": "November 10, 2026",
-      "link": "",
-      "contact": "arkiisystemsolution@gmail.com",
-      "application_method": "Send your CV/application via email",
-      "apply_type": "email",
-      "apply_value": "arkiisystemsolution@gmail.com",
-      "apply_href": "mailto:arkiisystemsolution@gmail.com",
-      "source_url": "",
-      "image": null,
-      "text": "🏷️ Private Sector | Technology & IT\n\n🏢 Company: Arkii System Solution\n🏬 About: A private company delivering digital solutions and smart technology applications.\n\n💼 Positions:\n1. Outdoor Sales Representative\n   📍 Location: Addis Ababa (Lebu/Bisrate Gebriel, Bole)\n   🎓 Requirements:\n   - Degree from any college or university\n   - Minimum 6 months experience in sales or customer service\n   - Good communication and interpersonal skills\n   - Friendly, confident, and hardworking personality\n   - Ability to work outdoors and meet people daily\n   - Basic smartphone knowledge and interest in technology\n\n💰 Salary: 7,000 ETB (Net) + 3%–5% commission\n📝 Description: Promote and sell the company’s mobile application, visit potential customers, assist with registration, meet sales targets, and gather feedback.\n📊 Vacancy Count: 2\n💼 Employment Type: Full-time\n📅 Deadline: November 10, 2026\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: arkiisystemsolution@gmail.com",
-      "posted": "2026-11-06T07:35:52.739793Z"
     }
   ]
 }
