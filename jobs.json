@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-26T11:04:34.762514Z",
+  "updated": "2026-12-26T11:04:51.942765Z",
   "jobs": [
+    {
+      "id": "2e49d645412c9b2491dd73771d4e2dc36d73adb292457d83e1b072be531b25df",
+      "company": "Kurmuk Gold Mine PLC",
+      "about": "Kurmuk Gold Mine PLC is a private mining company engaged in gold extraction and processing in Ethiopia.",
+      "positions": [
+        "Environment Officer"
+      ],
+      "category": [
+        "Construction & Engineering"
+      ],
+      "deadline": "Jan 10, 2027",
+      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_590708",
+      "contact": "",
+      "application_method": "Open the vacancy on the job site",
+      "apply_type": "bot_link",
+      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_590708",
+      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_590708",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/2e49d645412c9b2491dd73771d4e2dc36d73adb292457d83e1b072be531b25df.jpg",
+      "text": "🏷️ Private Sector | Construction & Engineering\n\n🏢 Company: Kurmuk Gold Mine PLC\n🏬 About: Kurmuk Gold Mine PLC is a private mining company engaged in gold extraction and processing in Ethiopia.\n\n💼 Positions:\n1. Environment Officer\n   📍 Location: Benishangul-Gumuz Region, Asosa Zone, Kurmuk Woreda – Project Site\n   🎓 Requirements:\n   - Bachelor’s Degree or MSc in Environmental Science, Environmental Engineering, Natural Resources Management, or related field\n   - Valid driver’s licence\n   - Minimum 3–5 years of relevant experience; experience in mining, construction, or heavy industry preferred\n   - Strong understanding of environmental regulations and standards, including Ethiopian environmental and mining regulations\n   - Familiarity with environmental management systems (e.g., ISO 14001)\n   - Strong data collection and analysis skills\n   - Good communication and stakeholder engagement skills\n   - Basic ERP and Excel proficiency\n   - Fluent in English and Amharic\n   - Ability to work under tight deadlines\n\n📊 Vacancy Count: 1\n📅 Deadline: Jan 10, 2027\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_590708",
+      "posted": "2026-12-26T11:04:46.569605Z"
+    },
     {
       "id": "c49ea6b2e6c56c70d8cb5126d7f7c88a833064e5deff643170df16e23579dc89",
       "company": "Pharo Foundation",
@@ -7665,28 +7687,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/039ad5cdb33fa1be0f86e42e4d03688aa952b53e5643ccc5cb8c97dbad06a300.jpg",
       "text": "🏷️ Fresh Graduate | Private Sector\n\n🏢 Company: BA Manufacturing PLC\n🏬 About: A manufacturing company operating in Ethiopia.\n\n💼 Positions:\n1. Junior Sales and Marketing Specialist\n   🎓 Requirements:\n   - Bachelor’s Degree (BSc) in Chemistry or Chemical Engineering.\n   - Fresh graduates are encouraged to apply.\n\n📅 Deadline: November 9, 2026\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://effoysira.com/ba-manufacturing-plc-job-vacancy-2026/",
       "posted": "2026-11-06T06:40:22.609240Z"
-    },
-    {
-      "id": "6734d6cd97bdf2953e2bcf5ad94c684be1f9ae46e648845c6dcf42a511a4d819",
-      "company": "MAG Addis Trading PLC",
-      "about": "A private company operating coffee shops and healthy eating outlets in Ethiopia.",
-      "positions": [
-        "Accounting & Finance Officer"
-      ],
-      "category": [
-        "Healthcare"
-      ],
-      "deadline": "November 15, 2026",
-      "link": "https://effoysira.com/mag-addis-trading-plc-vacancy-2026/",
-      "contact": "",
-      "application_method": "Apply via source job page",
-      "apply_type": "link",
-      "apply_value": "https://effoysira.com/mag-addis-trading-plc-vacancy-2026/",
-      "apply_href": "https://effoysira.com/mag-addis-trading-plc-vacancy-2026/",
-      "source_url": "https://effoysira.com/mag-addis-trading-plc-vacancy-2026/",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/6734d6cd97bdf2953e2bcf5ad94c684be1f9ae46e648845c6dcf42a511a4d819.jpg",
-      "text": "🏷️ Private Sector\n\n🏢 Company: MAG Addis Trading PLC\n🏬 About: A private company operating coffee shops and healthy eating outlets in Ethiopia.\n\n💼 Positions:\n1. Accounting & Finance Officer\n   🎓 Requirements:\n   - Bachelor’s or Master’s degree in Accounting and Finance or a related field.\n   - 4–5 years of relevant work experience, preferably in cafés, restaurants, hotels, or the hospitality industry.\n\n📝 Description: MAG Addis Trading PLC (Milli’s Coffee & Healthy Eating) is hiring an Accounting & Finance Officer.\n\n📅 Deadline: November 15, 2026\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://effoysira.com/mag-addis-trading-plc-vacancy-2026/",
-      "posted": "2026-11-06T06:38:53.220491Z"
     }
   ]
 }
