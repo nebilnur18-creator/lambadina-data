@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-26T11:11:40.770180Z",
+  "updated": "2026-12-26T11:11:53.091289Z",
   "jobs": [
+    {
+      "id": "8ba99ac1b7669877147cc846b80b779a633a737a538824a3e9274278b7233648",
+      "company": "Kihan Trading PLC",
+      "about": "A private trading company in Ethiopia that sells fashion and footwear products.",
+      "positions": [
+        "Retail Sales Associate"
+      ],
+      "category": [
+        "Fresh Graduate"
+      ],
+      "deadline": "Dec 31, 2026",
+      "link": "",
+      "contact": "Kihantradingplc@gmail.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "Kihantradingplc@gmail.com",
+      "apply_href": "mailto:Kihantradingplc@gmail.com",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/8ba99ac1b7669877147cc846b80b779a633a737a538824a3e9274278b7233648.jpg",
+      "text": "🏷️ Fresh Graduate | Private Sector\n\n🏢 Company: Kihan Trading PLC\n🏬 About: A private trading company in Ethiopia that sells fashion and footwear products.\n\n💼 Positions:\n1. Retail Sales Associate\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Good English communication skills (speaking and writing)\n   - Excellent communication and interpersonal skills\n   - Friendly, confident, presentable, and customer‑oriented personality\n   - Strong interest in sales, fashion, and footwear\n   - Responsible, punctual, organized, and trustworthy\n   - Ability to work independently and as part of a team\n   - Previous retail or sales experience is an advantage\n   - Availability to work Saturdays, Sundays, and public holidays\n   - Flexibility with working hours and shift schedules\n\n📊 Vacancy Count: 2\n📅 Deadline: Dec 31, 2026\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: Kihantradingplc@gmail.com",
+      "posted": "2026-12-26T11:11:51.023104Z"
+    },
     {
       "id": "026e99df73ca2a592d280f7573d039865f0c1c64556ef43947282260b8997252",
       "company": "AGA Holding",
@@ -7665,28 +7687,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/22f331fc80ada522a8fdc726faf05ac67bfd9b19e2dde3b74f130014450a9252.jpg",
       "text": "🏷️ Private Sector | Construction & Engineering\n\n🏢 Company: Wb Interior Design+ Built\n🏬 About: Wb Interior Design+ Built is a private company specializing in interior design and wooden furniture manufacturing in Ethiopia.\n\n💼 Positions:\n1. Production Quality Control Officer – Wooden Furniture Manufacturing\n   📍 Location: Ferensay\n   🎓 Requirements:\n   - Bachelor’s degree in Furniture Manufacturing, Architecture, Manufacturing Engineering, Industrial Technology, or a related field\n   - Minimum 2 years of relevant experience in wooden furniture manufacturing or quality control\n   - Good knowledge of woodworking materials, furniture assembly, and finishing\n   - Ability to read technical drawings and verify measurements\n   - Basic Microsoft Excel and Word skills\n   - Strong attention to detail, problem‑solving, and communication skills\n   - Must reside in or around Ferensay, 4 Kilo, 6 Kilo, or Shiromeda\n   - Age requirement: 35 years old\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 04, 2026\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_586693",
       "posted": "2026-11-15T15:20:20.987146Z"
-    },
-    {
-      "id": "bd61e09a77d8602d1ffe980c84b97e136660da15971df3868f5db4de65470878",
-      "company": "Hidar Coffee / Mahlet Melesse",
-      "about": "A private coffee shop and food & beverage service provider operating in Addis Ababa.",
-      "positions": [
-        "Food and Beverage Control"
-      ],
-      "category": [
-        "Healthcare"
-      ],
-      "deadline": "Dec 14, 2026",
-      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_586688",
-      "contact": "",
-      "application_method": "Open the vacancy on the job site",
-      "apply_type": "bot_link",
-      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_586688",
-      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_586688",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/bd61e09a77d8602d1ffe980c84b97e136660da15971df3868f5db4de65470878.jpg",
-      "text": "🏷️ Private Sector\n\n🏢 Company: Hidar Coffee / Mahlet Melesse\n🏬 About: A private coffee shop and food & beverage service provider operating in Addis Ababa.\n\n💼 Positions:\n1. Food and Beverage Control\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree in hotel management, F&B operation or a related field\n   - Minimum 3 years of relevant work experience\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 14, 2026\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_586688",
-      "posted": "2026-11-15T15:19:28.297044Z"
     }
   ]
 }
