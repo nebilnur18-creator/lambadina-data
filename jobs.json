@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-26T11:05:49.136841Z",
+  "updated": "2026-12-26T11:06:04.068126Z",
   "jobs": [
+    {
+      "id": "bde5f481dc28527d663f5271e2b3bce022d0ccb9a4b6ae55aa17ea748870a2ce",
+      "company": "Allied Chemicals S.C.",
+      "about": "Allied Chemicals S.C. is a private Ethiopian company that manufactures and supplies agricultural chemicals and fertilizers.",
+      "positions": [
+        "Field Agronomist (Sales & Farmer Advisory)"
+      ],
+      "category": [
+        "Technology & IT"
+      ],
+      "deadline": "Jan 07, 2027",
+      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_590736",
+      "contact": "",
+      "application_method": "Open the vacancy on the job site",
+      "apply_type": "bot_link",
+      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_590736",
+      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_590736",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/bde5f481dc28527d663f5271e2b3bce022d0ccb9a4b6ae55aa17ea748870a2ce.jpg",
+      "text": "🏷️ Private Sector\n\n🏢 Company: Allied Chemicals S.C.\n🏬 About: Allied Chemicals S.C. is a private Ethiopian company that manufactures and supplies agricultural chemicals and fertilizers.\n\n💼 Positions:\n1. Field Agronomist (Sales & Farmer Advisory)\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree in Agronomy, Soil Science, Crop Production, Agriculture, or a related field\n   - 2 to 5 years of hands‑on experience in agronomy, agricultural extension, or technical fertilizer sales\n   - Ability to interpret soil test results, crop nutrient demands, and seasonal weather/climate data for fertilizer recommendations\n   - Excellent communication and interpersonal skills to translate technical science into clear advice for farmers\n   - Willingness to travel extensively across agricultural regions and work in the field\n   - Proficiency in Amharic, Oromiffa and English\n\n📊 Vacancy Count: 4\n📅 Deadline: Jan 07, 2027\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_590736",
+      "posted": "2026-12-26T11:06:00.166569Z"
+    },
     {
       "id": "dd2d0add14a9a5f0d9791636be98ee44a2e4ec3f345cb4853447abe71c3324b0",
       "company": "Adil Corporate Group",
@@ -7662,29 +7684,6 @@
       "image": null,
       "text": "🏷️ Private Sector | Technology & IT\n\n🏢 Company: Arkii System Solution\n🏬 About: A private company delivering digital solutions and smart technology applications.\n\n💼 Positions:\n1. Outdoor Sales Representative\n   📍 Location: Addis Ababa (Lebu/Bisrate Gebriel, Bole)\n   🎓 Requirements:\n   - Degree from any college or university\n   - Minimum 6 months experience in sales or customer service\n   - Good communication and interpersonal skills\n   - Friendly, confident, and hardworking personality\n   - Ability to work outdoors and meet people daily\n   - Basic smartphone knowledge and interest in technology\n\n💰 Salary: 7,000 ETB (Net) + 3%–5% commission\n📝 Description: Promote and sell the company’s mobile application, visit potential customers, assist with registration, meet sales targets, and gather feedback.\n📊 Vacancy Count: 2\n💼 Employment Type: Full-time\n📅 Deadline: November 10, 2026\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: arkiisystemsolution@gmail.com",
       "posted": "2026-11-06T07:35:52.739793Z"
-    },
-    {
-      "id": "8a2b2b835ab8435c7287b4ba93771c7fbb4507d1604e6be3d72901ae9ba8b687",
-      "company": "Population Services International (PSI)",
-      "about": "An international non‑governmental organization that works to improve health outcomes in developing countries.",
-      "positions": [
-        "Data Collector – Quantitative",
-        "Qualitative Interviewer and Analyst"
-      ],
-      "category": [
-        "Private Sector"
-      ],
-      "deadline": "",
-      "link": "",
-      "contact": "Mekdes.Ayenachew@dangote.com",
-      "application_method": "Send your CV/application via email",
-      "apply_type": "email",
-      "apply_value": "Mekdes.Ayenachew@dangote.com",
-      "apply_href": "mailto:Mekdes.Ayenachew@dangote.com",
-      "source_url": "https://www.harmeejobs.com",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/8a2b2b835ab8435c7287b4ba93771c7fbb4507d1604e6be3d72901ae9ba8b687.jpg",
-      "text": "🏷️ NGO / International\n\n🏢 Company: Population Services International (PSI)\n🏬 About: An international non‑governmental organization that works to improve health outcomes in developing countries.\n\n💼 Positions:\n1. Data Collector – Quantitative\n   📍 Location: Afar Region\n2. Qualitative Interviewer and Analyst\n   📍 Location: Afar Region\n\n💼 Employment Type: Full Time\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: Mekdes.Ayenachew@dangote.com",
-      "posted": "2026-11-06T07:12:48.965263Z"
     }
   ]
 }
