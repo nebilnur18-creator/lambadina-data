@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-26T11:09:22.038920Z",
+  "updated": "2026-12-26T11:09:42.558171Z",
   "jobs": [
+    {
+      "id": "12e87d4627cf7eb84c1a1b0d47b20a8db3c61fa8fc28c7ec93f85ed5066be438",
+      "company": "CESVI",
+      "about": "CESVI is an international humanitarian NGO operating in Ethiopia, implementing development and emergency response projects.",
+      "positions": [
+        "Agriculture Officer/Assistant"
+      ],
+      "category": [
+        "Banking & Finance",
+        "Technology & IT"
+      ],
+      "deadline": "Jan 01, 2027",
+      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_590817",
+      "contact": "",
+      "application_method": "Open the vacancy on the job site",
+      "apply_type": "bot_link",
+      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_590817",
+      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_590817",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/12e87d4627cf7eb84c1a1b0d47b20a8db3c61fa8fc28c7ec93f85ed5066be438.jpg",
+      "text": "🏷️ NGO / International\n\n🏢 Company: CESVI\n🏬 About: CESVI is an international humanitarian NGO operating in Ethiopia, implementing development and emergency response projects.\n\n💼 Positions:\n1. Agriculture Officer/Assistant\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Diploma or degree in agriculture, agronomy, crop production, agricultural extension or a related field.\n   - At least five years of relevant experience in agriculture, extension or rural development field activities.\n   - Practical knowledge of crop production and community mobilization; ability to facilitate farmer learning, maintain accurate field records and use basic digital data collection tools.\n   - Working knowledge of English and Somali; willingness to be based in East Ime and travel to remote project sites, subject to security procedures.\n   - Experience in dryland agriculture, seed multiplication, farmer demonstrations or community seed banks (desired).\n   - Previous professional experience with CESVI and familiarity with its internal procedures and operational processes (desired).\n\n📊 Vacancy Count: 1\n📅 Deadline: Jan 01, 2027\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_590817",
+      "posted": "2026-12-26T11:09:39.578440Z"
+    },
     {
       "id": "536d6613d916d310dad481837cd1c9585ecb745771adcb2bebf1f4cafd952d17",
       "company": "Awash Capital S.C",
@@ -7657,28 +7680,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/cf9a2406f91ec5fecc4250d2b74663f3ebe3c26516d74fa237adf8a3c79053eb.jpg",
       "text": "🏷️ Construction & Engineering | Private Sector\n\n🏢 Company: Nib Candy Factory PLC\n🏬 About: A private manufacturing company producing confectionery products in Ethiopia.\n\n💼 Positions:\n1. Junior Mechanic\n   📍 Location: Burayu Industrial Zone\n   🎓 Requirements:\n   - Graduate of a technical college (Level 4) with a COC certificate\n   - Minimum 4 years of experience in a food manufacturing company\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 14, 2026\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_586010",
       "posted": "2026-11-09T09:35:46.471856Z"
-    },
-    {
-      "id": "7740201fa2d0a1c90c339bc081bbd18c4ab1a357903e98dea08edd18843e694e",
-      "company": "Selamta Family Project",
-      "about": "Selamta Family Project is an Ethiopian non‑governmental organization that works to strengthen families and protect children through community development and support programs.",
-      "positions": [
-        "Social Worker"
-      ],
-      "category": [
-        "Private Sector"
-      ],
-      "deadline": "Nov 12, 2026",
-      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_586008",
-      "contact": "",
-      "application_method": "Open the vacancy on the job site",
-      "apply_type": "bot_link",
-      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_586008",
-      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_586008",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/7740201fa2d0a1c90c339bc081bbd18c4ab1a357903e98dea08edd18843e694e.jpg",
-      "text": "🏷️ NGO / International\n\n🏢 Company: Selamta Family Project\n🏬 About: Selamta Family Project is an Ethiopian non‑governmental organization that works to strengthen families and protect children through community development and support programs.\n\n💼 Positions:\n1. Social Worker\n   📍 Location: Addis Ababa, Ethiopia\n   🎓 Requirements:\n   - Degree in social work, sociology, psychology, education or a related field\n   - At least 2 years of experience in family strengthening or community development\n   - Knowledge of child rights, child protection, child development and relevant Ethiopian laws\n   - Strong facilitation, communication and relationship‑building skills, with the ability to represent Selamta externally\n   - Fluency in Amharic and English\n   - Commitment to Selamta's safeguarding values and a culture of child protection\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 12, 2026\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_586008",
-      "posted": "2026-11-09T09:35:34.808406Z"
     }
   ]
 }
