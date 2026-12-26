@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-26T11:11:02.613943Z",
+  "updated": "2026-12-26T11:11:15.250480Z",
   "jobs": [
+    {
+      "id": "def3b6cf3376aa1e9cd1e2938f95a613889d3a9cbc79a4d60e3c4d3c82aa8a49",
+      "company": "E-Ethio Credit System Plc",
+      "about": "A private company operating in the financial services sector, providing credit and related financial solutions in Ethiopia.",
+      "positions": [
+        "Junior HR Officer"
+      ],
+      "category": [
+        "Private Sector"
+      ],
+      "deadline": "Jan 20, 2027",
+      "link": "https://docs.google.com/forms/d/e/1FAIpQLSdm5kWkhDKVhtX6tJKQcjCEJQrsMIFbCghqqaot9hZ1s5CuhA/viewform",
+      "contact": "",
+      "application_method": "Apply by filling out the Google Form",
+      "apply_type": "form",
+      "apply_value": "https://docs.google.com/forms/d/e/1FAIpQLSdm5kWkhDKVhtX6tJKQcjCEJQrsMIFbCghqqaot9hZ1s5CuhA/viewform",
+      "apply_href": "https://docs.google.com/forms/d/e/1FAIpQLSdm5kWkhDKVhtX6tJKQcjCEJQrsMIFbCghqqaot9hZ1s5CuhA/viewform",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/def3b6cf3376aa1e9cd1e2938f95a613889d3a9cbc79a4d60e3c4d3c82aa8a49.jpg",
+      "text": "🏷️ Banking & Finance | Private Sector\n\n🏢 Company: E-Ethio Credit System Plc\n🏬 About: A private company operating in the financial services sector, providing credit and related financial solutions in Ethiopia.\n\n💼 Positions:\n1. Junior HR Officer\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree in Human Resource Management, Business Administration, Management, or a related field\n   - 1–2 years of relevant HR experience\n   - Good knowledge of Ethiopian Labor Proclamation and HR best practices\n   - Strong organizational and time management skills\n   - Excellent written and verbal communication skills\n   - Proficiency in Microsoft Office (Word, Excel, PowerPoint)\n   - High level of integrity, professionalism, and confidentiality\n   - Ability to work independently and collaboratively in a team\n   - Preferred: Experience with HRIS or payroll systems\n   - Preferred: Experience in recruitment, employee relations, or HR administration\n\n📍 Location: Addis Ababa\n📊 Vacancy Count: 1\n📅 Deadline: Jan 20, 2027\n\n📝 Application Method: Apply by filling out the Google Form\n🔗 Link: https://docs.google.com/forms/d/e/1FAIpQLSdm5kWkhDKVhtX6tJKQcjCEJQrsMIFbCghqqaot9hZ1s5CuhA/viewform",
+      "posted": "2026-12-26T11:11:13.459787Z"
+    },
     {
       "id": "3d9805ff1e5c530c13ed4f57efd2fe976868e5d4a1c54622366fd7be9f50d72a",
       "company": "Kerchanshe Trading Company",
@@ -7664,28 +7686,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/734e609713ac520f564c97763711002933aee57a54d6ca41b45d728eb5c29c29.jpg",
       "text": "🏷️ Construction & Engineering\n\n🏢 Company: AMG Holdings\n🏬 About: A private company operating in the automotive sector in Ethiopia.\n\n💼 Positions:\n1. Senior Auto Mechanic\n   📍 Location: Adama\n   🎓 Requirements:\n   - BSc Degree/Diploma in Automotive Technology or a related field\n   - Minimum of 5 years relevant experience\n   - Skills in engine repair and overhaul, automotive electrical and electronic systems\n\n📊 Vacancy Count: 1\n📅 Deadline: Nov 26, 2026\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_586678",
       "posted": "2026-11-15T15:18:34.797164Z"
-    },
-    {
-      "id": "0ace0ee4abad06a330fc5ab1e5fada4b0d9de58b9e8c00e9b12d5dd4ad1b34a0",
-      "company": "Transrail Lighting Limited",
-      "about": "A private company providing lighting and electrical installation solutions in Ethiopia.",
-      "positions": [
-        "Health and Safety Expert"
-      ],
-      "category": [
-        "Construction & Engineering"
-      ],
-      "deadline": "Dec 11, 2026",
-      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_586313",
-      "contact": "",
-      "application_method": "Open the vacancy on the job site",
-      "apply_type": "bot_link",
-      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_586313",
-      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_586313",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/0ace0ee4abad06a330fc5ab1e5fada4b0d9de58b9e8c00e9b12d5dd4ad1b34a0.jpg",
-      "text": "🏷️ Executive | Construction & Engineering\n\n🏢 Company: Transrail Lighting Limited\n🏬 About: A private company providing lighting and electrical installation solutions in Ethiopia.\n\n💼 Positions:\n1. Health and Safety Expert\n   📍 Location: Semera, Batti, Mille, Kombolcha (construction project sites)\n   🎓 Requirements:\n   - MSC in Occupational Health and Safety\n   - Minimum 15 years experience, preferably on construction projects involving electrical installation\n   - Contract basis for 1 year; salary commensurate with qualifications and experience\n\n📊 Vacancy Count: 1\n💼 Employment Type: Contract\n📅 Deadline: Dec 11, 2026\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_586313",
-      "posted": "2026-11-11T10:57:59.407515Z"
     }
   ]
 }
