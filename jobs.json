@@ -1,6 +1,48 @@
 {
-  "updated": "2026-12-27T13:51:54.863974Z",
+  "updated": "2026-12-27T13:52:43.603919Z",
   "jobs": [
+    {
+      "id": "c77885dea82a1db38e0c47de03ffde3dec720c76ad0df353e9409cde50260165",
+      "type": "opportunity",
+      "company": "TEDxArada",
+      "positions": [
+        "TEDxArada – THE TURNING POINT"
+      ],
+      "title": "TEDxArada – THE TURNING POINT",
+      "organizer": "TEDxArada",
+      "about": "Inspiring TEDx event in Addis Ababa exploring ideas that can change life directions.",
+      "category": [
+        "Competition & Award"
+      ],
+      "benefits": [
+        "Hear powerful ideas from diverse speakers",
+        "Network with young innovators and professionals",
+        "Gain fresh perspectives on personal growth",
+        "Participate in interactive discussions",
+        "Connect with like‑minded attendees"
+      ],
+      "eligibility": [
+        "Young people interested in ideas and innovation",
+        "Students, professionals, entrepreneurs",
+        "Creative thinkers seeking inspiration",
+        "Anyone curious about new perspectives"
+      ],
+      "location": "Addis Ababa, Ethiopia",
+      "funding": "free",
+      "duration": "3 hours (2‑5 PM, Dec 26 2026)",
+      "deadline": "",
+      "application_method": "Apply by filling out the Google Form",
+      "link": "https://forms.gle/hgiFDhDT5wj2FtXZ6",
+      "contact": "",
+      "apply_type": "form",
+      "apply_value": "https://forms.gle/hgiFDhDT5wj2FtXZ6",
+      "apply_href": "https://forms.gle/hgiFDhDT5wj2FtXZ6",
+      "source_url": "",
+      "telegram_post": "https://t.me/opportunity_alerts/3269",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/c77885dea82a1db38e0c47de03ffde3dec720c76ad0df353e9409cde50260165.jpg",
+      "text": "🏷️ Conference & Event\n\n🎓 Title: TEDxArada – THE TURNING POINT\n🏫 Organizer: TEDxArada\n📖 About: Inspiring TEDx event in Addis Ababa exploring ideas that can change life directions.\n🎁 Benefits:\n- Hear powerful ideas from diverse speakers\n- Network with young innovators and professionals\n- Gain fresh perspectives on personal growth\n- Participate in interactive discussions\n- Connect with like‑minded attendees\n✅ Eligibility:\n- Young people interested in ideas and innovation\n- Students, professionals, entrepreneurs\n- Creative thinkers seeking inspiration\n- Anyone curious about new perspectives\n🌍 Location: Addis Ababa, Ethiopia\n💰 Funding: free\n⏳ Duration: 3 hours (2‑5 PM, Dec 26 2026)\n\n📝 Application Method: Apply by filling out the Google Form\n🔗 Link: https://forms.gle/hgiFDhDT5wj2FtXZ6",
+      "posted": "2026-12-27T13:52:38.462408Z"
+    },
     {
       "id": "23edbedc8950022b180e367d7b1f1e4b2eeaba779daa938927caef0278348e48",
       "type": "opportunity",
@@ -8103,29 +8145,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/a02cf7dfe52729b97cc73d60d0e27e2cae7ea3e46515feae5a9ec4b02087725c.jpg",
       "text": "🏷️ Private Sector\n\n🏢 Company: Di Yuan Ceramics PLC\n🏬 About: A private company operating in the ceramics manufacturing sector in Ethiopia.\n\n💼 Positions:\n1. Cleaner (Female)\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Age below 25\n   - Previous cleaning experience is an advantage\n   - Good time management and attention to detail\n   - Ability to work independently and follow instructions\n   - Responsible attitude and willingness to maintain cleaning\n\n📊 Vacancy Count: 1\n📅 Deadline: Jan 10, 2027\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_589307",
       "posted": "2026-12-10T14:35:10.524739Z"
-    },
-    {
-      "id": "0d767f32dfb49e43af463626f4dd239bd54330d8964891b0def05c4514c92491",
-      "company": "Droga Pharma PLC",
-      "about": "A pharmaceutical manufacturing company operating in Ethiopia.",
-      "positions": [
-        "Senior General Service Officer"
-      ],
-      "category": [
-        "Healthcare",
-        "Logistics & Supply Chain"
-      ],
-      "deadline": "Dec 16, 2026",
-      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_589295",
-      "contact": "",
-      "application_method": "Open the vacancy on the job site",
-      "apply_type": "bot_link",
-      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_589295",
-      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_589295",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/0d767f32dfb49e43af463626f4dd239bd54330d8964891b0def05c4514c92491.jpg",
-      "text": "🏷️ Private Sector | Logistics & Supply Chain\n\n🏢 Company: Droga Pharma PLC\n🏬 About: A pharmaceutical manufacturing company operating in Ethiopia.\n\n💼 Positions:\n1. Senior General Service Officer\n   📍 Location: Debre Birhan, Ethiopia\n   🎓 Requirements:\n   - Bachelor’s degree in Business Administration, Management, Public Administration, Logistics & Supply Chain Management, or a related field.\n   - 3 to 5 years of relevant experience in general services, facility administration, or operations support, preferably within a manufacturing company; experience in pharmaceutical or FMCG manufacturing is a strong advantage.\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 16, 2026\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_589295",
-      "posted": "2026-12-10T14:34:52.964414Z"
     }
   ]
 }
