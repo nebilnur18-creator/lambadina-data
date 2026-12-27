@@ -1,6 +1,49 @@
 {
-  "updated": "2026-12-27T14:14:55.610485Z",
+  "updated": "2026-12-27T14:15:29.474756Z",
   "jobs": [
+    {
+      "id": "d90942a9ea230e4a55a0ea1fad9b0049cf7f03546c246d1d8bb8d617726ffe35",
+      "type": "opportunity",
+      "company": "Okayama University – Discovery Program for Global Learners",
+      "positions": [
+        "MEXT Undergraduate Scholarship – Okayama University 2027"
+      ],
+      "title": "MEXT Undergraduate Scholarship – Okayama University 2027",
+      "organizer": "Okayama University – Discovery Program for Global Learners",
+      "about": "Fully funded MEXT scholarship for international students to earn a 4‑year bachelor's degree in Japan starting Oct 2027.",
+      "category": [
+        "Scholarship"
+      ],
+      "benefits": [
+        "100% tuition fee coverage",
+        "Monthly living allowance ¥117,000",
+        "University admission fee covered",
+        "Round‑trip international airfare",
+        "Four‑year degree awarded"
+      ],
+      "eligibility": [
+        "High school graduate (or equivalent) by Sep 30 2027",
+        "Citizens of African or ASEAN countries",
+        "Born on/after Apr 2 2002",
+        "Minimum GPA 2.30 (university scale)",
+        "CEFR B2 English or JLPT N2 Japanese proficiency"
+      ],
+      "location": "Okayama, Japan",
+      "funding": "fully funded",
+      "duration": "4 years",
+      "deadline": "Jan 08, 2027",
+      "application_method": "Send your application via email",
+      "link": "",
+      "contact": "admission_discovery@adm.okayama-u.ac.jp",
+      "apply_type": "email",
+      "apply_value": "admission_discovery@adm.okayama-u.ac.jp",
+      "apply_href": "mailto:admission_discovery@adm.okayama-u.ac.jp",
+      "source_url": "https://discovery.okayama-u.ac.jp/en/prospective_students/admission/international-application/",
+      "telegram_post": "https://t.me/opportunity_alerts/3290",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/d90942a9ea230e4a55a0ea1fad9b0049cf7f03546c246d1d8bb8d617726ffe35.jpg",
+      "text": "🏷️ Scholarship\n\n🎓 Title: MEXT Undergraduate Scholarship – Okayama University 2027\n🏫 Organizer: Okayama University – Discovery Program for Global Learners\n📖 About: Fully funded MEXT scholarship for international students to earn a 4‑year bachelor's degree in Japan starting Oct 2027.\n🎁 Benefits:\n- 100% tuition fee coverage\n- Monthly living allowance ¥117,000\n- University admission fee covered\n- Round‑trip international airfare\n- Four‑year degree awarded\n✅ Eligibility:\n- High school graduate (or equivalent) by Sep 30 2027\n- Citizens of African or ASEAN countries\n- Born on/after Apr 2 2002\n- Minimum GPA 2.30 (university scale)\n- CEFR B2 English or JLPT N2 Japanese proficiency\n🌍 Location: Okayama, Japan\n💰 Funding: fully funded\n⏳ Duration: 4 years\n📅 Deadline: Jan 08, 2027\n\n📝 Application Method: Send your application via email\n📞 Contact: admission_discovery@adm.okayama-u.ac.jp",
+      "posted": "2026-12-27T14:15:24.809721Z"
+    },
     {
       "id": "aa431642d821661b169b799c9ca425366145cedd76a56f9e85e3098fd529a99b",
       "type": "opportunity",
@@ -8138,59 +8181,6 @@
       "image": null,
       "text": "🏷️ Fresh Graduate | NGO / International\n\n🏢 Company: Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ)\n🏬 About: A German development agency that implements international cooperation projects focusing on sustainable development, climate change, and migration.\n\n💼 Positions:\n1. Junior Advisor\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree in environmental science, geography, international relations, law, political science, or a related field.\n   - 0‑1 years of experience in knowledge management, research, communications, reporting, or project support, preferably related to climate change or migration.\n   - Good understanding of the African Union institutional landscape and climate‑change, migration, and displacement policy frameworks.\n   - Experience in research, communication, report writing, and creating presentations.\n   - Initiative‑taking, goal‑oriented, effective team and independent communication skills.\n   - Detail‑oriented, organized, and proficient with GIZ digital tools and Microsoft Office (Word, Excel, PowerPoint).\n   - Strong presentation, analytical, and reporting abilities.\n\n2. Internship\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree in communications, social or political sciences, development studies, economics, law, public policy, engineering, environmental science, or related discipline with a focus on sustainable energy or power systems; recent graduate of 2026.\n   - Strong writing, editing, proofreading, and research skills.\n   - Excellent interpersonal and intercultural communication abilities.\n   - Ability to work in a team, prioritize tasks, meet deadlines, and work semi‑autonomously.\n   - Familiarity with social media platforms, content management systems, and digital communication tools.\n   - Skills in graphic design, online editing software, photography or video editing are an advantage.\n   - Working knowledge of MS Office (Excel, PowerPoint); experience in communications, event management, or energy policy is beneficial.\n   - Fluent in English (written and verbal); proficiency in German or French is a plus.\n\n📝 Description: GIZ is hiring a Junior Advisor and an Intern to support projects on climate change, migration, and sustainable energy development.\n\n📅 Deadline: December 12th, 2026\n\n📝 Application Method: Apply by contacting via Telegram\n📞 Contact: @elelanajob",
       "posted": "2026-12-11T12:44:39.544878Z"
-    },
-    {
-      "id": "a69229c06dabc144f137a70c6ed9330dad6d1b41dc3c8091773ad36aaa2dda34",
-      "company": "Addis Ababa University",
-      "about": "A public, non‑profit higher education institution in Ethiopia offering a wide range of academic programs and research.",
-      "positions": [
-        "Chief Basic Service Officer",
-        "Operations Director III",
-        "Customer Management & Revenue Follow‑up Specialist",
-        "Building Administrator",
-        "Revenue Development Specialist",
-        "Endowment Resource Mobilization Specialist",
-        "Investment & Financial Planning Specialist",
-        "Donor Relations & Endowment Fund Management Specialist",
-        "Data, Monitoring & Evaluation, and Operations Specialist",
-        "Research Information & Data Management Specialist",
-        "Research Grant & Project Administration Specialist",
-        "Auditor IV",
-        "Research & Innovation Quality Management Specialist",
-        "Alumni & Document Verification Officer",
-        "Information Desk Officer",
-        "ICT Quality Assurance & Risk Management Specialist",
-        "News & Current Affairs Specialist",
-        "Program & Entertainment Specialist",
-        "Knowledge Management Expert",
-        "Dormitory / Hostel Administration Head",
-        "Educational Assessment Officer IV",
-        "Core Facility Specialist",
-        "Academic & Scientific Writing Specialist",
-        "Academic Program Specialist",
-        "System Administrator",
-        "Quality Improvement, Strategic Planning, Monitoring & Evaluation Specialist",
-        "Journal Editor",
-        "Planning Specialist",
-        "Electronic Musical Instruments Maintenance Technician",
-        "Teaching & Learning Support Specialist",
-        "Gym Key Holder & Fitness Trainer",
-        "Documentation Specialist III"
-      ],
-      "category": [
-        "Education"
-      ],
-      "deadline": "",
-      "link": "",
-      "contact": "@ethioworks1",
-      "application_method": "Apply by contacting via Telegram",
-      "apply_type": "telegram",
-      "apply_value": "@ethioworks1",
-      "apply_href": "https://t.me/ethioworks1",
-      "source_url": "https://ethioworks.com/addis-ababa-science-and-technology-university-vacancy/",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/a69229c06dabc144f137a70c6ed9330dad6d1b41dc3c8091773ad36aaa2dda34.jpg",
-      "text": "🏷️ Education | Government\n\n🏢 Company: Addis Ababa University\n🏬 About: A public, non‑profit higher education institution in Ethiopia offering a wide range of academic programs and research.\n\n💼 Positions:\n1. Chief Basic Service Officer\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Master’s in Engineering, General Services, Maintenance Works, or related fields\n   - 10 years of experience in Engineering, Construction, or related fields\n\n2. Operations Director III\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Master’s degree with experience in administrative leadership (Director, Team Leader, Head, or Senior Expert)\n   - 10 years of experience in Management, Business Management, Public Administration, Economics, Accounting, HR, or related fields\n\n3. Customer Management & Revenue Follow‑up Specialist\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s in Accounting, Finance, Business Administration, Marketing, or Economics\n   - 6 years of relevant experience\n\n4. Building Administrator\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s in Civil Engineering, Construction Management, Facility Management, or Business Administration\n   - 6 years of relevant experience\n\n5. Revenue Development Specialist\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s in Economics, Business Development, Marketing, or Finance\n   - 6 years of relevant experience\n\n6. Endowment Resource Mobilization Specialist\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s in Economics, Project Management, Management, Business Management, or related fields\n   - 6 years of relevant experience\n\n7. Investment & Financial Planning Specialist\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s or higher in Finance, Investment Management, Economics, or Accounting\n   - 6 years of relevant experience\n\n8. Donor Relations & Endowment Fund Management Specialist\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s in Finance, Business Administration, Communication, or Project Management\n   - 6 years of relevant experience\n\n9. Data, Monitoring & Evaluation, and Operations Specialist\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s in Statistics, Economics, Project Management, MIS, or Development Studies\n   - 6 years of relevant experience\n\n10. Research Information & Data Management Specialist\n    📍 Location: Addis Ababa\n    🎓 Requirements:\n    - Bachelor’s in Research Management, Public Administration, Science & Technology, or related fields\n    - 4 years of experience in proposal writing, research support, grant management, or related work\n\n11. Research Grant & Project Administration Specialist\n    📍 Location: Addis Ababa\n    🎓 Requirements:\n    - Bachelor’s in Research Management, Public Administration, Project Management, Science & Technology, or related fields\n    - 4 years of experience in research grant management or related work\n\n12. Auditor IV\n    📍 Location: Addis Ababa\n    🎓 Requirements:\n    - Bachelor’s in Accounting, Business Management, Management, or related fields\n    - 6 years as Auditor, Finance Officer, Financial Administration Specialist, or related roles\n\n13. Research & Innovation Quality Management Specialist\n    📍 Location: Addis Ababa\n    🎓 Requirements:\n    - Bachelor’s in Engineering, Science, Law, Project Management, or related fields\n    - 6 years in resource generation, consultancy, training, teaching, project management, or related work\n\n14. Alumni & Document Verification Officer\n    📍 Location: Addis Ababa\n    🎓 Requirements:\n    - Bachelor’s in Statistics, Management, Economics, Information Systems, ICT, Business Administration, Information Science, Educational Administration, or related fields\n    - 6 years in data collection, handling, records organization, or related work\n\n15. Information Desk Officer\n    📍 Location: Addis Ababa\n    🎓 Requirements:\n    - Bachelor’s in Statistics, Management, Economics, Information Systems, IT, Business Administration, Information Science, or Educational Administration\n    - 6 years in ICT support or customer help‑desk roles\n\n16. ICT Quality Assurance & Risk Management Specialist\n    📍 Location: Addis Ababa\n    🎓 Requirements:\n    - Bachelor’s in Computer Science, Information Technology, or MIS\n    - 8 years of relevant experience\n\n17. News & Current Affairs Specialist\n    📍 Location: Addis Ababa\n    🎓 Requirements:\n    - Bachelor’s in Language & Literature, Journalism & Communication, Theatre Arts, Political Science & International Relations, or Social Sciences\n    - 8 years in journalism, literature, public relations, social sciences, or similar fields\n\n18. Program & Entertainment Specialist\n    📍 Location: Addis Ababa\n    🎓 Requirements:\n    - Bachelor’s in Language & Literature, Journalism & Communication, Theatre Arts, Political Science & International Relations, or Social Sciences\n    - 6 years in journalism, literature, public relations, social sciences, or similar fields\n\n19. Knowledge Management Expert\n    📍 Location: Addis Ababa\n    🎓 Requirements:\n    - Bachelor’s in Knowledge Management, Communication, Library & Information Science, Public Policy, or related fields\n    - 4 years of relevant experience\n\n20. Dormitory / Hostel Administration Head\n    📍 Location: Addis Ababa\n    🎓 Requirements:\n    - Bachelor’s or Master’s in Educational Leadership, Accounting, Sociology, Public Administration, or related fields\n    - 8 years in administrative or student‑services management\n\n21. Educational Assessment Officer IV\n    📍 Location: Addis Ababa\n    🎓 Requirements:\n    - Master’s in Business Administration, Information Science, IT, MIS, or Computer Science\n    - 4 years of relevant experience\n\n22. Core Facility Specialist\n    📍 Location: Addis Ababa\n    🎓 Requirements:\n    - Bachelor’s in Engineering, Laboratory Science, Information Science, Research Infrastructure Management, or related fields\n    - 4 years of relevant experience\n\n23. Academic & Scientific Writing Specialist\n    📍 Location: Addis Ababa\n    🎓 Requirements:\n    - Bachelor’s in Education, Research Management, Human Resource Development, or related fields\n    - 6 years of relevant experience\n\n24. Academic Program Specialist\n    📍 Location: Addis Ababa\n    🎓 Requirements:\n    - Bachelor’s in Psychology, Pedagogy, Educational Planning & Management (EDPM), or related fields\n    - 6 years in teaching, HR management, customer service, counseling, or related work\n\n25. System Administrator\n    📍 Location: Addis Ababa\n    🎓 Requirements:\n    - Bachelor’s in Computer Science, Information Science/Technology, or MIS\n    - 6 years of relevant experience\n\n26. Quality Improvement, Strategic Planning, Monitoring & Evaluation Specialist\n    📍 Location: Addis Ababa\n    🎓 Requirements:\n    - Master’s in Public Administration, Higher Education Management, Quality Assurance, Social Work, or related fields\n    - 6 years of relevant experience\n\n27. Journal Editor\n    📍 Location: Addis Ababa\n    🎓 Requirements:\n    - Bachelor’s in Language or related fields\n    - 6 years of relevant experience\n\n28. Planning Specialist\n    📍 Location: Addis Ababa\n    🎓 Requirements:\n    - Bachelor’s in Economics, Management, Accounting, Business Management, Statistics, or related fields\n    - 6 years in planning, monitoring, evaluation, or related work\n\n29. Electronic Musical Instruments Maintenance Technician\n    📍 Location: Addis Ababa\n    🎓 Requirements:\n    - Diploma in General Mechanics, Electronics, Electricity, or related fields\n    - 6 years as a musical‑instrument technician or electronic equipment maintenance technician\n\n30. Teaching & Learning Support Specialist\n    📍 Location: Addis Ababa\n    🎓 Requirements:\n    - Bachelor’s in Education\n    - 6 years of relevant experience\n\n31. Gym Key Holder & Fitness Trainer\n    📍 Location: Addis Ababa\n    🎓 Requirements:\n    - Diploma / TVET Level 3 or 4 in Sports Science, Physical Education, or Fitness Training\n    - 2 years in fitness training and gym equipment management\n\n32. Documentation Specialist III\n    📍 Location: Addis Ababa\n    🎓 Requirements:\n    - Diploma in Records Management, Library Science, or Information Management\n    - 4 years in records and information handling\n\n📍 Location: Addis Ababa\n📝 Description: Addis Ababa University is recruiting 32 qualified professionals for diverse academic and administrative positions across its campuses.\n📊 Vacancy Count: 32\n\n📝 Application Method: Apply by contacting via Telegram\n📞 Contact: @ethioworks1",
-      "posted": "2026-12-11T12:44:15.116368Z"
     }
   ]
 }
