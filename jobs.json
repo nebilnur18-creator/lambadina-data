@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-27T14:02:50.082311Z",
+  "updated": "2026-12-27T14:03:31.300970Z",
   "jobs": [
+    {
+      "id": "e277fcf4c9921a249f0c9d1c5fea228c6a139042d3340e56027aefee46409569",
+      "company": "Invision Africa",
+      "about": "A private organization delivering digital skills training and employment support across Africa.",
+      "positions": [
+        "Digital Skills Trainee"
+      ],
+      "category": [
+        "Technology & IT"
+      ],
+      "deadline": "",
+      "link": "",
+      "contact": "@africayz",
+      "application_method": "Apply by contacting via Telegram",
+      "apply_type": "telegram",
+      "apply_value": "@africayz",
+      "apply_href": "https://t.me/africayz",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/e277fcf4c9921a249f0c9d1c5fea228c6a139042d3340e56027aefee46409569.jpg",
+      "text": "🏷️ Technology & IT | Private Sector\n\n🏢 Company: Invision Africa\n🏬 About: A private organization delivering digital skills training and employment support across Africa.\n\n💼 Positions:\n1. Digital Skills Trainee\n   📍 Location: Addis Ababa (Estimated)\n\n📝 Description: A 9‑week training program teaching five modern digital skills, including digital marketing, with no prior experience required. Graduates receive two certificates, a guaranteed job opportunity, and support for a Europe scholarship.\n\n📝 Application Method: Apply by contacting via Telegram\n📞 Contact: @africayz",
+      "posted": "2026-12-27T14:03:28.246610Z"
+    },
     {
       "id": "b19295f620c952c0fa81f77b789b6002da12af9d2b9329f6300f147ac060be7d",
       "company": "Khabte Garment and Textile",
@@ -8180,49 +8202,6 @@
       "image": null,
       "text": "🏷️ Scholarship\n\n🎓 Title: CUPB & CSC Scholarship (Ethiopia)\n🏫 Organizer: China University of Petroleum (Beijing) & China Scholarship Council\n📖 About: Fully funded scholarships for Ethiopian students to pursue Bachelor, Master or PhD studies in China, with visa support.\n🎁 Benefits:\n- Admission notice and visa form provided\n- Application fee waived for CSC Type A applicants\n- International payment service via Ethio Scholarships Consult\n- Full document review and study plan editing support\n- Supervisor outreach assistance\n✅ Eligibility:\n- Ethiopian nationals\n- Bachelor, Master or PhD applicants\n- Meet language proof (IELTS/TOEFL/PTE/MOI)\n- Clear passport, diplomas, transcripts, medical & criminal record\n- Pay 400 CNY fee (unless Type A)\n🌍 Location: China (Beijing) – Online application\n📅 Deadline: May 30, 2027\n\n📝 Application Method: Apply via the official page\n🔗 Link: https://studyinchina.csc.edu.cn/",
       "posted": "2026-12-11T12:11:43.695055Z"
-    },
-    {
-      "id": "10b9250747fdb9d3792465048040fe623ee1fc6161251ea294eb46eea8b50608",
-      "type": "opportunity",
-      "company": "China University of Petroleum‑Beijing (CUPB)",
-      "positions": [
-        "China University of Petroleum‑Beijing Fully Funded Scholarship 2027/2028"
-      ],
-      "title": "China University of Petroleum‑Beijing Fully Funded Scholarship 2027/2028",
-      "organizer": "China University of Petroleum‑Beijing (CUPB)",
-      "about": "Fully funded scholarships for international Bachelor’s, Master’s and PhD students starting Sep 2027 at CUPB, Beijing.",
-      "category": [
-        "Scholarship"
-      ],
-      "benefits": [
-        "100% tuition waiver",
-        "Free on‑campus dormitory",
-        "Comprehensive medical insurance",
-        "Monthly stipend: 2,500 RMB (Bachelors), 3,000 RMB (Masters), 3,500 RMB (PhD)",
-        "CUPB/Beijing Govt scholarship: 1,800‑2,500 RMB/month for 10 months"
-      ],
-      "eligibility": [
-        "Non‑Chinese citizens in good health with clean record",
-        "Age 18‑25 (Bachelors), <35 (Masters), <40 (PhD) (up to 45 for govt tracks)",
-        "Academic average ≥70 % (or GPA ≥3.0/5.0)",
-        "English: IELTS 6.0+ (Bachelors) / IELTS 6.5+ (Masters/PhD) or equivalent",
-        "Bachelor applicants must pass CSCA exam (Math + Physics/Chemistry)"
-      ],
-      "location": "Beijing, China",
-      "funding": "fully funded",
-      "duration": "",
-      "deadline": "",
-      "application_method": "Apply using the link below",
-      "link": "https://admission.cup.edu.cn/en/student/login/do_login?back_url=http%3A%2F%2Fadmission.cup.edu.cn%2Fen%2Fstudent%2Fapply%2Findex",
-      "contact": "",
-      "apply_type": "link",
-      "apply_value": "https://admission.cup.edu.cn/en/student/login/do_login?back_url=http%3A%2F%2Fadmission.cup.edu.cn%2Fen%2Fstudent%2Fapply%2Findex",
-      "apply_href": "https://admission.cup.edu.cn/en/student/login/do_login?back_url=http%3A%2F%2Fadmission.cup.edu.cn%2Fen%2Fstudent%2Fapply%2Findex",
-      "source_url": "https://admission.cup.edu.cn/en/student/apply/index",
-      "telegram_post": "https://t.me/ethioscholarshipopportunity/1117",
-      "image": null,
-      "text": "🏷️ Scholarship\n\n🎓 Title: China University of Petroleum‑Beijing Fully Funded Scholarship 2027/2028\n🏫 Organizer: China University of Petroleum‑Beijing (CUPB)\n📖 About: Fully funded scholarships for international Bachelor’s, Master’s and PhD students starting Sep 2027 at CUPB, Beijing.\n🎁 Benefits:\n- 100% tuition waiver\n- Free on‑campus dormitory\n- Comprehensive medical insurance\n- Monthly stipend: 2,500 RMB (Bachelors), 3,000 RMB (Masters), 3,500 RMB (PhD)\n- CUPB/Beijing Govt scholarship: 1,800‑2,500 RMB/month for 10 months\n✅ Eligibility:\n- Non‑Chinese citizens in good health with clean record\n- Age 18‑25 (Bachelors), <35 (Masters), <40 (PhD) (up to 45 for govt tracks)\n- Academic average ≥70 % (or GPA ≥3.0/5.0)\n- English: IELTS 6.0+ (Bachelors) / IELTS 6.5+ (Masters/PhD) or equivalent\n- Bachelor applicants must pass CSCA exam (Math + Physics/Chemistry)\n🌍 Location: Beijing, China\n💰 Funding: fully funded\n\n📝 Application Method: Apply using the link below\n🔗 Link: https://admission.cup.edu.cn/en/student/login/do_login?back_url=http%3A%2F%2Fadmission.cup.edu.cn%2Fen%2Fstudent%2Fapply%2Findex",
-      "posted": "2026-12-11T12:10:55.388087Z"
     }
   ]
 }
