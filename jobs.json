@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-27T13:21:10.136442Z",
+  "updated": "2026-12-27T13:22:39.709529Z",
   "jobs": [
+    {
+      "id": "9858b73ea5480106a0c06fedca7a303e2097faa7cdfb84075b0c81f390478686",
+      "company": "Tewos Technologies",
+      "about": "A technology company providing software solutions and IT services in Ethiopia.",
+      "positions": [
+        "Sales Executive"
+      ],
+      "category": [
+        "Construction & Engineering",
+        "Technology & IT"
+      ],
+      "deadline": "Jan 25, 2027",
+      "link": "https://docs.google.com/forms/d/e/1FAIpQLScA5A3RpbfStxvwsUx11fCslHB0G2oD5-WBN35zabOhi7ZueQ/viewform?usp=publish-editor",
+      "contact": "",
+      "application_method": "Apply by filling out the Google Form",
+      "apply_type": "form",
+      "apply_value": "https://docs.google.com/forms/d/e/1FAIpQLScA5A3RpbfStxvwsUx11fCslHB0G2oD5-WBN35zabOhi7ZueQ/viewform?usp=publish-editor",
+      "apply_href": "https://docs.google.com/forms/d/e/1FAIpQLScA5A3RpbfStxvwsUx11fCslHB0G2oD5-WBN35zabOhi7ZueQ/viewform?usp=publish-editor",
+      "source_url": "",
+      "image": null,
+      "text": "🏷️ Technology & IT | Private Sector\n\n🏢 Company: Tewos Technologies\n🏬 About: A technology company providing software solutions and IT services in Ethiopia.\n\n💼 Positions:\n1. Sales Executive\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree in Marketing, Business Administration, Management, IT, or a related field\n   - Minimum of 2 years of relevant sales experience\n   - Strong communication, negotiation, and presentation skills\n   - Knowledge of ERP or technology products is an advantage\n   - Target‑driven, proactive, and customer‑oriented\n\n📊 Vacancy Count: 1\n📅 Deadline: Jan 25, 2027\n\n📝 Application Method: Apply by filling out the Google Form\n🔗 Link: https://docs.google.com/forms/d/e/1FAIpQLScA5A3RpbfStxvwsUx11fCslHB0G2oD5-WBN35zabOhi7ZueQ/viewform?usp=publish-editor",
+      "posted": "2026-12-27T13:22:34.977540Z"
+    },
     {
       "id": "d94ced6a9a415285380f995c282abdab6e9e359b816d1fd1a2bfe47d4ef0db45",
       "company": "Ethiopian Engineering Corporation",
@@ -7905,28 +7928,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/3802f36df7857bcfa9e359724b8830ae70b4aeeebe18fa93296b33af7be14d38.jpg",
       "text": "🏷️ Construction & Engineering | Technology & IT\n\n🏢 Company: STRUT Engineering PLC\n🏬 About: STRUT Engineering PLC is a private engineering firm providing structural design services in Ethiopia.\n\n💼 Positions:\n1. Structural Design Engineer\n   📍 Location: Addis Ababa (Estimated)\n   🎓 Requirements:\n   - Degree in Structural Engineering (preferably from Addis Ababa University, awarded within the last three years)\n   - Minimum 2 years of overall experience, including at least 2 years in structural engineering design\n   - Graduate Engineer professional license (minimum)\n   - Good communication skills\n   - Proficiency with various architectural and engineering software\n2. Accountant\n   📍 Location: Addis Ababa (Estimated)\n   🎓 Requirements:\n   - Degree in Accounting and Finance\n   - 0-1 years or more experience as a junior accountant\n   - Strong knowledge of accounting principles and practices\n   - Proficiency in accounting software (e.g., Microsoft Office Suite, Peachtree ERP, Excel)\n   - Effective time management skills\n   - Excellent communication and interpersonal abilities\n   - Attention to detail, accuracy, and strong problem‑solving skills\n\n📅 Deadline: Dec 27, 2026\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_589129",
       "posted": "2026-12-10T13:32:07.404695Z"
-    },
-    {
-      "id": "1081c2d875040222166b87841f9dedc99881d362c9d8a80320069559832e7de9",
-      "company": "Awash Wine Share Company",
-      "about": "Awash Wine Share Company operates in Ethiopia’s beverage sector, focusing on wine production and distribution.",
-      "positions": [
-        "Intern – Civil Engineer"
-      ],
-      "category": [
-        "Construction & Engineering"
-      ],
-      "deadline": "December 31st, 2026",
-      "link": "",
-      "contact": "@elelanajob",
-      "application_method": "Apply by contacting via Telegram",
-      "apply_type": "telegram",
-      "apply_value": "@elelanajob",
-      "apply_href": "https://t.me/elelanajob",
-      "source_url": "https://elelanajobs.com/2026/12/08/awash-wine-share-company/",
-      "image": null,
-      "text": "🏷️ Construction & Engineering\n\n🏢 Company: Awash Wine Share Company  \n🏬 About: Awash Wine Share Company operates in Ethiopia’s beverage sector, focusing on wine production and distribution.  \n\n💼 Positions:  \n1. Intern – Civil Engineer  \n   📍 Location: Addis Ababa (Estimated)  \n   🎓 Requirements:  \n   - Bachelor’s degree in Civil Engineering  \n   - 0‑2 years of relevant experience  \n   - Knowledge of AutoCAD  \n   - Ability to prepare Bills of Quantities (BOQ) and conduct quantity take‑offs  \n   - Experience in construction supervision and site inspections  \n   - Familiarity with cost estimation, budgeting, and project supervision  \n   - Proficiency in Microsoft Office  \n   - Strong adaptability and teamwork skills  \n\n💼 Employment Type: Internship  \n📅 Deadline: December 31st, 2026\n\n📝 Application Method: Apply by contacting via Telegram\n📞 Contact: @elelanajob",
-      "posted": "2026-12-10T13:31:13.786018Z"
     }
   ]
 }
