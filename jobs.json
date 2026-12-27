@@ -1,6 +1,50 @@
 {
-  "updated": "2026-12-27T13:39:53.583919Z",
+  "updated": "2026-12-27T13:44:49.249384Z",
   "jobs": [
+    {
+      "id": "a81c68b537575aee33e0ca34a19269a21da6492492cd2e254076a410daa04375",
+      "type": "opportunity",
+      "company": "Oxford Essay Prize / Oxford Center for Advanced Research",
+      "positions": [
+        "Global Oxford Essay Prize 2027"
+      ],
+      "title": "Global Oxford Essay Prize 2027",
+      "organizer": "Oxford Essay Prize / Oxford Center for Advanced Research",
+      "about": "International online essay competition for 14‑18‑year‑olds to tackle big ideas and win cash prizes and scholarships.",
+      "category": [
+        "Scholarship",
+        "Competition & Award"
+      ],
+      "benefits": [
+        "Share of over £9,000 in cash prizes",
+        "Scholarships to Oxford Center for Advanced Research programme",
+        "£100 bonus for early registration before Nov 15, 2026",
+        "International recognition for your essay",
+        "Boost research, critical thinking and argumentative writing skills"
+      ],
+      "eligibility": [
+        "Age 14–18",
+        "Open to students from any country",
+        "Interest in research, essay writing, interdisciplinary thinking",
+        "Must submit an original essay online",
+        "No submission fee (free entry)"
+      ],
+      "location": "Online",
+      "funding": "Free",
+      "duration": "",
+      "deadline": "Jan 31, 2027",
+      "application_method": "Send your application via email",
+      "link": "",
+      "contact": "notifications@apply.globalessayprize.uk",
+      "apply_type": "email",
+      "apply_value": "notifications@apply.globalessayprize.uk",
+      "apply_href": "mailto:notifications@apply.globalessayprize.uk",
+      "source_url": "https://apply.globalessayprize.uk/registration",
+      "telegram_post": "https://t.me/opportunity_alerts/3254",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/a81c68b537575aee33e0ca34a19269a21da6492492cd2e254076a410daa04375.jpg",
+      "text": "🏷️ Competition & Award\n\n🎓 Title: Global Oxford Essay Prize 2027\n🏫 Organizer: Oxford Essay Prize / Oxford Center for Advanced Research\n📖 About: International online essay competition for 14‑18‑year‑olds to tackle big ideas and win cash prizes and scholarships.\n🎁 Benefits:\n- Share of over £9,000 in cash prizes\n- Scholarships to Oxford Center for Advanced Research programme\n- £100 bonus for early registration before Nov 15, 2026\n- International recognition for your essay\n- Boost research, critical thinking and argumentative writing skills\n✅ Eligibility:\n- Age 14–18\n- Open to students from any country\n- Interest in research, essay writing, interdisciplinary thinking\n- Must submit an original essay online\n- No submission fee (free entry)\n🌍 Location: Online\n💰 Funding: Free\n📅 Deadline: Jan 31, 2027\n\n📝 Application Method: Send your application via email\n📞 Contact: notifications@apply.globalessayprize.uk",
+      "posted": "2026-12-27T13:44:46.487245Z"
+    },
     {
       "id": "bc0e9f45c244a42be1936c1c7f0f8fa1fa2484fbcf511419b55e7a2f6fe4f524",
       "company": "Familyer Trading PLC",
@@ -7914,28 +7958,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/de4b18f17890c271a6c51cb3555d98de5496268205b5e1ce79ea5c21b82ee388.jpg",
       "text": "🏷️ NGO / International\n\n🏢 Company: Addis Integrated Development Organization\n🏬 About: A development organization in Ethiopia that implements integrated community development projects.\n\n💼 Positions:\n1. Accountant\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Diploma/Level 4 with COC certificate or higher\n   - Minimum 3 years related experience\n   - Computer literate with experience in Peachtree accounting\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 16, 2026\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_589245",
       "posted": "2026-12-10T14:29:52.178729Z"
-    },
-    {
-      "id": "a282d4cc22a052e8ad1ab58ec0667e7d5f32f202f43f993f5b71d4bde648035e",
-      "company": "Kadisco Paint and Adhesive Industry S.C.",
-      "about": "Kadisco Paint and Adhesive Industry S.C. is a manufacturing company producing paints, coatings, and adhesive products in Ethiopia.",
-      "positions": [
-        "Senior Executive – Marketing"
-      ],
-      "category": [
-        "Construction & Engineering"
-      ],
-      "deadline": "Jan 09, 2027",
-      "link": "https://field.MBA",
-      "contact": "",
-      "application_method": "Apply via source job page",
-      "apply_type": "link",
-      "apply_value": "https://field.MBA",
-      "apply_href": "https://field.MBA",
-      "source_url": "https://field.MBA",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/a282d4cc22a052e8ad1ab58ec0667e7d5f32f202f43f993f5b71d4bde648035e.jpg",
-      "text": "🏷️ Executive | Private Sector\n\n🏢 Company: Kadisco Paint and Adhesive Industry S.C.\n🏬 About: Kadisco Paint and Adhesive Industry S.C. is a manufacturing company producing paints, coatings, and adhesive products in Ethiopia.\n\n💼 Positions:\n1. Senior Executive – Marketing\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree in marketing management, Business Administration, Communications, or a related field; MBA or master’s degree is an advantage.\n   - 5-7 years of progressive marketing experience, with at least 3 years in painting, coating, construction materials, FMCG, chemicals, or manufacturing industries.\n   - Experience in dealer network marketing and project marketing.\n   - Advanced proficiency in Microsoft Excel (data analysis, reporting, dashboards, Pivot Tables, VLOOKUP/XLOOKUP, Power Query).\n\n📊 Vacancy Count: 1\n📅 Deadline: Jan 09, 2027\n📝 Application Method: Apply via source job page\n🔗 Link: https://field.MBA",
-      "posted": "2026-12-10T14:29:24.052373Z"
     }
   ]
 }
