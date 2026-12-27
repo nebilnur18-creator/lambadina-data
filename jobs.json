@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-26T13:47:39.367267Z",
+  "updated": "2026-12-27T13:20:50.361560Z",
   "jobs": [
+    {
+      "id": "e37a691b92bc2c4361c9417bc5b6ec792f331e8288c097ee91140c50ea387709",
+      "company": "CESVI",
+      "about": "CESVI is an international non‑governmental organization that implements humanitarian and development projects, including livestock and natural resource programs.",
+      "positions": [
+        "Livestock Officer"
+      ],
+      "category": [
+        "Government",
+        "Education"
+      ],
+      "deadline": "Dec 31, 2026",
+      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_590823",
+      "contact": "",
+      "application_method": "Open the vacancy on the job site",
+      "apply_type": "bot_link",
+      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_590823",
+      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_590823",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/e37a691b92bc2c4361c9417bc5b6ec792f331e8288c097ee91140c50ea387709.jpg",
+      "text": "🏷️ NGO / International\n\n🏢 Company: CESVI\n🏬 About: CESVI is an international non‑governmental organization that implements humanitarian and development projects, including livestock and natural resource programs.\n\n💼 Positions:\n1. Livestock Officer\n   📍 Location: Gode\n   🎓 Requirements:\n   - University degree in veterinary medicine, animal science, livestock production, rangeland management or a related field.\n   - At least five years of relevant field experience in livestock health, pastoral livelihoods or livestock development, including demonstrated experience in animal health interventions and collaboration with government veterinary services and pastoral communities in the Gode area.\n   - Knowledge of animal health systems, disease prevention, drought response and participatory rangeland management; ability to supervise staff, deliver practical training and prepare field reports.\n   - Working knowledge of English and Somali; willingness to be based in Gode and travel to remote project sites.\n\n📊 Vacancy Count: 1\n💼 Employment Type: Junior Level (1-3 years)\n📅 Deadline: Dec 31, 2026\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_590823",
+      "posted": "2026-12-27T13:20:46.258659Z"
+    },
     {
       "id": "8e0b77f184e32adefd662da1b60bdf2153298337cfe85c3166ccbaa2cdf3dc26",
       "company": "Gebeta Savings and Credit Cooperative Society",
@@ -7905,28 +7928,6 @@
       "image": null,
       "text": "🏷️ Private Sector\n\n🏢 Company: ELFORA AGRO INDUSTRY PLC  \n🏬 About: ELFORA Agro Industry PLC is a private agro‑industry company operating integrated farms in Ethiopia, focusing on agricultural production and related services.  \n\n💼 Positions:  \n1. Jr. Accountant  \n   📍 Location: Shallo Integrated Farm (Adjacent to Tikur Wuha Town) (Estimated)  \n   🎓 Requirements:  \n   - Education: First degree in Accounting & Finance or Accounting from a recognized university/college  \n   - No prior work experience required  \n   - Skills: Decision‑making skills; Excellent communication and interpersonal skills  \n\n2. Procurement Officer  \n   🎓 Requirements:  \n   - Education: First degree in Logistics & Supplies Management, Procurement & Supply Chain Management, Supplies Management, Procurement Management, Business Administration, Business Management, Accounting, Accounting and Finance, Marketing Management, Plant Science, Animal Science, Agronomy, or other relevant field from a recognized university/college  \n   - 2 years related work experience  \n   - Skills: Decision‑making skills; Excellent communication and interpersonal skills  \n\n3. Archivist I  \n   📍 Location: Nettle Integrated Farm (Around Meki Town) (Estimated)  \n   🎓 Requirements:  \n   - Education: Either a TVET Level III (10+2) certificate or TVET Level II (10+1) certificate in Records and Archives, Library Science, Library & Information Science, or Secretary from a recognized college/TVET  \n   - 2 years related work experience (or 4 years related work experience)  \n   - Skills: Decision‑making skills; Excellent communication and interpersonal skills  \n\n📅 Deadline: December 18th, 2026\n\n📝 Application Method: Apply by contacting via Telegram\n📞 Contact: @elelanajob",
       "posted": "2026-12-10T13:30:39.482587Z"
-    },
-    {
-      "id": "96a54e5122ea459e7235c826cdaaf7022a8744cfc2fa4c57a0aa651b83a10989",
-      "company": "Repi Soap & Detergent PLC",
-      "about": "A manufacturing company producing soaps and detergents for the Ethiopian market.",
-      "positions": [
-        "Area Sales Manager – South Market"
-      ],
-      "category": [
-        "Executive"
-      ],
-      "deadline": "January 8th, 2027",
-      "link": "",
-      "contact": "risc-repi-hr@et.wilmar-intl.com",
-      "application_method": "Send your CV/application via email",
-      "apply_type": "email",
-      "apply_value": "risc-repi-hr@et.wilmar-intl.com",
-      "apply_href": "mailto:risc-repi-hr@et.wilmar-intl.com",
-      "source_url": "https://elelanajobs.com/2026/12/08/repi-soap-detergent-plc/",
-      "image": null,
-      "text": "🏷️ Executive\n\n🏢 Company: Repi Soap & Detergent PLC  \n🏬 About: A manufacturing company producing soaps and detergents for the Ethiopian market.  \n\n💼 Positions:  \n1. Area Sales Manager – South Market  \n   📍 Location: Hawassa (Estimated)  \n   🎓 Requirements:  \n   - BA Degree in Sales & Marketing Management  \n   - Minimum 5 years experience as Sales Representative or 2 years as Area Sales Manager in the FMCG industry  \n   - Strong communication & negotiation skills  \n   - Attention to detail, organizational ability, result‑driven mindset, and analytical skills  \n\n📅 Deadline: January 8th, 2027\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: risc-repi-hr@et.wilmar-intl.com",
-      "posted": "2026-12-10T13:30:03.057453Z"
     }
   ]
 }
