@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-27T14:04:20.973129Z",
+  "updated": "2026-12-27T14:04:32.788350Z",
   "jobs": [
+    {
+      "id": "2c74f505a7602c007b68add5d54e270cfb3b569a6a3d1f2d6210377d0974a914",
+      "company": "AB-Z Copy & Stationery",
+      "about": "A private company operating in the copy and stationery retail sector in Ethiopia.",
+      "positions": [
+        "Internet/Copy Shop Employee"
+      ],
+      "category": [
+        "Private Sector"
+      ],
+      "deadline": "",
+      "link": "",
+      "contact": "@abzwon",
+      "application_method": "Apply by contacting via Telegram",
+      "apply_type": "telegram",
+      "apply_value": "@abzwon",
+      "apply_href": "https://t.me/abzwon",
+      "source_url": "",
+      "image": null,
+      "text": "🏷️ Private Sector\n\n🏢 Company: AB-Z Copy & Stationery\n🏬 About: A private company operating in the copy and stationery retail sector in Ethiopia.\n\n💼 Positions:\n1. Internet/Copy Shop Employee\n   📍 Location: Addis Ababa (Megenagna)\n   🎓 Requirements:\n   - Diploma or Degree in any field\n   - Scheduling passport appointments\n   - Renewing commercial licenses\n   - Online correspondence\n   - General copy shop duties\n   - Minimum 1 year of relevant experience\n   - Female candidates preferred\n\n💰 Salary: Negotiable\n\n📝 Application Method: Apply by contacting via Telegram\n📞 Contact: @abzwon",
+      "posted": "2026-12-27T14:04:29.061287Z"
+    },
     {
       "id": "b7a8b85ccf736b48d30be612f334ff43b8131a1280ec9edee723a94203cf7a58",
       "company": "U.S. Mission in Ethiopia",
@@ -8121,47 +8143,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/20fb273c1861b8cb2744f166bb50e56b4f097c05eb4d66c4d3b933d00546aa85.jpg",
       "text": "🏷️ Scholarship\n\n🎓 Title: DSU Lombardy Scholarship – University of Insubria  \n🏫 Organizer: Università degli Studi dell’Insubria  \n📖 About: English‑taught MSc and selected BSc programs in Lombardy, Italy, 2027/28 intake.  \n🎁 Benefits:  \n- 100% tuition waiver  \n- ~€7,650 yearly living stipend  \n- Meals and housing covered  \n- Modern campuses near Lake Como & Milan  \n- High‑tech labs and research facilities  \n✅ Eligibility:  \n- High school diploma or Bachelor’s degree  \n- Minimum ~70% GPA  \n- MOI or English proficiency accepted  \n- No application fee  \n- Apply through the university portal  \n🌍 Location: Varese & Como, Italy  \n💰 Funding: fully funded\n\n📝 Application Method: Apply via the official page\n🔗 Link: https://www.uninsubria.eu",
       "posted": "2026-12-11T12:13:20.063178Z"
-    },
-    {
-      "id": "ff06630e292572bf9d54d1aed931d8cd6d6129317c65aca401cf85a09232e63e",
-      "type": "opportunity",
-      "company": "University of Udine",
-      "positions": [
-        "University of Udine 2027/28 English‑taught Degrees"
-      ],
-      "title": "University of Udine 2027/28 English‑taught Degrees",
-      "organizer": "University of Udine",
-      "about": "English‑taught BSc & MSc programs open for 2027/28 intake in Udine, Italy.",
-      "category": [
-        "Scholarship"
-      ],
-      "benefits": [
-        "100% tuition waiver (ARDiS Regional Scholarship)",
-        "Annual living stipend",
-        "Housing and meals included",
-        "Low cost of living in student‑friendly city"
-      ],
-      "eligibility": [
-        "Completed Grade 12 (ESSLCE) or Bachelor’s degree",
-        "Minimum 75 % GPA",
-        "No IELTS required; online English interview accepted",
-        "€20 application fee"
-      ],
-      "location": "Udine, Italy",
-      "funding": "fully funded",
-      "duration": "",
-      "deadline": "Jan 15, 2027",
-      "application_method": "Apply by contacting via Telegram",
-      "link": "",
-      "contact": "@orientauniud",
-      "apply_type": "telegram",
-      "apply_value": "@orientauniud",
-      "apply_href": "https://t.me/orientauniud",
-      "source_url": "https://www.uniud.it/en/uniud-international/International_Students/prevalutazione",
-      "telegram_post": "https://t.me/ethioscholarshipopportunity/1124",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/ff06630e292572bf9d54d1aed931d8cd6d6129317c65aca401cf85a09232e63e.jpg",
-      "text": "🏷️ Scholarship\n\n🎓 Title: University of Udine 2027/28 English‑taught Degrees  \n🏫 Organizer: University of Udine  \n📖 About: English‑taught BSc & MSc programs open for 2027/28 intake in Udine, Italy.  \n🎁 Benefits:  \n- 100% tuition waiver (ARDiS Regional Scholarship)  \n- Annual living stipend  \n- Housing and meals included  \n- Low cost of living in student‑friendly city  \n✅ Eligibility:  \n- Completed Grade 12 (ESSLCE) or Bachelor’s degree  \n- Minimum 75 % GPA  \n- No IELTS required; online English interview accepted  \n- €20 application fee  \n🌍 Location: Udine, Italy  \n💰 Funding: fully funded  \n📅 Deadline: Jan 15, 2027\n\n📝 Application Method: Apply by contacting via Telegram\n📞 Contact: @orientauniud",
-      "posted": "2026-12-11T12:12:58.240355Z"
     }
   ]
 }
