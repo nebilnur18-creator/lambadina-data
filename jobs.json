@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-27T13:37:41.155177Z",
+  "updated": "2026-12-27T13:38:06.958300Z",
   "jobs": [
+    {
+      "id": "e5f8e3e6b430192c2c1af7c698b216da07f0af3b07d7b98722d4b03c46f44a4b",
+      "company": "Alvima Foods Complex Plc.",
+      "about": "Alvima Foods Complex Plc. is a food manufacturing company that operates a flour processing and pasta production plant in Adama, Ethiopia.",
+      "positions": [
+        "Van Sales"
+      ],
+      "category": [
+        "Private Sector"
+      ],
+      "deadline": "December 31, 2026",
+      "link": "",
+      "contact": "info@alvimafoods.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "info@alvimafoods.com",
+      "apply_href": "mailto:info@alvimafoods.com",
+      "source_url": "https://ethiojobshub.com/alvima-foods-complex-vacancy-3/",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/e5f8e3e6b430192c2c1af7c698b216da07f0af3b07d7b98722d4b03c46f44a4b.jpg",
+      "text": "🏷️ Private Sector | Fresh Graduate\n\n🏢 Company: Alvima Foods Complex Plc.\n🏬 About: Alvima Foods Complex Plc. is a food manufacturing company that operates a flour processing and pasta production plant in Adama, Ethiopia.\n\n💼 Positions:\n1. Van Sales\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Diploma or BA Degree in Marketing and Sales, Marketing Management, Accounting, or a related field\n   - Minimum 1 year of work experience; experience in food distribution or water bottling industry preferred\n\n📍 Location: Addis Ababa\n💰 Salary: Negotiable\n📝 Description: Responsible for selling Alvima Foods products using a company van, targeting customers in Addis Ababa and surrounding areas.\n📊 Vacancy Count: 3\n💼 Employment Type: Permanent after probation period\n📅 Deadline: December 31, 2026\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: info@alvimafoods.com",
+      "posted": "2026-12-27T13:37:52.593277Z"
+    },
     {
       "id": "e97e55c9982e1fdc61e8c87d3b5689045643edf9bd627746ed5b10ebf91efbd9",
       "company": "Fairway School",
@@ -7916,28 +7938,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/c15f7b06e1b9330c30522055767a74eeaedc21142d9022205b698feee9a183c1.jpg",
       "text": "🏷️ Fresh Graduate | Healthcare\n\n🏢 Company: Alpha Cardiac Specialty Clinic P.L.C.  \n🏬 About: A private cardiac specialty clinic providing diagnostic and treatment services in Ethiopia.  \n\n💼 Positions:  \n1. Receptionist and Cashier  \n   📍 Location: Addis Ababa (Estimated)  \n   🎓 Requirements:  \n   - Diploma or BA degree in Accounting, Marketing Management, or related fields.  \n   - 0-5 years of relevant experience with proven ability.  \n\n2. Accountant  \n   📍 Location: Addis Ababa (Estimated)  \n   🎓 Requirements:  \n   - BA degree in Accounting or Finance.  \n   - Minimum 3 years of relevant experience with proven ability.  \n\n📅 Deadline: Dec 10, 2026  \n\n📝 Application Method: Open the vacancy on the job site  \n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_588523",
       "posted": "2026-12-10T14:24:46.418241Z"
-    },
-    {
-      "id": "dd19bf060c20eb01101a70f517570c5b5067150614ebf1db0b8b4babee9a007b",
-      "company": "Alpha Cardiac Specialty Clinic P.L.C.",
-      "about": "A private cardiac specialty clinic providing diagnostic and treatment services in Ethiopia.",
-      "positions": [
-        "Senior Laboratory Technologist"
-      ],
-      "category": [
-        "Healthcare"
-      ],
-      "deadline": "Jan 09, 2027",
-      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_589238",
-      "contact": "",
-      "application_method": "Open the vacancy on the job site",
-      "apply_type": "bot_link",
-      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_589238",
-      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_589238",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/dd19bf060c20eb01101a70f517570c5b5067150614ebf1db0b8b4babee9a007b.jpg",
-      "text": "🏷️ Healthcare\n\n🏢 Company: Alpha Cardiac Specialty Clinic P.L.C.\n🏬 About: A private cardiac specialty clinic providing diagnostic and treatment services in Ethiopia.\n\n💼 Positions:\n1. Senior Laboratory Technologist\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - BSc degree in Laboratory Technology\n   - Minimum 5 years of relevant experience with proven ability\n\n📊 Vacancy Count: 1\n📅 Deadline: Jan 09, 2027\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_589238",
-      "posted": "2026-12-10T14:23:42.583990Z"
     }
   ]
 }
