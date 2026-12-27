@@ -1,6 +1,50 @@
 {
-  "updated": "2026-12-27T13:44:49.249384Z",
+  "updated": "2026-12-27T13:45:38.707608Z",
   "jobs": [
+    {
+      "id": "fe8b0b762cc69afd0ce129a24e166a9d6d424bf8e2b6128d362e28f01261fc22",
+      "type": "opportunity",
+      "company": "University of Oxford",
+      "positions": [
+        "Weidenfeld‑Hoffmann Scholarship & Leadership Programme"
+      ],
+      "title": "Weidenfeld‑Hoffmann Scholarship & Leadership Programme",
+      "organizer": "University of Oxford",
+      "about": "Fully funded scholarships for graduate students from developing and emerging economies, combined with a leadership development programme.",
+      "category": [
+        "Scholarship",
+        "Grant & Funding"
+      ],
+      "benefits": [
+        "100% tuition fees covered",
+        "Living‑cost grant of at least £21,805 per year",
+        "Comprehensive leadership development programme",
+        "Long‑term mentoring and networking opportunities",
+        "Workshops to build communication, business and leadership skills"
+      ],
+      "eligibility": [
+        "Resident of an eligible developing or emerging country (e.g., Ethiopia)",
+        "Applying for a full‑time graduate course listed as eligible",
+        "Strong academic potential and commitment to public service",
+        "Intend to return to home country after completing the course",
+        "Meet Oxford admission requirements and submit scholarship statement"
+      ],
+      "location": "Oxford, United Kingdom",
+      "funding": "fully funded",
+      "duration": "Varies by course",
+      "deadline": "Jan 06, 2027",
+      "application_method": "Apply via the official page",
+      "link": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/weidenfeld-hoffmann-scholarships-and-leadership-programme",
+      "contact": "",
+      "apply_type": "link",
+      "apply_value": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/weidenfeld-hoffmann-scholarships-and-leadership-programme",
+      "apply_href": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/weidenfeld-hoffmann-scholarships-and-leadership-programme",
+      "source_url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/weidenfeld-hoffmann-scholarships-and-leadership-programme",
+      "telegram_post": "https://t.me/opportunity_alerts/3255",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/fe8b0b762cc69afd0ce129a24e166a9d6d424bf8e2b6128d362e28f01261fc22.jpg",
+      "text": "🏷️ Scholarship\n\n🎓 Title: Weidenfeld‑Hoffmann Scholarship & Leadership Programme\n🏫 Organizer: University of Oxford\n📖 About: Fully funded scholarships for graduate students from developing and emerging economies, combined with a leadership development programme.\n🎁 Benefits:\n- 100% tuition fees covered\n- Living‑cost grant of at least £21,805 per year\n- Comprehensive leadership development programme\n- Long‑term mentoring and networking opportunities\n- Workshops to build communication, business and leadership skills\n✅ Eligibility:\n- Resident of an eligible developing or emerging country (e.g., Ethiopia)\n- Applying for a full‑time graduate course listed as eligible\n- Strong academic potential and commitment to public service\n- Intend to return to home country after completing the course\n- Meet Oxford admission requirements and submit scholarship statement\n🌍 Location: Oxford, United Kingdom\n💰 Funding: fully funded\n⏳ Duration: Varies by course\n📅 Deadline: Jan 06, 2027\n\n📝 Application Method: Apply via the official page\n🔗 Link: https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/weidenfeld-hoffmann-scholarships-and-leadership-programme",
+      "posted": "2026-12-27T13:45:29.022014Z"
+    },
     {
       "id": "a81c68b537575aee33e0ca34a19269a21da6492492cd2e254076a410daa04375",
       "type": "opportunity",
@@ -7936,28 +7980,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/9493f7a889fd2627b5756e939002484af3cfc6f7fd15786b14775cc391976356.jpg",
       "text": "🏷️ Fresh Graduate | Logistics & Supply Chain\n\n🏢 Company: PAVE LOGISTICS AND TRADING PLC\n🏬 About: A private company operating in the logistics and trading sector in Ethiopia.\n\n💼 Positions:\n1. Administrative Assistant and Receptionist\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Diploma or Bachelor's Degree in Management, Business Administration, Logistics and Supply Chain Management, Accounting, or related fields.\n   - Minimum 1–2 years of relevant work experience.\n\n📍 Location: Addis Ababa\n📊 Vacancy Count: 1\n💼 Employment Type: Entry Level\n📅 Deadline: Dec 12, 2026\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_589171",
       "posted": "2026-12-10T14:30:49.210963Z"
-    },
-    {
-      "id": "de4b18f17890c271a6c51cb3555d98de5496268205b5e1ce79ea5c21b82ee388",
-      "company": "Addis Integrated Development Organization",
-      "about": "A development organization in Ethiopia that implements integrated community development projects.",
-      "positions": [
-        "Accountant"
-      ],
-      "category": [
-        "Private Sector"
-      ],
-      "deadline": "Dec 16, 2026",
-      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_589245",
-      "contact": "",
-      "application_method": "Open the vacancy on the job site",
-      "apply_type": "bot_link",
-      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_589245",
-      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_589245",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/de4b18f17890c271a6c51cb3555d98de5496268205b5e1ce79ea5c21b82ee388.jpg",
-      "text": "🏷️ NGO / International\n\n🏢 Company: Addis Integrated Development Organization\n🏬 About: A development organization in Ethiopia that implements integrated community development projects.\n\n💼 Positions:\n1. Accountant\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Diploma/Level 4 with COC certificate or higher\n   - Minimum 3 years related experience\n   - Computer literate with experience in Peachtree accounting\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 16, 2026\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_589245",
-      "posted": "2026-12-10T14:29:52.178729Z"
     }
   ]
 }
