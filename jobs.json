@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-27T14:03:31.300970Z",
+  "updated": "2026-12-27T14:03:52.582525Z",
   "jobs": [
+    {
+      "id": "462f33dc17b6d8a41d63b482b7207f4651806ee787f7a05cea10004a4fa42ffd",
+      "company": "Ayzon",
+      "about": "Ayzon is a technology platform that connects Ethiopian professionals with diaspora clients for online video coaching and mentorship.",
+      "positions": [
+        "Guidance Professional (Psychology, Counseling, Family & Marriage Guidance, Life Mentorship)"
+      ],
+      "category": [
+        "Healthcare",
+        "Logistics & Supply Chain"
+      ],
+      "deadline": "",
+      "link": "",
+      "contact": "support@ayzoncare.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "support@ayzoncare.com",
+      "apply_href": "mailto:support@ayzoncare.com",
+      "source_url": "https://prov.ayzoncare.com",
+      "image": null,
+      "text": "🏷️ Private Sector\n\n🏢 Company: Ayzon\n🏬 About: Ayzon is a technology platform that connects Ethiopian professionals with diaspora clients for online video coaching and mentorship.\n\n💼 Positions:\n1. Guidance Professional (Psychology, Counseling, Family & Marriage Guidance, Life Mentorship)\n   🎓 Requirements:\n   - Minimum 3 years experience in psychology, counseling, or a related field\n   - Relevant degree and supporting documents\n   - Warm listening skills and cultural fluency\n   - Ability to communicate in Amharic, Tigrinya, Afaan Oromo, or English\n   - Quiet space and stable internet connection for video sessions\n\n💼 Employment Type: Part-time, Remote\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: support@ayzoncare.com",
+      "posted": "2026-12-27T14:03:48.377741Z"
+    },
     {
       "id": "e277fcf4c9921a249f0c9d1c5fea228c6a139042d3340e56027aefee46409569",
       "company": "Invision Africa",
@@ -8159,49 +8182,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/f257f94b83c36581798c24ad26956900da94b76567e18c7b58ab7d1de56fa7b4.jpg",
       "text": "🏷️ Scholarship\n\n🎓 Title: University of Padua 2027/28 English‑taught Degrees\n🏫 Organizer: University of Padua\n📖 About: English‑taught Bachelor’s & Master’s programmes for Fall 2027 with generous scholarships.\n🎁 Benefits:\n- 100% tuition waiver + €7k+ stipend + housing/meals (Veneto DSU)\n- €8,000/year stipend + tuition waiver (Padua Excellence)\n- €0 tuition deposit before visa interview\n- Study in historic Padua, Italy\n- Apply to up to 2 programmes\n✅ Eligibility:\n- Ethiopian citizens with high‑school diploma (ESSLCE) for Bachelors\n- Bachelor’s (or provisional) degree, graduate by 31 Jul 2027 for Masters\n- English B2 level (MOI, IELTS, TOEFL or PTE)\n- Passport, CV, motivation letter and transcripts required\n- Maximum two programmes per applicant\n🌍 Location: Padua, Italy\n💰 Funding: tuition waiver + stipend + housing\n📅 Deadline: Mar 01, 2027\n\n📝 Application Method: Apply using the link below\n🔗 Link: https://apply.unipd.it/a11y/report",
       "posted": "2026-12-11T12:12:36.780270Z"
-    },
-    {
-      "id": "dc212be4097c2caca37f7e41b6780f5ff3dfbca94cbdb79035c3966e5421b949",
-      "type": "opportunity",
-      "company": "China University of Petroleum (Beijing) & China Scholarship Council",
-      "positions": [
-        "CUPB & CSC Scholarship (Ethiopia)"
-      ],
-      "title": "CUPB & CSC Scholarship (Ethiopia)",
-      "organizer": "China University of Petroleum (Beijing) & China Scholarship Council",
-      "about": "Fully funded scholarships for Ethiopian students to pursue Bachelor, Master or PhD studies in China, with visa support.",
-      "category": [
-        "Scholarship"
-      ],
-      "benefits": [
-        "Admission notice and visa form provided",
-        "Application fee waived for CSC Type A applicants",
-        "International payment service via Ethio Scholarships Consult",
-        "Full document review and study plan editing support",
-        "Supervisor outreach assistance"
-      ],
-      "eligibility": [
-        "Ethiopian nationals",
-        "Bachelor, Master or PhD applicants",
-        "Meet language proof (IELTS/TOEFL/PTE/MOI)",
-        "Clear passport, diplomas, transcripts, medical & criminal record",
-        "Pay 400 CNY fee (unless Type A)"
-      ],
-      "location": "China (Beijing) – Online application",
-      "funding": "",
-      "duration": "",
-      "deadline": "May 30, 2027",
-      "application_method": "Apply via the official page",
-      "link": "https://studyinchina.csc.edu.cn/",
-      "contact": "",
-      "apply_type": "link",
-      "apply_value": "https://studyinchina.csc.edu.cn/",
-      "apply_href": "https://studyinchina.csc.edu.cn/",
-      "source_url": "https://studyinchina.csc.edu.cn/",
-      "telegram_post": "https://t.me/ethioscholarshipopportunity/1118",
-      "image": null,
-      "text": "🏷️ Scholarship\n\n🎓 Title: CUPB & CSC Scholarship (Ethiopia)\n🏫 Organizer: China University of Petroleum (Beijing) & China Scholarship Council\n📖 About: Fully funded scholarships for Ethiopian students to pursue Bachelor, Master or PhD studies in China, with visa support.\n🎁 Benefits:\n- Admission notice and visa form provided\n- Application fee waived for CSC Type A applicants\n- International payment service via Ethio Scholarships Consult\n- Full document review and study plan editing support\n- Supervisor outreach assistance\n✅ Eligibility:\n- Ethiopian nationals\n- Bachelor, Master or PhD applicants\n- Meet language proof (IELTS/TOEFL/PTE/MOI)\n- Clear passport, diplomas, transcripts, medical & criminal record\n- Pay 400 CNY fee (unless Type A)\n🌍 Location: China (Beijing) – Online application\n📅 Deadline: May 30, 2027\n\n📝 Application Method: Apply via the official page\n🔗 Link: https://studyinchina.csc.edu.cn/",
-      "posted": "2026-12-11T12:11:43.695055Z"
     }
   ]
 }
