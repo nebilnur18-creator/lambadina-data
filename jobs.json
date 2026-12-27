@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-27T13:38:53.494583Z",
+  "updated": "2026-12-27T13:39:14.950781Z",
   "jobs": [
+    {
+      "id": "6f6bd2b806611ea273c4f0e48116b21a36456512b7a1302c8c767a22d2a92d13",
+      "company": "Habesha Steel Mills PLC",
+      "about": "A steel manufacturing company producing rebar products and focused on business growth.",
+      "positions": [
+        "Safety Officer",
+        "Lab Technician"
+      ],
+      "category": [
+        "Construction & Engineering"
+      ],
+      "deadline": "January 25, 2027",
+      "link": "",
+      "contact": "Talentacquistion@habeshasteel.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "Talentacquistion@habeshasteel.com",
+      "apply_href": "mailto:Talentacquistion@habeshasteel.com",
+      "source_url": "https://ethiojobshub.com/habesha-steel-mills-plc-vacancy-4/",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/6f6bd2b806611ea273c4f0e48116b21a36456512b7a1302c8c767a22d2a92d13.jpg",
+      "text": "🏷️ Fresh Graduate | Private Sector\n\n🏢 Company: Habesha Steel Mills PLC\n🏬 About: A steel manufacturing company producing rebar products and focused on business growth.\n\n💼 Positions:\n1. Safety Officer\n   📍 Location: Dukem–Bishoftu Junction, Factory Site, Ethiopia\n   🎓 Requirements:\n   - Bachelor’s degree (BSc) in Occupational Health and Safety, Environmental Health, or a related field\n   - 0–2 years of relevant work experience (fresh graduates encouraged)\n   - Basic understanding of occupational health and safety principles\n   - Knowledge of hazard identification, risk assessment, accident prevention, and environmental safety\n   - Basic computer skills (Microsoft Word and Excel)\n   - Good command of written and spoken English and Amharic\n\n2. Lab Technician\n   📍 Location: Dukem–Bishoftu Junction, Factory Site, Ethiopia\n   🎓 Requirements:\n   - Bachelor’s degree (BSc) in Chemical Engineering or Mechanical Engineering\n   - 0–2 years of relevant work experience (fresh graduates encouraged)\n   - Basic understanding of laboratory testing and quality control procedures\n   - Knowledge of material testing and industrial manufacturing processes\n   - Basic computer skills (Microsoft Word and Excel)\n   - Good command of written and spoken English and Amharic\n\n📝 Description: Habesha Steel Mills PLC is hiring Safety Officers and Lab Technicians for its factory site near Dukem–Bishoftu Junction. Fresh graduates with relevant qualifications are encouraged to apply.\n\n💼 Employment Type: Full-time\n📅 Deadline: January 25, 2027\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: Talentacquistion@habeshasteel.com",
+      "posted": "2026-12-27T13:39:09.871426Z"
+    },
     {
       "id": "2c0869919f9f029862a554bb54f2d2831c44af91fd19830c541c1bf5604779b8",
       "company": "Dodai Manufacturing Plc",
@@ -7915,28 +7938,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/9fd9c9560801e2174c30716502e70535618d0f85d143b95465d607f534fb344a.jpg",
       "text": "🏷️ NGO / International\n\n🏢 Company: Nuru International Ethiopia\n🏬 About: Nuru International is an international nonprofit organization that works to lift communities out of extreme poverty through integrated development programs.\n\n💼 Positions:\n1. Communications and Resource Mobilization Officer (Women)\n   📍 Location: Arba Minch\n   🎓 Requirements:\n   - Bachelor’s degree or higher in Project Management, Public Relations and Communication, Journalism and Communication, Marketing Management, Management, English Language and Literature, International Development, Development Studies, Sociology, Media and Communication Studies, or related fields.\n   - Minimum five (5) years of professional experience in project management, communications, public relations, stakeholder engagement, proposal development, social media management, donor relations, or resource mobilization.\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 18, 2026\n\n📝 Application Method: Apply via source job page\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_589241",
       "posted": "2026-12-10T14:27:19.085668Z"
-    },
-    {
-      "id": "ddece1713d1b34392fab371e7059f02fafac8c4ebfd4a974ce2933c8906b643d",
-      "company": "AYANTU COFFEE",
-      "about": "AYANTU COFFEE is a coffee shop operating in the hospitality sector, serving beverages and food.",
-      "positions": [
-        "Pastry Chef"
-      ],
-      "category": [
-        "Healthcare"
-      ],
-      "deadline": "Dec 27, 2026",
-      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_587959",
-      "contact": "",
-      "application_method": "Open the vacancy on the job site",
-      "apply_type": "bot_link",
-      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_587959",
-      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_587959",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/ddece1713d1b34392fab371e7059f02fafac8c4ebfd4a974ce2933c8906b643d.jpg",
-      "text": "🏷️ Private Sector\n\n🏢 Company: AYANTU COFFEE\n🏬 About: AYANTU COFFEE is a coffee shop operating in the hospitality sector, serving beverages and food.\n\n💼 Positions:\n1. Pastry Chef\n   📍 Location: Bole\n   🎓 Requirements:\n   - Proven experience as a Pastry Chef, preferably at a senior level\n   - Strong skills in pastry making, baking, and dessert preparation\n   - Creativity, attention to detail, and good time management\n   - Ability to work independently and maintain high standards\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 27, 2026\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_587959",
-      "posted": "2026-12-10T14:26:18.825814Z"
     }
   ]
 }
