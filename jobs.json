@@ -1,6 +1,49 @@
 {
-  "updated": "2026-12-27T14:12:57.340382Z",
+  "updated": "2026-12-27T14:13:34.456543Z",
   "jobs": [
+    {
+      "id": "7898f7a592baa4336479402c88f9a0a382313c87bccf1e4a8c2821f08a4084f9",
+      "type": "opportunity",
+      "company": "Syntax Hacks",
+      "positions": [
+        "Syntax Hacks 2026"
+      ],
+      "title": "Syntax Hacks 2026",
+      "organizer": "Syntax Hacks",
+      "about": "Free pan‑African online hackathon for students to build web, mobile, AI, games, and more.",
+      "category": [
+        "Scholarship",
+        "Internship"
+      ],
+      "benefits": [
+        "Prizes: scholarships, free domains, software subscriptions, internships, gift cards",
+        "Hands‑on experience building a real project",
+        "Portfolio‑ready project to showcase",
+        "Opportunity to win technology credits",
+        "Compete internationally with peers"
+      ],
+      "eligibility": [
+        "High‑school & university students, age 13+",
+        "Any nationality",
+        "Beginners & experienced coders welcome",
+        "Individual or team of up to 4 members"
+      ],
+      "location": "Online",
+      "funding": "free",
+      "duration": "",
+      "deadline": "Jan 17, 2027",
+      "application_method": "Apply via the official page",
+      "link": "https://syntax-hacks-2026.devpost.com/",
+      "contact": "",
+      "apply_type": "link",
+      "apply_value": "https://syntax-hacks-2026.devpost.com/",
+      "apply_href": "https://syntax-hacks-2026.devpost.com/",
+      "source_url": "https://syntax-hacks-2026.devpost.com/",
+      "telegram_post": "https://t.me/opportunity_alerts/3286",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/7898f7a592baa4336479402c88f9a0a382313c87bccf1e4a8c2821f08a4084f9.jpg",
+      "text": "🏷️ Competition & Award\n\n🎓 Title: Syntax Hacks 2026\n🏫 Organizer: Syntax Hacks\n📖 About: Free pan‑African online hackathon for students to build web, mobile, AI, games, and more.\n🎁 Benefits:\n- Prizes: scholarships, free domains, software subscriptions, internships, gift cards\n- Hands‑on experience building a real project\n- Portfolio‑ready project to showcase\n- Opportunity to win technology credits\n- Compete internationally with peers\n✅ Eligibility:\n- High‑school & university students, age 13+\n- Any nationality\n- Beginners & experienced coders welcome\n- Individual or team of up to 4 members\n🌍 Location: Online\n💰 Funding: free\n📅 Deadline: Jan 17, 2027\n\n📝 Application Method: Apply via the official page\n🔗 Link: https://syntax-hacks-2026.devpost.com/",
+      "posted": "2026-12-27T14:13:24.980032Z"
+    },
     {
       "id": "6fbbdf0509f028b87e1477a6834650bffa6fa868926959006d2c6acc295d8c22",
       "type": "opportunity",
@@ -8105,28 +8148,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/a6ecfb91da5b85e6aba6995b1dfa545b05267387ee5f25d2cc03b8c078f6709b.jpg",
       "text": "🏷️ Construction & Engineering | NGO / International\n\n🏢 Company: Organization For Women in Self Employment\n🏬 About: A non‑profit organization dedicated to empowering women through self‑employment initiatives in Ethiopia.\n\n💼 Positions:\n1. Environmental Expert\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree in Environmental Science, Environmental Management, Environmental Food Science and Engineering, or a related natural science field.\n   - 3–5 years of relevant work experience with hands‑on experience in regulatory compliance, environmental assessments, and data or field analysis.\n   - Knowledge of environmental analysis, climate resilience, and food and nutrition is an added advantage.\n   - Fluency in Afan Oromo, Amharic, and English.\n\n📊 Vacancy Count: 1\n📅 Deadline: Jan 11, 2027\n📍 Location: Addis Ababa\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_589472",
       "posted": "2026-12-11T12:40:10.100588Z"
-    },
-    {
-      "id": "8ce283aabdfaf805b773bea9bd0f1dae535d1cba98445812252218aa589f63c7",
-      "company": "Awash Yango",
-      "about": "Awash Yango is a private organization operating in Ethiopia.",
-      "positions": [
-        "Scout / Field Scout"
-      ],
-      "category": [
-        "NGO / International"
-      ],
-      "deadline": "Jan 11, 2027",
-      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_589390",
-      "contact": "",
-      "application_method": "Open the vacancy on the job site",
-      "apply_type": "bot_link",
-      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_589390",
-      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_589390",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/8ce283aabdfaf805b773bea9bd0f1dae535d1cba98445812252218aa589f63c7.jpg",
-      "text": "🏷️ Private Sector\n\n🏢 Company: Awash Yango\n🏬 About: Awash Yango is a private organization operating in Ethiopia.\n\n💼 Positions:\n1. Scout / Field Scout\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Good communication and interpersonal skills\n   - Strong organizational and coordination abilities\n   - Honesty, commitment, and professional work ethics\n   - Relevant qualifications and experience are an advantage\n   - Ability to work under pressure and meet targets\n\n📊 Vacancy Count: 1\n📅 Deadline: Jan 11, 2027\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_589390",
-      "posted": "2026-12-11T12:39:40.031606Z"
     }
   ]
 }
