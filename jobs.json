@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-30T06:29:58.917960Z",
+  "updated": "2026-12-30T06:31:18.178409Z",
   "jobs": [
+    {
+      "id": "1608f82c43b815ea4558438d4eea08eaecc5f1fd2a796d66e4e9384eecc5c541",
+      "company": "Healthy Life Rehabilitation Center",
+      "about": "A rehabilitation center offering physical and mental health therapy services.",
+      "positions": [
+        "Accounting and Finance (Accountant)"
+      ],
+      "category": [
+        "Private Sector"
+      ],
+      "deadline": "",
+      "link": "",
+      "contact": "@healthyliferehab",
+      "application_method": "Send CV via Telegram",
+      "apply_type": "telegram",
+      "apply_value": "@healthyliferehab",
+      "apply_href": "https://t.me/healthyliferehab",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/1608f82c43b815ea4558438d4eea08eaecc5f1fd2a796d66e4e9384eecc5c541.jpg",
+      "text": "🏷️ Healthcare | Private Sector\n\n🏢 Company: Healthy Life Rehabilitation Center\n🏬 About: A rehabilitation center offering physical and mental health therapy services.\n\n💼 Positions:\n1. Accounting and Finance (Accountant)\n   📍 Location: Addis Ababa, Filidoro, Tewil Real Estate\n   🎓 Requirements:\n   - BSc in Accounting or related fields\n   - 0+ years of experience\n   - Female\n   - Good communication and interpersonal skills\n   - Basic computer and documentation skills\n   - Strong organizational abilities\n   - Teamwork and willingness to learn\n\n💰 Salary: Per company salary scale\n💼 Employment Type: Full-time\n📞 Contact: @healthyliferehab\n\n📝 Application Method: Send CV via Telegram",
+      "posted": "2026-12-30T06:31:13.775995Z"
+    },
     {
       "id": "df5ec472d3c97aa1251e70952ca6639a931fd905489955e39177975914da3c6f",
       "company": "Standard Insurance Share Company",
@@ -8067,49 +8089,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/65697b09a1a8712b81e9895c71ee62f20b6dabf951b90618e58ff499eecc2347.jpg",
       "text": "🏷️ Scholarship\n\n🎓 Title: TaiwanICDF Fully Funded Scholarship 2027 (Ethiopia)\n🏫 Organizer: Taiwan International Cooperation and Development Fund (TaiwanICDF)\n📖 About: Fully funded master’s and PhD scholarships for Ethiopian graduates to study in Taiwan in AI, CS, engineering, health, agriculture, business and related fields.\n🎁 Benefits:\n- Tuition & university fees covered\n- Monthly living allowance\n- University‑arranged accommodation\n- Round‑trip international airfare\n- Student insurance & alumni network access\n✅ Eligibility:\n- Ethiopian citizens\n- Bachelor’s degree (for master’s) or relevant master’s (for PhD)\n- Meet chosen university’s admission & language criteria\n- Complete TaiwanICDF scholarship and university applications\n- Selected fields of study listed by TaiwanICDF\n🌍 Location: Taiwan\n💰 Funding: fully funded\n⏳ Duration: varies by degree (master’s or PhD)\n📅 Deadline: Mar 15, 2027\n\n📝 Application Method: Send your application via email\n📞 Contact: m.j.hou@icdf.org.tw",
       "posted": "2026-12-11T13:11:05.770933Z"
-    },
-    {
-      "id": "b4821c5c284e9fdb405b5f6cc39487a908f84c86c78f771e6e19610e215bbf4d",
-      "type": "opportunity",
-      "company": "Teens in AI",
-      "positions": [
-        "Global AI Techathon 2027"
-      ],
-      "title": "Global AI Techathon 2027",
-      "organizer": "Teens in AI",
-      "about": "Free AI hackathon for students aged 13‑18 to build solutions for UN Sustainable Development Goals.",
-      "category": [
-        "Training & Mentorship"
-      ],
-      "benefits": [
-        "Hands‑on AI and responsible AI exposure",
-        "Mentorship from industry professionals",
-        "Teamwork and problem‑solving experience",
-        "Develop and present an AI‑powered project",
-        "Showcase ideas on a global platform"
-      ],
-      "eligibility": [
-        "Ages 13‑18",
-        "Open to students worldwide",
-        "Beginners welcome, no AI or coding needed",
-        "Must collaborate in teams",
-        "Program conducted in English"
-      ],
-      "location": "Online & local hybrid (global)",
-      "funding": "Free",
-      "duration": "Jan – Apr 2027",
-      "deadline": "",
-      "application_method": "Apply by filling out the Google Form",
-      "link": "https://forms.gle/CgFkt52zhAnQ8MAx8",
-      "contact": "",
-      "apply_type": "form",
-      "apply_value": "https://forms.gle/CgFkt52zhAnQ8MAx8",
-      "apply_href": "https://forms.gle/CgFkt52zhAnQ8MAx8",
-      "source_url": "https://www.teensinai.com/global-ai-techathon/",
-      "telegram_post": "https://t.me/opportunity_alerts/3154",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/b4821c5c284e9fdb405b5f6cc39487a908f84c86c78f771e6e19610e215bbf4d.jpg",
-      "text": "🏷️ Competition & Award\n\n🎓 Title: Global AI Techathon 2027  \n🏫 Organizer: Teens in AI  \n📖 About: Free AI hackathon for students aged 13‑18 to build solutions for UN Sustainable Development Goals.  \n🎁 Benefits:  \n- Hands‑on AI and responsible AI exposure  \n- Mentorship from industry professionals  \n- Teamwork and problem‑solving experience  \n- Develop and present an AI‑powered project  \n- Showcase ideas on a global platform  \n✅ Eligibility:  \n- Ages 13‑18  \n- Open to students worldwide  \n- Beginners welcome, no AI or coding needed  \n- Must collaborate in teams  \n- Program conducted in English  \n🌍 Location: Online & local hybrid (global)  \n💰 Funding: Free  \n⏳ Duration: Jan – Apr 2027\n\n📝 Application Method: Apply by filling out the Google Form\n🔗 Link: https://forms.gle/CgFkt52zhAnQ8MAx8",
-      "posted": "2026-12-11T13:10:35.172115Z"
     }
   ]
 }
