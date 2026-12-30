@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-30T06:19:12.095467Z",
+  "updated": "2026-12-30T06:19:46.847739Z",
   "jobs": [
+    {
+      "id": "17a0d55e850bb9236daabb8ccc97194ce8b7da92470d6c2115fda27e38318281",
+      "company": "Action for Social Development and Environmental Protection Organization (ASDEPO)",
+      "about": "A non‑governmental organization dedicated to social development and environmental protection initiatives in Ethiopia.",
+      "positions": [
+        "Social Worker",
+        "Project Officer",
+        "Project Coordinator"
+      ],
+      "category": [
+        "NGO / International"
+      ],
+      "deadline": "",
+      "link": "https://docs.google.com/forms/d/1FL9iV9knOjeByugSuBtBnD4dCxFDmrK7RxMFHH0Bd2k/edit",
+      "contact": "",
+      "application_method": "Apply by filling out the Google Form",
+      "apply_type": "form",
+      "apply_value": "https://docs.google.com/forms/d/1FL9iV9knOjeByugSuBtBnD4dCxFDmrK7RxMFHH0Bd2k/edit",
+      "apply_href": "https://docs.google.com/forms/d/1FL9iV9knOjeByugSuBtBnD4dCxFDmrK7RxMFHH0Bd2k/edit",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/17a0d55e850bb9236daabb8ccc97194ce8b7da92470d6c2115fda27e38318281.jpg",
+      "text": "🏷️ NGO / International\n\n🏢 Company: Action for Social Development and Environmental Protection Organization (ASDEPO)\n🏬 About: A non‑governmental organization dedicated to social development and environmental protection initiatives in Ethiopia.\n\n💼 Positions:\n1. Social Worker\n   🎓 Requirements:\n   - (No specific requirements listed)\n\n2. Project Officer\n   🎓 Requirements:\n   - (No specific requirements listed)\n\n3. Project Coordinator\n   🎓 Requirements:\n   - (No specific requirements listed)\n\n📝 Description: ASDEPO is seeking qualified candidates to support its social development and environmental protection projects.\n\n📝 Application Method: Apply by filling out the Google Form\n🔗 Link: https://docs.google.com/forms/d/1FL9iV9knOjeByugSuBtBnD4dCxFDmrK7RxMFHH0Bd2k/edit",
+      "posted": "2026-12-30T06:19:41.841582Z"
+    },
     {
       "id": "36ed6a4fc155acca649f14453c735fe666021595092f1a5c2135fe5291b74522",
       "company": "East Africa Bottling Share Company",
@@ -8163,28 +8187,6 @@
       "image": null,
       "text": "🏷️ Private Sector\n\n🏢 Company: Minaye PLC\n🏬 About: Minaye PLC is a private company operating in the agricultural sector in Ethiopia.\n\n💼 Positions:\n1. Agricultural Supervisor\n   📍 Location: Debub Omo\n   🎓 Requirements:\n   - Diploma or first degree in Agriculture, Agronomy, or a related field\n   - Minimum 3 years of relevant work experience\n   - Ability to manage land preparation, planting, weeding, fertilization, irrigation, pest and disease control\n   - Skills in reporting, safety, quality standards, and staff training\n\n📊 Vacancy Count: 5\n📅 Deadline: December 24, 2026\n\n📝 Description: Supervises all agricultural operations including land preparation, planting, weeding, fertilization, irrigation, pest and disease management, and ensures compliance with safety, quality, and reporting standards.\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://www.hahu.jobs/jobs/9x0ZyyKa3Xl9QUBW",
       "posted": "2026-12-11T12:49:22.168405Z"
-    },
-    {
-      "id": "b3095aa7b4eaf1c9cbe6d7c76e5f61a2bcda627376676884cee17a1de6466064",
-      "company": "Individual/Private Employer",
-      "about": "A private employer operating in the environmental and natural resources sector in Ethiopia.",
-      "positions": [
-        "Senior Tree Expansion Field Manager"
-      ],
-      "category": [
-        "Executive"
-      ],
-      "deadline": "December 26, 2026",
-      "link": "https://www.hahu.jobs/jobs/Df87xU0RzrsfVDB",
-      "contact": "",
-      "application_method": "Apply via source job page",
-      "apply_type": "link",
-      "apply_value": "https://www.hahu.jobs/jobs/Df87xU0RzrsfVDB",
-      "apply_href": "https://www.hahu.jobs/jobs/Df87xU0RzrsfVDB",
-      "source_url": "https://hahu.jobs/jobs/Df87xU0RzrsfVDB",
-      "image": null,
-      "text": "🏷️ Private Sector\n\n🏢 Company: Individual/Private Employer\n🏬 About: A private employer operating in the environmental and natural resources sector in Ethiopia.\n\n💼 Positions:\n1. Senior Tree Expansion Field Manager\n   📍 Location: Oromia, Amhara, or Southern region, Ethiopia\n   🎓 Requirements:\n   - Bachelor’s Degree in Forestry, Agroforestry, Agriculture, Natural Resource Management, Environmental Science, Geography, Rural Development, Watershed Management, or related fields\n   - Relevant work experience (0 years minimum)\n\n📝 Description:\n- Conduct field scouting visits across potential expansion zones, woredas, and kebeles\n- Identify suitable kebeles and document opportunities, constraints, risks, and operational requirements\n- Analyze and summarize field findings, providing recommendations for expansion site prioritization\n- Prepare field assessment reports and maintain accurate records of scouting activities\n\n💼 Employment Type: Fixed term\n📅 Deadline: December 26, 2026\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://www.hahu.jobs/jobs/Df87xU0RzrsfVDB",
-      "posted": "2026-12-11T12:48:40.595178Z"
     }
   ]
 }
