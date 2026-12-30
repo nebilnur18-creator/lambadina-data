@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-30T06:19:46.847739Z",
+  "updated": "2026-12-30T06:20:15.569093Z",
   "jobs": [
+    {
+      "id": "2c837b7f6c72141db7a251c0de0037d23b88fa28a697d0bf6019c38254c16397",
+      "company": "East African Agri-Business PLC",
+      "about": "A private company operating in the agricultural sector, focusing on agribusiness and food production.",
+      "positions": [
+        "Sales Officer",
+        "Senior Marketing Officer"
+      ],
+      "category": [
+        "Logistics & Supply Chain"
+      ],
+      "deadline": "",
+      "link": "https://docs.google.com/forms/d/e/1FAIpQLSfbB8Vxb6hHODIhrmYPDgjEbDy4_Ln7hII8gP7-PiL2bHXCLw/viewform?usp=header",
+      "contact": "",
+      "application_method": "Apply by filling out the Google Form",
+      "apply_type": "form",
+      "apply_value": "https://docs.google.com/forms/d/e/1FAIpQLSfbB8Vxb6hHODIhrmYPDgjEbDy4_Ln7hII8gP7-PiL2bHXCLw/viewform?usp=header",
+      "apply_href": "https://docs.google.com/forms/d/e/1FAIpQLSfbB8Vxb6hHODIhrmYPDgjEbDy4_Ln7hII8gP7-PiL2bHXCLw/viewform?usp=header",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/2c837b7f6c72141db7a251c0de0037d23b88fa28a697d0bf6019c38254c16397.jpg",
+      "text": "🏷️ Private Sector\n\n🏢 Company: East African Agri-Business PLC\n🏬 About: A private company operating in the agricultural sector, focusing on agribusiness and food production.\n\n💼 Positions:\n1. Sales Officer\n   🎓 Requirements:\n   - BA degree in Marketing Management, Business Management, Sales & Supply Management\n\n2. Senior Marketing Officer\n   🎓 Requirements:\n   - BSc or BA degree in Marketing Management, Management, Sales, Supply Chain, or a related field\n\n📝 Application Method: Apply by filling out the Google Form\n🔗 Link: https://docs.google.com/forms/d/e/1FAIpQLSfbB8Vxb6hHODIhrmYPDgjEbDy4_Ln7hII8gP7-PiL2bHXCLw/viewform?usp=header",
+      "posted": "2026-12-30T06:20:10.875460Z"
+    },
     {
       "id": "17a0d55e850bb9236daabb8ccc97194ce8b7da92470d6c2115fda27e38318281",
       "company": "Action for Social Development and Environmental Protection Organization (ASDEPO)",
@@ -8165,28 +8188,6 @@
       "image": null,
       "text": "🏷️ Private Sector | Banking & Finance\n\n🏢 Company: Hakammaz Cosmetics and Plastic Factory PLC\n🏬 About: A manufacturing company producing cosmetics and plastic products in Ethiopia.\n\n💼 Positions:\n1. Senior Accountant\n   📍 Location: Shager, Gelan\n   🎓 Requirements:\n   - Bachelor’s degree in Accounting or a related field\n   - Minimum 6 years of relevant accounting experience\n   - Fluency in Amharic and Oromo\n   - Ability to prepare payments, cheques, purchase orders, PTK, and handle bank reconciliations\n   - Experience monitoring expenses, budgeting, and cost control\n   - Strong adherence to company policies and process improvement\n\n📝 Description: Responsible for preparing and verifying payments, managing cheques and bank transactions, monitoring expenses, budgeting, and ensuring compliance with company policies.\n\n📊 Vacancy Count: 1\n📅 Deadline: January 1, 2027\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: hakammazhr07@gmail.com",
       "posted": "2026-12-11T12:50:35.970695Z"
-    },
-    {
-      "id": "479a7d4d3c113a337e1f624f08d4f0392dc66b5629bd3692f490d6e8127d718d",
-      "company": "Minaye PLC",
-      "about": "Minaye PLC is a private company operating in the agricultural sector in Ethiopia.",
-      "positions": [
-        "Agricultural Supervisor"
-      ],
-      "category": [
-        "Private Sector"
-      ],
-      "deadline": "December 24, 2026",
-      "link": "https://www.hahu.jobs/jobs/9x0ZyyKa3Xl9QUBW",
-      "contact": "",
-      "application_method": "Apply via source job page",
-      "apply_type": "link",
-      "apply_value": "https://www.hahu.jobs/jobs/9x0ZyyKa3Xl9QUBW",
-      "apply_href": "https://www.hahu.jobs/jobs/9x0ZyyKa3Xl9QUBW",
-      "source_url": "https://hahu.jobs/jobs/9x0ZyyKa3Xl9QUBW",
-      "image": null,
-      "text": "🏷️ Private Sector\n\n🏢 Company: Minaye PLC\n🏬 About: Minaye PLC is a private company operating in the agricultural sector in Ethiopia.\n\n💼 Positions:\n1. Agricultural Supervisor\n   📍 Location: Debub Omo\n   🎓 Requirements:\n   - Diploma or first degree in Agriculture, Agronomy, or a related field\n   - Minimum 3 years of relevant work experience\n   - Ability to manage land preparation, planting, weeding, fertilization, irrigation, pest and disease control\n   - Skills in reporting, safety, quality standards, and staff training\n\n📊 Vacancy Count: 5\n📅 Deadline: December 24, 2026\n\n📝 Description: Supervises all agricultural operations including land preparation, planting, weeding, fertilization, irrigation, pest and disease management, and ensures compliance with safety, quality, and reporting standards.\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://www.hahu.jobs/jobs/9x0ZyyKa3Xl9QUBW",
-      "posted": "2026-12-11T12:49:22.168405Z"
     }
   ]
 }
