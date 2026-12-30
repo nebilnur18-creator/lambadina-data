@@ -1,6 +1,50 @@
 {
-  "updated": "2026-12-30T06:40:57.255532Z",
+  "updated": "2026-12-30T06:42:50.681802Z",
   "jobs": [
+    {
+      "id": "faf089844426c2512b84557a4e0fb24f1a08935cfd794addd33bb3b4ecaaf94f",
+      "type": "opportunity",
+      "company": "Research Center Trustworthy Data Science and Security (RC Trust)",
+      "positions": [
+        "RC Trust Research Internship 2027"
+      ],
+      "title": "RC Trust Research Internship 2027",
+      "organizer": "Research Center Trustworthy Data Science and Security (RC Trust)",
+      "about": "Fully funded 3‑month research internship in trustworthy AI, data science, statistics, cybersecurity or human‑AI interaction at RC Trust labs in Bochum, Dortmund or Duisburg‑Essen, Germany.",
+      "category": [
+        "Scholarship",
+        "Internship"
+      ],
+      "benefits": [
+        "International research experience in trustworthy AI, data science, or cybersecurity",
+        "Travel, accommodation and living costs fully covered",
+        "Work with experienced researchers and interdisciplinary teams",
+        "Opportunity to co‑author papers and present at conferences",
+        "English‑only work environment in Germany’s Ruhr area"
+      ],
+      "eligibility": [
+        "Open to applicants of any nationality",
+        "Master’s and PhD students strongly encouraged",
+        "Bachelor’s, post‑doc researchers and industry professionals also welcome",
+        "Must have excellent academic record & background in CS, stats, psychology or security",
+        "Students enrolled at host universities are not eligible"
+      ],
+      "location": "Germany (Bochum, Dortmund, or Duisburg‑Essen)",
+      "funding": "fully funded",
+      "duration": "Up to 90 days (3 months)",
+      "deadline": "Dec 31, 2026",
+      "application_method": "Send your application via email",
+      "link": "",
+      "contact": "internship@rc-trust.ai",
+      "apply_type": "email",
+      "apply_value": "internship@rc-trust.ai",
+      "apply_href": "mailto:internship@rc-trust.ai",
+      "source_url": "https://rc-trust.ai/career/internship-program",
+      "telegram_post": "https://t.me/opportunity_alerts/3293",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/faf089844426c2512b84557a4e0fb24f1a08935cfd794addd33bb3b4ecaaf94f.jpg",
+      "text": "🏷️ Internship\n\n🎓 Title: RC Trust Research Internship 2027\n🏫 Organizer: Research Center Trustworthy Data Science and Security (RC Trust)\n📖 About: Fully funded 3‑month research internship in trustworthy AI, data science, statistics, cybersecurity or human‑AI interaction at RC Trust labs in Bochum, Dortmund or Duisburg‑Essen, Germany.\n🎁 Benefits:\n- International research experience in trustworthy AI, data science, or cybersecurity\n- Travel, accommodation and living costs fully covered\n- Work with experienced researchers and interdisciplinary teams\n- Opportunity to co‑author papers and present at conferences\n- English‑only work environment in Germany’s Ruhr area\n✅ Eligibility:\n- Open to applicants of any nationality\n- Master’s and PhD students strongly encouraged\n- Bachelor’s, post‑doc researchers and industry professionals also welcome\n- Must have excellent academic record & background in CS, stats, psychology or security\n- Students enrolled at host universities are not eligible\n🌍 Location: Germany (Bochum, Dortmund, or Duisburg‑Essen)\n💰 Funding: fully funded\n⏳ Duration: Up to 90 days (3 months)\n📅 Deadline: Dec 31, 2026\n\n📝 Application Method: Send your application via email\n📞 Contact: internship@rc-trust.ai",
+      "posted": "2026-12-30T06:42:46.557402Z"
+    },
     {
       "id": "7887957aab685fbbf22c14e266fbf3a96dd448b5df6c683063b7fc07395a2938",
       "type": "opportunity",
@@ -8018,47 +8062,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/1a1191c1a3518bbc7d1f4b858e3064cdca5193d7286237b554c5df2ce26489dc.jpg",
       "text": "🏷️ Internship\n\n🎓 Title: UNHCR Ethiopia Partnerships & Innovations Internship\n🏫 Organizer: UNHCR Ethiopia\n📖 About: 12‑month internship for recent graduates to support partnerships, innovation, and humanitarian projects across six locations in Ethiopia.\n🎁 Benefits:\n- Practical UN work experience\n- Internship allowance for eligible interns\n- Exposure to digital inclusion and entrepreneurship programmes\n- Hands‑on project coordination experience\n- Training in humanitarian program delivery\n✅ Eligibility:\n- Ethiopian nationals\n- Recent grads in Business, Economics, Development Studies, ICT, Data Science, AI, Public Policy, Social Sciences, Communications, Agriculture, Environmental Studies or related fields\n- Minimum three years of undergraduate study completed\n- Strong communication, teamwork and computer skills\n- No immediate relatives employed by UNHCR\n🌍 Location: Ethiopia (Addis Ababa, Semera, Gondar, Jijiga, Melkadida, Assosa)\n💰 Funding: Allowance for eligible interns\n⏳ Duration: 2–6 months, possible extension up to 8 months\n📅 Deadline: Dec 20, 2026\n\n📝 Application Method: Apply via the official page\n🔗 Link: https://unhcr.wd3.myworkdayjobs.com/en-GB/External?locationCountry=db69c460446c11de98360015c5e6daf6",
       "posted": "2026-12-11T14:10:51.951341Z"
-    },
-    {
-      "id": "f2bdaa8c903253bd5929dd3fd01a2a7078e25aafd00040cabc4ec52177df94cb",
-      "type": "opportunity",
-      "company": "AY Labs",
-      "positions": [
-        "Senior Software Developer (Female) – AY Labs"
-      ],
-      "title": "Senior Software Developer (Female) – AY Labs",
-      "organizer": "AY Labs",
-      "about": "Join AY Labs as a senior female software developer to lead projects and work directly with clients in Addis Ababa.",
-      "category": [
-        "Opportunity"
-      ],
-      "benefits": [
-        "40,000 ETB net monthly salary",
-        "Full‑time on‑site role",
-        "Work on diverse technology projects"
-      ],
-      "eligibility": [
-        "Female candidates with ≥2 years software development experience",
-        "Strong technical & problem‑solving skills",
-        "Excellent communication & client‑engagement abilities",
-        "Ability to manage projects independently",
-        "Proactive, adaptable team player"
-      ],
-      "location": "Kazanchis, Addis Ababa, Ethiopia",
-      "funding": "Salary",
-      "duration": "Full‑time employment",
-      "deadline": "",
-      "application_method": "Send your application via email",
-      "link": "",
-      "contact": "yahyaabdela13@gmail.com",
-      "apply_type": "email",
-      "apply_value": "yahyaabdela13@gmail.com",
-      "apply_href": "mailto:yahyaabdela13@gmail.com",
-      "source_url": "",
-      "telegram_post": "https://t.me/opportunity_alerts/3161",
-      "image": null,
-      "text": "🏷️ Other Opportunity\n\n🎓 Title: Senior Software Developer (Female) – AY Labs\n🏫 Organizer: AY Labs\n📖 About: Join AY Labs as a senior female software developer to lead projects and work directly with clients in Addis Ababa.\n🎁 Benefits:\n- 40,000 ETB net monthly salary\n- Full‑time on‑site role\n- Work on diverse technology projects\n✅ Eligibility:\n- Female candidates with ≥2 years software development experience\n- Strong technical & problem‑solving skills\n- Excellent communication & client‑engagement abilities\n- Ability to manage projects independently\n- Proactive, adaptable team player\n🌍 Location: Kazanchis, Addis Ababa, Ethiopia\n💰 Funding: Salary\n⏳ Duration: Full‑time employment\n\n📝 Application Method: Send your application via email\n📞 Contact: yahyaabdela13@gmail.com",
-      "posted": "2026-12-11T14:09:49.065269Z"
     }
   ]
 }
