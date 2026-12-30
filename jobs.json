@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-30T06:33:51.838712Z",
+  "updated": "2026-12-30T06:34:11.904891Z",
   "jobs": [
+    {
+      "id": "33807a01c690cef790ad767d04e1e23088eed3239c3f8d3f4d405d5f966209a6",
+      "company": "Elegance General Trading PLC",
+      "about": "A diversified Ethiopian trading company that partners with Yango Ethiopia for ride‑hailing services, exports premium Ethiopian coffee, and provides event planning and furniture solutions.",
+      "positions": [
+        "Junior Accountant",
+        "Call Center Operator"
+      ],
+      "category": [
+        "NGO / International"
+      ],
+      "deadline": "January 5, 2027",
+      "link": "",
+      "contact": "hr@elegancethiopia.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "hr@elegancethiopia.com",
+      "apply_href": "mailto:hr@elegancethiopia.com",
+      "source_url": "https://ethiojobshub.com/elegance-general-trading-plc-job-3/",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/33807a01c690cef790ad767d04e1e23088eed3239c3f8d3f4d405d5f966209a6.jpg",
+      "text": "🏷️ NGO / International\n\n🏢 Company: Elegance General Trading PLC  \n🏬 About: A diversified Ethiopian trading company that partners with Yango Ethiopia for ride‑hailing services, exports premium Ethiopian coffee, and provides event planning and furniture solutions.  \n\n💼 Positions:  \n1. Junior Accountant  \n   📍 Location (Estimated): Addis Ababa, Ethiopia  \n   🎓 Requirements:  \n   - Diploma in Accounting, Finance, or a related field (BA degree acceptable)  \n   - 0–2 years of relevant experience in accounting, receipt issuance, or financial administration  \n   - Female candidates preferred  \n\n2. Call Center Operator  \n   📍 Location (Estimated): Addis Ababa, Ethiopia  \n   🎓 Requirements:  \n   - Minimum Diploma or higher in any field  \n   - Strong communication and sociability skills  \n   - Basic computer skills  \n   - Ability to handle customer inquiries and resolve issues  \n   - Team player with positive attitude and willingness to learn  \n   - Adaptability to day and night shift  \n\n💰 Salary: 12,000 net  \n📅 Deadline: January 5, 2027\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: hr@elegancethiopia.com",
+      "posted": "2026-12-30T06:34:08.830532Z"
+    },
     {
       "id": "604b41a8000f73819efbcdb20dd88b54c245ad1cac498692ed47b36e10b9475e",
       "company": "Yasu Software Development PLC",
@@ -8039,28 +8062,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/76ee5cca743cb679889bff19a4c1e313bec133582319e823a4db3e41364b1b8b.jpg",
       "text": "🏷️ Fresh Graduate | Construction & Engineering\n\n🏢 Company: Yonab Construction\n🏬 About: Yonab Construction is a construction firm operating in Ethiopia, delivering building and infrastructure projects.\n\n💼 Positions:\n1. Junior Human Resource Officer\n   🎓 Requirements:\n   - BA Degree in Human Resource Management, Personnel Management, or related fields.\n   - No work experience required (Fresh Graduate).\n\n2. Junior Stock Accountant\n   🎓 Requirements:\n   - BA Degree in Accounting and Finance.\n   - No work experience required (Fresh Graduate).\n\n3. Junior Mechanical Engineer\n   🎓 Requirements:\n   - BSc Degree in Mechanical Engineering, Automotive Engineering, or a related field.\n   - No work experience required (Fresh Graduate).\n\n4. Junior Equipment Maintenance Engineer\n   🎓 Requirements:\n   - BSc Degree in Mechanical Engineering, Automotive Engineering, or a related field.\n   - No work experience required (Fresh Graduate).\n\n5. Low Bed Assistant Driver\n   🎓 Requirements:\n   - Grade 8 completion or above, with a valid driving license.\n   - No work experience required.\n\n6. Tools Keeper\n   🎓 Requirements:\n   - Grade 12 completion or above.\n   - No work experience required.\n\n📝 Description: Yonab Construction invites competent applicants for various junior positions across HR, accounting, engineering, and support roles.\n\n📅 Deadline: December 18, 2026\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://effoysira.com/yonab-construction-vacancy-fresh-graduates/?utm_source=telegram",
       "posted": "2026-12-11T14:05:24.764335Z"
-    },
-    {
-      "id": "f1495b9a3b4f89ccc5586dd3b16f4c81c98a2c978087564ca42ad88992c06acf",
-      "company": "EMPLOYMENT AGENCY",
-      "about": "A private employment agency that connects job seekers with employers in Ethiopia.",
-      "positions": [
-        "Data Encoder (Female)"
-      ],
-      "category": [
-        "Private Sector"
-      ],
-      "deadline": "",
-      "link": "",
-      "contact": "+251911791710",
-      "application_method": "Call or send your CV to this number",
-      "apply_type": "phone",
-      "apply_value": "+251911791710",
-      "apply_href": "tel:+251911791710",
-      "source_url": "",
-      "image": null,
-      "text": "🏷️ Technology & IT | Private Sector\n\n🏢 Company: EMPLOYMENT AGENCY\n🏬 About: A private employment agency that connects job seekers with employers in Ethiopia.\n\n💼 Positions:\n1. Data Encoder (Female)\n   📍 Location: Authobis Tera Keremela Building, 4th floor office, #402\n   🎓 Requirements:\n   - Degree or higher in Computer Science or related fields\n   - Fluent in Oromifa (writing and speaking)\n\n💰 Salary: Negotiable\n📊 Vacancy Count: 10\n\n📝 Application Method: Call or send your CV to this number\n📞 Contact: +251911791710",
-      "posted": "2026-12-11T14:03:23.496739Z"
     }
   ]
 }
