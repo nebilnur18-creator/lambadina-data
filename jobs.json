@@ -1,6 +1,31 @@
 {
-  "updated": "2026-12-30T06:18:54.415120Z",
+  "updated": "2026-12-30T06:19:12.095467Z",
   "jobs": [
+    {
+      "id": "36ed6a4fc155acca649f14453c735fe666021595092f1a5c2135fe5291b74522",
+      "company": "East Africa Bottling Share Company",
+      "about": "A bottling company in Ethiopia that produces and distributes Coca‑Cola beverages.",
+      "positions": [
+        "Packaging Engineer",
+        "People and Culture Specialist",
+        "Cooler Technician",
+        "Line Process Engineer"
+      ],
+      "category": [
+        "Construction & Engineering"
+      ],
+      "deadline": "January 4th, 2027",
+      "link": "https://forms.gle/zbcqqLxbNHcSLz3SA",
+      "contact": "",
+      "application_method": "Apply by filling out the Google Form",
+      "apply_type": "form",
+      "apply_value": "https://forms.gle/zbcqqLxbNHcSLz3SA",
+      "apply_href": "https://forms.gle/zbcqqLxbNHcSLz3SA",
+      "source_url": "https://elelanajobs.com/job/east-africa-bottling-share-company-dec-29-26/",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/36ed6a4fc155acca649f14453c735fe666021595092f1a5c2135fe5291b74522.jpg",
+      "text": "🏷️ Construction & Engineering\n\n🏢 Company: East Africa Bottling Share Company\n🏬 About: A bottling company in Ethiopia that produces and distributes Coca‑Cola beverages.\n\n💼 Positions:\n1. Packaging Engineer\n   📍 Location: Sebeta\n   🎓 Requirements:\n   - Bachelor’s Degree in Engineering or a related field\n   - Minimum 8 years of maintenance experience, including at least 4 years in line management\n   - Broad engineering and packaging knowledge with understanding of packaging operations and systems\n   - Ability to lead plant asset care plans, ensure reliability, safety, and continuous improvement\n\n2. People and Culture Specialist\n   📍 Location: Dire Dawa\n   🎓 Requirements:\n   - Bachelor’s Degree in Human Resource Management, Human Resources, Business Administration, Industrial Psychology, or a related field\n   - Minimum 3 years experience as a HR Generalist or in a similar role\n   - Capability to provide HR operational support, policy compliance, employee relations, talent management, and learning and development\n\n3. Cooler Technician\n   📍 Location: Mekelle\n   🎓 Requirements:\n   - Diploma in Electricity, Electrical Technology, Electronics, General Mechanics or a related field\n   - Minimum 3 years experience as a technician, including at least 1 year in refrigeration or AC maintenance\n   - Formal training or certification in mechanical, electrical, or refrigeration systems\n   - Experience with cold drink equipment or coolers in a bottling or manufacturing environment\n\n4. Line Process Engineer\n   📍 Location: Addis Ababa (Estimated)\n\n📅 Deadline: January 4th, 2027\n\n📝 Application Method: Apply by filling out the Google Form\n🔗 Link: https://forms.gle/zbcqqLxbNHcSLz3SA",
+      "posted": "2026-12-30T06:19:08.831288Z"
+    },
     {
       "id": "9f769a9d4f12bc3a708ac8edbe90961441ccbbd5c41972e99469a04ffea3cdb6",
       "company": "Development Bank of Ethiopia",
@@ -8160,28 +8185,6 @@
       "image": null,
       "text": "🏷️ Private Sector\n\n🏢 Company: Individual/Private Employer\n🏬 About: A private employer operating in the environmental and natural resources sector in Ethiopia.\n\n💼 Positions:\n1. Senior Tree Expansion Field Manager\n   📍 Location: Oromia, Amhara, or Southern region, Ethiopia\n   🎓 Requirements:\n   - Bachelor’s Degree in Forestry, Agroforestry, Agriculture, Natural Resource Management, Environmental Science, Geography, Rural Development, Watershed Management, or related fields\n   - Relevant work experience (0 years minimum)\n\n📝 Description:\n- Conduct field scouting visits across potential expansion zones, woredas, and kebeles\n- Identify suitable kebeles and document opportunities, constraints, risks, and operational requirements\n- Analyze and summarize field findings, providing recommendations for expansion site prioritization\n- Prepare field assessment reports and maintain accurate records of scouting activities\n\n💼 Employment Type: Fixed term\n📅 Deadline: December 26, 2026\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://www.hahu.jobs/jobs/Df87xU0RzrsfVDB",
       "posted": "2026-12-11T12:48:40.595178Z"
-    },
-    {
-      "id": "b39a0727a82c3ca862dec8017d14fb94f7b6d84f2cfd2d44d4a55ea83c057ba1",
-      "company": "Ethiopia TREE",
-      "about": "An organization dedicated to promoting agroforestry and natural science initiatives across Ethiopia.",
-      "positions": [
-        "Agroforestry Training Senior Officer"
-      ],
-      "category": [
-        "Private Sector"
-      ],
-      "deadline": "December 26, 2026",
-      "link": "https://hahu.jobs/jobs/ZjKhXKGdE2XRMh1",
-      "contact": "",
-      "application_method": "Apply via source job page",
-      "apply_type": "link",
-      "apply_value": "https://hahu.jobs/jobs/ZjKhXKGdE2XRMh1",
-      "apply_href": "https://hahu.jobs/jobs/ZjKhXKGdE2XRMh1",
-      "source_url": "https://hahu.jobs/jobs/ZjKhXKGdE2XRMh1",
-      "image": null,
-      "text": "🏷️ NGO / International\n\n🏢 Company: Ethiopia TREE\n🏬 About: An organization dedicated to promoting agroforestry and natural science initiatives across Ethiopia.\n\n💼 Positions:\n1. Agroforestry Training Senior Officer\n   📍 Location: Amhara Region (Debre Birhan, Gondar, Bahir Dar)\n   🎓 Requirements:\n   - Bachelor’s degree in agro‑forestry or related field\n   - Relevant work experience (entry level acceptable)\n   - Skills in training content development, facilitation, and needs assessment\n   - Ability to organize and lead training, revise manuals, and conduct data quality checks\n\n📍 Location: Amhara Region (Debre Birhan, Gondar, Bahir Dar)\n💼 Employment Type: Fixed term\n📅 Deadline: December 26, 2026\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://hahu.jobs/jobs/ZjKhXKGdE2XRMh1",
-      "posted": "2026-12-11T12:48:06.874310Z"
     }
   ]
 }
