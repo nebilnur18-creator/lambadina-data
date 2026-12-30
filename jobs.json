@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-30T06:20:40.305066Z",
+  "updated": "2026-12-30T06:21:07.757021Z",
   "jobs": [
+    {
+      "id": "e2d97b142a76c9dea32eb1869c9823ab00725516e829cf96ee6edbdbe18b73c4",
+      "company": "Lotus Health",
+      "about": "Lotus Health is a healthcare provider in Ethiopia offering medical services through its MCH Center.",
+      "positions": [
+        "Junior Accountant"
+      ],
+      "category": [
+        "Private Sector"
+      ],
+      "deadline": "January 1, 2027",
+      "link": "",
+      "contact": "lotusmchhr@gmail.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "lotusmchhr@gmail.com",
+      "apply_href": "mailto:lotusmchhr@gmail.com",
+      "source_url": "https://elelanajobs.com/job/lotus-health-dec-28-26/",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/e2d97b142a76c9dea32eb1869c9823ab00725516e829cf96ee6edbdbe18b73c4.jpg",
+      "text": "🏷️ Healthcare\n\n🏢 Company: Lotus Health\n🏬 About: Lotus Health is a healthcare provider in Ethiopia offering medical services through its MCH Center.\n\n💼 Positions:\n1. Junior Accountant\n   📍 Location: Addis Ababa, Ethiopia\n   🎓 Requirements:\n   - Bachelor’s Degree in Accounting and Finance\n   - Minimum of one (1) year relevant work experience with written evidence\n   - Strong communication skills\n   - Attention to detail\n\n📍 Location: Addis Ababa, Ethiopia\n📝 Description: Responsible for recording, classifying, and maintaining accurate daily financial transactions, preparing vouchers and invoices, managing accounts payable/receivable, performing bank reconciliations, preparing financial statements and reports, assisting in budgeting, and ensuring confidentiality and integrity of financial information.\n📊 Vacancy Count: 1\n📅 Deadline: January 1, 2027\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: lotusmchhr@gmail.com",
+      "posted": "2026-12-30T06:21:05.730696Z"
+    },
     {
       "id": "1e957e448a26ea06051faebdc1bd79034c0513a49621e616b638a48ffefd7263",
       "company": "National Election Board of Ethiopia",
@@ -8169,28 +8191,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/d53f12bcb9368bc19e5cc9e0d4a86b6e99da98d5a22f23134b54de33cc73a26a.jpg",
       "text": "🏷️ Banking & Finance | Private Sector\n\n🏢 Company: AcuFada Micro Finance\n🏬 About: A microfinance institution offering financial services to individuals and small businesses across Ethiopia.\n\n💼 Positions:\n1. Graduate Trainee – Anshokiya Branch\n   📍 Location: Anshokiya Branch\n\n2. Graduate Trainee – Shawarebit Branch\n   📍 Location: Shawarebit Branch\n\n3. Graduate Trainee – Effeson Branch\n   📍 Location: Effeson Branch\n\n📝 Description: Candidates are required to attend a written exam at Debre Birhan City, Atse Zerayakob Building, 3rd floor, on the scheduled date.\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/elelanajobs/25336",
       "posted": "2026-12-11T12:55:06.044177Z"
-    },
-    {
-      "id": "4d87bb1c6d32711ab475ad6fc1e5f6d03d84d706a19f73e20bc6f3e98d112813",
-      "company": "Individual/Private Employer",
-      "about": "A private employer offering professional nail services in Ethiopia.",
-      "positions": [
-        "Professional Nail Technician"
-      ],
-      "category": [
-        "Private Sector"
-      ],
-      "deadline": "",
-      "link": "",
-      "contact": "0994025310",
-      "application_method": "Call or send your CV to this number",
-      "apply_type": "phone",
-      "apply_value": "0994025310",
-      "apply_href": "tel:0994025310",
-      "source_url": "",
-      "image": null,
-      "text": "🏷️ Private Sector\n\n🏢 Company: Individual/Private Employer\n🏬 About: A private employer offering professional nail services in Ethiopia.\n\n💼 Positions:\n1. Professional Nail Technician\n   📍 Location: Bole Michael\n   🎓 Requirements:\n   - Full proficiency in nail services (manicure, pedicure, gel polish, acrylic, nail art, etc.) with sufficient work experience.\n   - Own complete set of nail equipment (machines, colors, tools) and able to bring them to work.\n   - Ability to create modern nail designs with quality and speed.\n   - Provide courteous, clean, and timely service to customers.\n\n📝 Application Method: Call or send your CV to this number\n📞 Contact: 0994025310",
-      "posted": "2026-12-11T12:51:10.134541Z"
     }
   ]
 }
