@@ -1,6 +1,31 @@
 {
-  "updated": "2027-01-01T12:11:10.900108Z",
+  "updated": "2027-01-01T12:26:14.397917Z",
   "jobs": [
+    {
+      "id": "b21c3870a1021456d0a4bccb6468b6f63e825fe27679ca28188980cacb892edf",
+      "company": "Bridge International School System",
+      "about": "A private educational institution operating schools across Ethiopia.",
+      "positions": [
+        "English Teacher",
+        "Mathematics Teacher",
+        "Physical Education Teacher",
+        "French Teacher Early Years Teaching Assistant"
+      ],
+      "category": [
+        "Education"
+      ],
+      "deadline": "Feb 01, 2027",
+      "link": "",
+      "contact": "bridgeinternationalschoolsyste@gmail.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "bridgeinternationalschoolsyste@gmail.com",
+      "apply_href": "mailto:bridgeinternationalschoolsyste@gmail.com",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/b21c3870a1021456d0a4bccb6468b6f63e825fe27679ca28188980cacb892edf.jpg",
+      "text": "🏷️ Education\n\n🏢 Company: Bridge International School System  \n🏬 About: A private educational institution operating schools across Ethiopia.  \n\n💼 Positions:  \n1. English Teacher  \n   📍 Location: Addis Ababa (Estimated)  \n   🎓 Requirements:  \n   - Bachelor's degree or relevant academic qualification in English or education.  \n   - Minimum of 2 years of relevant teaching experience.  \n\n2. Mathematics Teacher  \n   📍 Location: Addis Ababa (Estimated)  \n   🎓 Requirements:  \n   - Bachelor’s degree or relevant academic qualification in Mathematics or Education.  \n   - Minimum of 2 years of relevant teaching experience.  \n\n3. Physical Education Teacher  \n   📍 Location: Addis Ababa (Estimated)  \n   🎓 Requirements:  \n   - Bachelor’s degree or relevant academic qualification in Physical Education or education.  \n   - Minimum of 2 years of relevant teaching experience.  \n\n4. French Teacher Early Years Teaching Assistant  \n   📍 Location: Addis Ababa (Estimated)  \n   🎓 Requirements:  \n   - Bachelor’s degree or relevant academic qualification in the respective subject or education.  \n   - Minimum of 2 years of relevant teaching experience.  \n\n📅 Deadline: Feb 01, 2027  \n📝 Application Method: Send your CV/application via email  \n📞 Contact: bridgeinternationalschoolsyste@gmail.com",
+      "posted": "2027-01-01T12:26:10.529773Z"
+    },
     {
       "id": "bdc6cb04fa527af8af2b6bd93521aa2fd4616154c105d42f0fc7d0d42ea30e96",
       "type": "opportunity",
@@ -8244,30 +8269,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/9fe6a5175c4be0d679da3a9cee114328a4cc7667fccf0c9e1443fdbe26a2aa50.jpg",
       "text": "🏷️ Fresh Graduate | Banking & Finance\n\n🏢 Company: Global Bank Ethiopia\n🏬 About: Global Bank Ethiopia is a private banking institution operating in Ethiopia, offering a range of financial services.\n\n💼 Positions:\n1. Trainee Banker\n   🎓 Requirements:\n   - BA in Accounting, Banking, Management or related fields\n   - No prior work experience (0 years)\n\n📊 Vacancy Count: 15\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: harmeejobs@gmail.com",
       "posted": "2026-12-17T16:44:05.598302Z"
-    },
-    {
-      "id": "1c0b4455d05153f56c8acd87287a3c5391a815182bd03e8e32ace5ae2ae604ae",
-      "company": "British Council",
-      "about": "A UK‑based international organization that promotes cultural relations and educational opportunities worldwide.",
-      "positions": [
-        "Communications Manager",
-        "Programme Manager English Programmes",
-        "Pricing Manager"
-      ],
-      "category": [
-        "Executive"
-      ],
-      "deadline": "",
-      "link": "",
-      "contact": "askhr@britishcouncil.org",
-      "application_method": "Send your CV/application via email",
-      "apply_type": "email",
-      "apply_value": "askhr@britishcouncil.org",
-      "apply_href": "mailto:askhr@britishcouncil.org",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/1c0b4455d05153f56c8acd87287a3c5391a815182bd03e8e32ace5ae2ae604ae.jpg",
-      "text": "🏷️ NGO / International | Education\n\n🏢 Company: British Council\n🏬 About: A UK‑based international organization that promotes cultural relations and educational opportunities worldwide.\n\n💼 Positions:\n1. Communications Manager\n   🎓 Requirements:\n   - Qualified and competent applicants (full requirements available via the application link)\n\n2. Programme Manager English Programmes\n   🎓 Requirements:\n   - Qualified and competent applicants (full requirements available via the application link)\n\n3. Pricing Manager\n   🎓 Requirements:\n   - Qualified and competent applicants (full requirements available via the application link)\n\n💰 Salary: 125,000 ETB per month\n📝 Description: British Council invites qualified and competent applicants for the above vacant positions.\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: askhr@britishcouncil.org",
-      "posted": "2026-12-17T16:43:50.627011Z"
     }
   ]
 }
