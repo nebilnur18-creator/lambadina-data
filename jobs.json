@@ -1,6 +1,28 @@
 {
-  "updated": "2027-01-01T12:41:54.054194Z",
+  "updated": "2027-01-01T12:43:00.149185Z",
   "jobs": [
+    {
+      "id": "455809bd8b5a76d15b0a3c5b7c82b017cb720c4e1d7006efbbdca378aa3bf234",
+      "company": "Eney Investment PLC",
+      "about": "Eney Investment PLC is a private investment company operating in Ethiopia.",
+      "positions": [
+        "Finance Manager"
+      ],
+      "category": [
+        "Executive"
+      ],
+      "deadline": "January 30th, 2027",
+      "link": "",
+      "contact": "eneyinvestmentplc@gmail.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "eneyinvestmentplc@gmail.com",
+      "apply_href": "mailto:eneyinvestmentplc@gmail.com",
+      "source_url": "https://elelanajobs.com/2026/12/30/eney-investment-plc/",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/455809bd8b5a76d15b0a3c5b7c82b017cb720c4e1d7006efbbdca378aa3bf234.jpg",
+      "text": "🏷️ Private Sector | Executive\n\n🏢 Company: Eney Investment PLC\n🏬 About: Eney Investment PLC is a private investment company operating in Ethiopia.\n\n💼 Positions:\n1. Finance Manager\n   📍 Location: Besrate Gebrel, Bayne Building, Lideta Subcity, Woreda 08, Addis Ababa, Ethiopia\n   🎓 Requirements:\n   - Bachelor’s degree (BA) or Master of Science (MSc) in Accounting and Finance\n   - Professional certification (ACCA, CPA, or equivalent) highly recommended\n   - Strong problem‑solving skills and attention to detail\n   - Excellent administrative and communication abilities\n   - Experience in overseeing daily financial and accounting operations, preparing financial reports, managing accounts payable/receivable, bank reconciliation, cash flow monitoring, budgeting, and compliance with Ethiopian tax regulations\n   - Ability to coordinate audits, strengthen financial controls, conduct financial analysis, and monitor production costs and inventory valuation\n\n📝 Description: The Finance Manager will oversee all financial and accounting functions, prepare periodic financial reports, manage cash flow and budgets, ensure tax compliance, coordinate audits, and provide financial analysis to support management decisions.\n\n📅 Deadline: January 30th, 2027\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: eneyinvestmentplc@gmail.com",
+      "posted": "2027-01-01T12:42:55.320011Z"
+    },
     {
       "id": "ec7ce17c610a1c4b3122bab4dc1728d5f7e268a2f41fbb57d4e4dbcd29a1521b",
       "company": "East Steel PLC",
@@ -8240,28 +8262,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/9499b107fb477faa7544f819bc552792f41c6e19f74cebf6caf6443297aa7b23.jpg",
       "text": "🏷️ Private Sector\n\n🏢 Company: Ghion Gas PLC\n🏬 About: A private company operating in the gas and energy sector in Ethiopia.\n\n💼 Positions:\n1. HR Officer\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor's Degree or Diploma in HR Management, Business Administration, or Management\n   - 1–3 years of experience; knowledge of local labor laws, payroll preparation, recruitment, and workshop safety compliance\n\n📊 Vacancy Count: 1\n📅 Deadline: Jan 17, 2027\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: singtoncone2008@gmail.com",
       "posted": "2026-12-18T04:44:14.764679Z"
-    },
-    {
-      "id": "35c19b5e02075b807f174d9b07338488e5b560699cb128e1228bc0d098926a98",
-      "company": "Alpha Cardiac Specialty Clinic P.L.C.",
-      "about": "A private cardiac specialty clinic providing comprehensive heart care services in Ethiopia.",
-      "positions": [
-        "Senior Accountant"
-      ],
-      "category": [
-        "Healthcare"
-      ],
-      "deadline": "Jan 14, 2027",
-      "link": "",
-      "contact": "csd.ethiopia@jotun.com",
-      "application_method": "Send your CV/application via email",
-      "apply_type": "email",
-      "apply_value": "csd.ethiopia@jotun.com",
-      "apply_href": "mailto:csd.ethiopia@jotun.com",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/35c19b5e02075b807f174d9b07338488e5b560699cb128e1228bc0d098926a98.jpg",
-      "text": "🏷️ Healthcare | Private Sector\n\n🏢 Company: Alpha Cardiac Specialty Clinic P.L.C.\n🏬 About: A private cardiac specialty clinic providing comprehensive heart care services in Ethiopia.\n\n💼 Positions:\n1. Senior Accountant\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - BA degree in Accounting or Finance\n   - 5-10 years of relevant accounting/finance experience with proven ability\n\n📊 Vacancy Count: 1\n📅 Deadline: Jan 14, 2027\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: csd.ethiopia@jotun.com",
-      "posted": "2026-12-18T04:43:58.616110Z"
     }
   ]
 }
