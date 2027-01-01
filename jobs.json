@@ -1,6 +1,28 @@
 {
-  "updated": "2027-01-01T11:47:40.719565Z",
+  "updated": "2027-01-01T11:48:26.104455Z",
   "jobs": [
+    {
+      "id": "e3c0d58126b237e5d5c046896aab0708061a9f21b4c10e35b7451dbb9f2c2c9a",
+      "company": "Boortmalt Ethiopia",
+      "about": "A manufacturing company in Ethiopia producing malt and related products.",
+      "positions": [
+        "Procurement Officer"
+      ],
+      "category": [
+        "Logistics & Supply Chain"
+      ],
+      "deadline": "Jan 31, 2027",
+      "link": "",
+      "contact": "recruitment.eth@boortmalt.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "recruitment.eth@boortmalt.com",
+      "apply_href": "mailto:recruitment.eth@boortmalt.com",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/e3c0d58126b237e5d5c046896aab0708061a9f21b4c10e35b7451dbb9f2c2c9a.jpg",
+      "text": "🏷️ Logistics & Supply Chain | Private Sector\n\n🏢 Company: Boortmalt Ethiopia  \n🏬 About: A manufacturing company in Ethiopia producing malt and related products.  \n\n💼 Positions:  \n1. Procurement Officer  \n   📍 Location: Addis Ababa  \n   🎓 Requirements:  \n   - Bachelor's degree in Procurement and Supply Chain Management, Logistics, Business Administration, or a related field.  \n   - Minimum of 3 years of experience in procurement or supply chain management, preferably in a manufacturing, industrial, or project‑based environment.  \n   - Strong knowledge of sourcing, supplier evaluation, purchasing processes, contract negotiation, and procurement documentation.  \n   - Basic understanding of import/export processes, customs clearance procedures, and shipping documentation.  \n   - Strong negotiation and cost management skills.  \n\n📊 Vacancy Count: 1  \n📅 Deadline: Jan 31, 2027\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: recruitment.eth@boortmalt.com",
+      "posted": "2027-01-01T11:48:23.009409Z"
+    },
     {
       "id": "bce4b61a5772d3a04dafa178f8452a14d07f7e7abb8c188056954d95cfce0667",
       "company": "Abebe Mulugeta Kassa (Genet Trading)",
@@ -7966,28 +7988,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/b55e5937e3d6b60ae57d09218e31cc0c493b0eccd919527a40cc4120d99dd6d7.jpg",
       "text": "🏷️ Construction & Engineering | Technology & IT\n\n🏢 Company: AMG Holdings\n🏬 About: A private Ethiopian company operating in technology, finance and investment sectors.\n\n💼 Positions:\n1. Network Engineering Officer\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - BSc/MSc degree in Computer Science, Information Technology, Computer Engineering, Telecommunications Engineering or a related field\n   - Minimum 3 years of experience in network administration, network engineering, or IT infrastructure support\n   - Good understanding of LAN/WAN networking, TCP/IP, subnetting, VLANs, and network addressing\n   - Practical knowledge of routers, managed switches, firewalls, and wireless access points\n   - Basic knowledge of routing protocols such as OSPF and BGP\n\n2. Auditor\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - BA Degree in Accounting and Finance, Accounting, or a related field\n   - Minimum of 4 years relevant experience, preferably in the manufacturing sector\n   - Knowledge of basic auditing principles and procedures\n   - Ability to verify financial records\n   - Experience in internal control assessment\n\n📅 Deadline: Dec 28, 2026\n📝 Application Method: Apply by filling out the Google Form\n🔗 Link: https://forms.gle/79yyWVNi11d7uqDX9",
       "posted": "2026-12-17T15:52:32.549668Z"
-    },
-    {
-      "id": "1cfaf40b4f6d1b3666b26f48c9700c7cc50f39fc490d86a68b133abf2fed23af",
-      "company": "AYANTU COFFEE",
-      "about": "A coffee company operating in Ethiopia, involved in coffee production and related business.",
-      "positions": [
-        "Tax & Customs Expert"
-      ],
-      "category": [
-        "Logistics & Supply Chain"
-      ],
-      "deadline": "Jan 15, 2027",
-      "link": "",
-      "contact": "yolkstation@naver.com",
-      "application_method": "Send your CV/application via email",
-      "apply_type": "email",
-      "apply_value": "yolkstation@naver.com",
-      "apply_href": "mailto:yolkstation@naver.com",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/1cfaf40b4f6d1b3666b26f48c9700c7cc50f39fc490d86a68b133abf2fed23af.jpg",
-      "text": "🏷️ Banking & Finance | Private Sector\n\n🏢 Company: AYANTU COFFEE\n🏬 About: A coffee company operating in Ethiopia, involved in coffee production and related business.\n\n💼 Positions:\n1. Tax & Customs Expert\n   📍 Location: Bole\n   🎓 Requirements:\n   - Bachelor’s degree in Accounting, Finance, Taxation, Economics, Business Administration, or a related field\n   - Minimum of 5 years of relevant professional experience in taxation, customs administration, or import/export operations\n   - Previous employment or substantial hands‑on experience with the Ethiopian Customs Commission or Customs Offices\n   - Proven experience handling Franco Valuta import procedures and customs clearance\n   - Strong knowledge of Ethiopian customs regulations, import duties, VAT, tax assessments, and tariff classifications\n   - Practical experience advising companies on importation requirements and documentation\n   - Professional certifications or additional training in taxation, customs administration, or international trade are an advantage\n   - Required Skills & Competencies: Excellent ...\n\n📊 Vacancy Count: 1\n📅 Deadline: Jan 15, 2027\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: yolkstation@naver.com",
-      "posted": "2026-12-17T15:52:19.355496Z"
     }
   ]
 }
