@@ -1,6 +1,28 @@
 {
-  "updated": "2027-01-01T11:48:26.104455Z",
+  "updated": "2027-01-01T11:49:04.968413Z",
   "jobs": [
+    {
+      "id": "943df934d7e9ebcaef2d84820975a312cc2774d01ff62cbe5926a3e350814686",
+      "company": "Marie Stopes International Ethiopia",
+      "about": "A global non‑governmental organization delivering reproductive health and family planning services across Ethiopia.",
+      "positions": [
+        "Assistant Admin and Finance Officer"
+      ],
+      "category": [
+        "Technology & IT"
+      ],
+      "deadline": "Jan 30, 2027",
+      "link": "",
+      "contact": "Humanresource@mariestopes.org.et",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "Humanresource@mariestopes.org.et",
+      "apply_href": "mailto:Humanresource@mariestopes.org.et",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/943df934d7e9ebcaef2d84820975a312cc2774d01ff62cbe5926a3e350814686.jpg",
+      "text": "🏷️ NGO / International | Healthcare\n\n🏢 Company: Marie Stopes International Ethiopia\n🏬 About: A global non‑governmental organization delivering reproductive health and family planning services across Ethiopia.\n\n💼 Positions:\n1. Assistant Admin and Finance Officer\n   📍 Location: Ambo & Mekelle\n   🎓 Requirements:\n   - Bachelor’s degree in accounting and finance, Business Administration, or a related field\n   - More than two years of relevant experience\n   - Strong numerical and analytical skills with excellent attention to detail\n   - Proficiency in Microsoft Office (Excel, Word); experience with accounting software such as Sun Systems is an advantage\n   - Proficiency in the local language of the location is an asset\n   - Responsible, careful, and rigorous with a strong sense of confidentiality and integrity\n   - Good communication, coordination, and execution abilities; strong learning ability, team spirit, and service awareness\n   - Ability to work under pressure and adapt to occasional business trips if necessary\n\n📊 Vacancy Count: 2\n💼 Employment Type: Mid Level\n📅 Deadline: Jan 30, 2027\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: Humanresource@mariestopes.org.et",
+      "posted": "2027-01-01T11:48:56.751132Z"
+    },
     {
       "id": "e3c0d58126b237e5d5c046896aab0708061a9f21b4c10e35b7451dbb9f2c2c9a",
       "company": "Boortmalt Ethiopia",
@@ -7964,30 +7986,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/0dba513f5334fb2e6b48ea3c0f7a366c21327c9d07d68a14f8f6d64bf58308c6.jpg",
       "text": "🏷️ Construction & Engineering | Private Sector\n\n🏢 Company: ICMP ICT SOLUTION PLC\n🏬 About: A private company operating in the ICT and engineering solutions sector in Ethiopia.\n\n💼 Positions:\n1. Junior Mechanical / Electrical Engineer\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree in Mechanical Engineering or Electrical Engineering from a recognized university\n   - At least two years of relevant work experience in engineering projects, including practical site work\n   - Proficiency in AutoCAD, Microsoft Word, and Microsoft Excel\n   - Strong technical writing skills and ability to prepare clear, professional project reports\n   - Very good written and verbal communication skills\n   - Willingness and flexibility to travel to regional project sites and work on location as required\n\n📊 Vacancy Count: 3\n📅 Deadline: Dec 28, 2026\n📝 Description: Junior Mechanical/Electrical Engineer role involving engineering projects, site work, and travel to regional sites.\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: icmpictsol@gmail.com",
       "posted": "2026-12-17T15:52:48.221448Z"
-    },
-    {
-      "id": "b55e5937e3d6b60ae57d09218e31cc0c493b0eccd919527a40cc4120d99dd6d7",
-      "company": "AMG Holdings",
-      "about": "A private Ethiopian company operating in technology, finance and investment sectors.",
-      "positions": [
-        "Network Engineering Officer",
-        "Auditor"
-      ],
-      "category": [
-        "Construction & Engineering",
-        "Technology & IT"
-      ],
-      "deadline": "Dec 28, 2026",
-      "link": "https://forms.gle/79yyWVNi11d7uqDX9",
-      "contact": "",
-      "application_method": "Apply by filling out the Google Form",
-      "apply_type": "form",
-      "apply_value": "https://forms.gle/79yyWVNi11d7uqDX9",
-      "apply_href": "https://forms.gle/79yyWVNi11d7uqDX9",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/b55e5937e3d6b60ae57d09218e31cc0c493b0eccd919527a40cc4120d99dd6d7.jpg",
-      "text": "🏷️ Construction & Engineering | Technology & IT\n\n🏢 Company: AMG Holdings\n🏬 About: A private Ethiopian company operating in technology, finance and investment sectors.\n\n💼 Positions:\n1. Network Engineering Officer\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - BSc/MSc degree in Computer Science, Information Technology, Computer Engineering, Telecommunications Engineering or a related field\n   - Minimum 3 years of experience in network administration, network engineering, or IT infrastructure support\n   - Good understanding of LAN/WAN networking, TCP/IP, subnetting, VLANs, and network addressing\n   - Practical knowledge of routers, managed switches, firewalls, and wireless access points\n   - Basic knowledge of routing protocols such as OSPF and BGP\n\n2. Auditor\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - BA Degree in Accounting and Finance, Accounting, or a related field\n   - Minimum of 4 years relevant experience, preferably in the manufacturing sector\n   - Knowledge of basic auditing principles and procedures\n   - Ability to verify financial records\n   - Experience in internal control assessment\n\n📅 Deadline: Dec 28, 2026\n📝 Application Method: Apply by filling out the Google Form\n🔗 Link: https://forms.gle/79yyWVNi11d7uqDX9",
-      "posted": "2026-12-17T15:52:32.549668Z"
     }
   ]
 }
