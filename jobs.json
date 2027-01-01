@@ -1,6 +1,31 @@
 {
-  "updated": "2027-01-01T11:36:39.258388Z",
+  "updated": "2027-01-01T11:37:26.243921Z",
   "jobs": [
+    {
+      "id": "73b18bda1b76e3594795ab14b746bf7a480cb8a86766061e9848d4f02770b7a1",
+      "company": "Ana Trading Group PLC",
+      "about": "A private trading company in Ethiopia that operates across multiple sectors, including pharmaceuticals.",
+      "positions": [
+        "Senior Pharmacist",
+        "Pharmaceutical Store Manager",
+        "Pharmaceutical Sales Representative (Pharmacist)"
+      ],
+      "category": [
+        "Healthcare",
+        "Technology & IT"
+      ],
+      "deadline": "Jan 12, 2027",
+      "link": "",
+      "contact": "ruth.tekie@anatradinggroup.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "ruth.tekie@anatradinggroup.com",
+      "apply_href": "mailto:ruth.tekie@anatradinggroup.com",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/73b18bda1b76e3594795ab14b746bf7a480cb8a86766061e9848d4f02770b7a1.jpg",
+      "text": "🏷️ Healthcare | Technology & IT\n\n🏢 Company: Ana Trading Group PLC  \n🏬 About: A private trading company in Ethiopia that operates across multiple sectors, including pharmaceuticals.  \n\n💼 Positions:  \n1. Senior Pharmacist  \n   📍 Location: Addis Ababa (Estimated)  \n   🎓 Requirements:  \n   - Bachelor’s degree in Pharmacy or higher  \n   - Valid and active professional pharmacist license  \n   - 1‑3 years of practical experience in retail pharmacies  \n   - Knowledge of pharmaceutical dispensing, patient counseling, inventory management, and retail pharmacy operations  \n   - Proficiency with computer applications and stock management software  \n   - Excellent communication and interpersonal skills  \n   - Strong professional ethics and commitment to quality pharmaceutical care  \n\n2. Pharmaceutical Store Manager  \n   📍 Location: Addis Ababa (Estimated)  \n   🎓 Requirements:  \n   - Bachelor’s degree in Pharmacy (BPharm) or higher (preferred)  \n   - Recognized Druggist qualification or other relevant pharmaceutical qualification (acceptable per regulatory requirements)  \n   - Valid professional license where required  \n   - Additional training or certification in pharmaceutical warehouse management, logistics, inventory management, or supply chain management (advantageous)  \n   - Minimum 1 year of experience in pharmaceutical warehouse or inventory management (preferred)  \n   - Practical experience in pharmaceutical stock management, storage, and handling  \n\n3. Pharmaceutical Sales Representative (Pharmacist)  \n   📍 Location: Addis Ababa (Estimated)  \n   🎓 Requirements:  \n   - Bachelor’s degree in Pharmacy (BPharm) or an equivalent recognized pharmacy qualification (mandatory)  \n   - Valid professional pharmacy license (advantage)  \n   - Minimum 1–2 years experience in pharmaceutical sales, medical representation, retail or hospital pharmacy, or related field (preferred)  \n   - Fresh pharmacy graduates with strong communication skills and interest in pharmaceutical sales are encouraged to apply  \n   - Additional training or qualifications in pharmaceutical marketing, business administration, or sales management (advantage)  \n   - Good understanding of pharmaceutical products, therapeutic areas, and the pharmaceutical market  \n\n📊 Vacancy Count: 3  \n📅 Deadline: Jan 12, 2027  \n\n📝 Application Method: Send your CV/application via email  \n📞 Contact: ruth.tekie@anatradinggroup.com",
+      "posted": "2027-01-01T11:37:21.011104Z"
+    },
     {
       "id": "890c6628f36616cb31d055da0b90190a7558e6209dfd0b3a5f5aa234131576d4",
       "company": "Dox Consultants One Member PLC",
@@ -7958,33 +7983,6 @@
       "image": null,
       "text": "🏷️ Private Sector\n\n🏢 Company: Individual/Private Employer\n🏬 About: A private employer operating in the furniture retail sector in Ethiopia.\n\n💼 Positions:\n1. Furniture Sales Representative\n   📍 Location: Meskel Falawer newspaper area\n   🎓 Requirements:\n   - Minimum 2 years experience in furniture sales.\n   - Strong customer service and sales skills.\n   - Ability to work diligently to achieve sales targets.\n   - Ability to clearly explain product features, quality, and price.\n   - Team‑player, reliable and responsible.\n   - Ability to understand customer needs and recommend appropriate furniture products.\n\n📝 Description: Responsible for presenting and selling furniture to customers, acquiring new clients, meeting sales targets, building strong customer relationships, and providing feedback for product and service improvements.\n\n📞 Contact: 251984217657",
       "posted": "2026-12-11T14:23:32.179439Z"
-    },
-    {
-      "id": "adbc5380fa8155d08a9ea467b19ac0a37594932a09702cb7972514c0dd8af2a2",
-      "company": "Engineering Corporation of Oromia",
-      "about": "A regional engineering corporation in Oromia, Ethiopia, delivering construction and infrastructure services.",
-      "positions": [
-        "Quality Engineer",
-        "Office Engineer",
-        "Material Engineer",
-        "Project Manager",
-        "Senior Structural Engineer"
-      ],
-      "category": [
-        "Construction & Engineering",
-        "Executive"
-      ],
-      "deadline": "December 14, 2026",
-      "link": "https://ethiojobshub.com/engineering-corporation-of-oromia-vacancy-6/",
-      "contact": "",
-      "application_method": "Apply via source job page",
-      "apply_type": "link",
-      "apply_value": "https://ethiojobshub.com/engineering-corporation-of-oromia-vacancy-6/",
-      "apply_href": "https://ethiojobshub.com/engineering-corporation-of-oromia-vacancy-6/",
-      "source_url": "https://ethiojobshub.com/engineering-corporation-of-oromia-vacancy-6/",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/adbc5380fa8155d08a9ea467b19ac0a37594932a09702cb7972514c0dd8af2a2.jpg",
-      "text": "🏷️ Government\n\n🏢 Company: Engineering Corporation of Oromia\n🏬 About: A regional engineering corporation in Oromia, Ethiopia, delivering construction and infrastructure services.\n\n💼 Positions:\n1. Quality Engineer\n2. Office Engineer\n3. Material Engineer\n4. Project Manager\n5. Senior Structural Engineer\n\n📝 Description: Engineering Corporation of Oromia invites qualified professionals for various engineering positions.\n\n📅 Deadline: December 14, 2026\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://ethiojobshub.com/engineering-corporation-of-oromia-vacancy-6/",
-      "posted": "2026-12-11T14:23:13.463930Z"
     }
   ]
 }
