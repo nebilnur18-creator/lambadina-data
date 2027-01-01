@@ -1,6 +1,50 @@
 {
-  "updated": "2027-01-01T12:05:56.176790Z",
+  "updated": "2027-01-01T12:06:21.907370Z",
   "jobs": [
+    {
+      "id": "2a4a03448bd6d10278fb033d9ed9f8006ab75a446af44ede713b6498b7c918b9",
+      "type": "opportunity",
+      "company": "United Nations Office of the High Commissioner for Human Rights (OHCHR)",
+      "positions": [
+        "OHCHR Minorities Fellowship 2027"
+      ],
+      "title": "OHCHR Minorities Fellowship 2027",
+      "organizer": "United Nations Office of the High Commissioner for Human Rights (OHCHR)",
+      "about": "One‑month fellowship in Geneva for human‑rights defenders from minority groups, with training and networking.",
+      "category": [
+        "Scholarship",
+        "Fellowship"
+      ],
+      "benefits": [
+        "Economy‑class round‑trip airfare to Geneva",
+        "Stipend for modest accommodation & living costs",
+        "Basic health insurance coverage",
+        "Training on UN human‑rights system & mechanisms",
+        "Networking with UN officials & defenders"
+      ],
+      "eligibility": [
+        "Belong to a national, ethnic, religious or linguistic minority",
+        "Demonstrated experience in minority‑rights advocacy",
+        "Good working knowledge of English",
+        "Nominated & supported by minority organization/community",
+        "Willing to share knowledge with community after programme"
+      ],
+      "location": "Geneva, Switzerland",
+      "funding": "fully funded",
+      "duration": "Approximately one month",
+      "deadline": "Jan 31, 2027",
+      "application_method": "Apply using the link below",
+      "link": "https://survey.ohchr.org/967788",
+      "contact": "",
+      "apply_type": "link",
+      "apply_value": "https://survey.ohchr.org/967788",
+      "apply_href": "https://survey.ohchr.org/967788",
+      "source_url": "https://survey.ohchr.org/967788?lang=en",
+      "telegram_post": "https://t.me/opportunity_alerts/3299",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/2a4a03448bd6d10278fb033d9ed9f8006ab75a446af44ede713b6498b7c918b9.jpg",
+      "text": "🏷️ Fellowship\n\n🎓 Title: OHCHR Minorities Fellowship 2027\n🏫 Organizer: United Nations Office of the High Commissioner for Human Rights (OHCHR)\n📖 About: One‑month fellowship in Geneva for human‑rights defenders from minority groups, with training and networking.\n🎁 Benefits:\n- Economy‑class round‑trip airfare to Geneva\n- Stipend for modest accommodation & living costs\n- Basic health insurance coverage\n- Training on UN human‑rights system & mechanisms\n- Networking with UN officials & defenders\n✅ Eligibility:\n- Belong to a national, ethnic, religious or linguistic minority\n- Demonstrated experience in minority‑rights advocacy\n- Good working knowledge of English\n- Nominated & supported by minority organization/community\n- Willing to share knowledge with community after programme\n🌍 Location: Geneva, Switzerland\n💰 Funding: fully funded\n⏳ Duration: Approximately one month\n📅 Deadline: Jan 31, 2027\n\n📝 Application Method: Apply using the link below\n🔗 Link: https://survey.ohchr.org/967788",
+      "posted": "2027-01-01T12:06:18.704008Z"
+    },
     {
       "id": "646a1e465b949ec9e54a99c6fac180c02139065f369225e66cce398b1a871a03",
       "type": "opportunity",
@@ -7985,28 +8029,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/481917bd3ce76918b1e2bdc7ddaf05d56fe62453dbd48beedef86d098f3b517e.jpg",
       "text": "🏷️ Healthcare | Private Sector\n\n🏢 Company: MeQrez Health Services\n🏬 About: A health services provider offering medical and laboratory services in Ethiopia.\n\n💼 Positions:\n1. Phlebotomist\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Diploma or Medical Lab Technician\n   - At least 2 years of experience\n\n📊 Vacancy Count: 2\n📅 Deadline: Dec 26, 2026\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: hrd@meqrezhealth.com.et",
       "posted": "2026-12-17T16:00:41.451322Z"
-    },
-    {
-      "id": "78bda18cd46b138c7164e938229cb760d9c81ad5b5ed5f43e99f512e5cce8263",
-      "company": "MeQrez Health Services",
-      "about": "MeQrez Health Services is a private healthcare provider offering medical diagnostic and laboratory services in Ethiopia.",
-      "positions": [
-        "Medical Laboratory Technologist"
-      ],
-      "category": [
-        "Healthcare"
-      ],
-      "deadline": "Dec 25, 2026",
-      "link": "",
-      "contact": "hrd@meqrezhealth.com.et",
-      "application_method": "Send your CV/application via email",
-      "apply_type": "email",
-      "apply_value": "hrd@meqrezhealth.com.et",
-      "apply_href": "mailto:hrd@meqrezhealth.com.et",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/78bda18cd46b138c7164e938229cb760d9c81ad5b5ed5f43e99f512e5cce8263.jpg",
-      "text": "🏷️ Healthcare | Private Sector\n\n🏢 Company: MeQrez Health Services\n🏬 About: MeQrez Health Services is a private healthcare provider offering medical diagnostic and laboratory services in Ethiopia.\n\n💼 Positions:\n1. Medical Laboratory Technologist\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - BSc Degree in Medical Laboratory\n   - Minimum 1 year of relevant experience\n\n📊 Vacancy Count: 2\n📅 Deadline: Dec 25, 2026\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: hrd@meqrezhealth.com.et",
-      "posted": "2026-12-17T16:00:22.010279Z"
     }
   ]
 }
