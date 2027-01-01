@@ -1,6 +1,28 @@
 {
-  "updated": "2027-01-01T12:00:02.387552Z",
+  "updated": "2027-01-01T12:00:57.349544Z",
   "jobs": [
+    {
+      "id": "965c2e79f8b2df86773171538261494591a9536d5f1ea3536c8a399b21778ca9",
+      "company": "Addis Management System PLC",
+      "about": "A private Ethiopian company providing management system solutions and services.",
+      "positions": [
+        "Senior Finance Officer"
+      ],
+      "category": [
+        "Private Sector"
+      ],
+      "deadline": "February 1st, 2027",
+      "link": "",
+      "contact": "hr.addismanagementsystem@gmail.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "hr.addismanagementsystem@gmail.com",
+      "apply_href": "mailto:hr.addismanagementsystem@gmail.com",
+      "source_url": "https://elelanajobs.com/2027/01/01/addis-management-system-plc/",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/965c2e79f8b2df86773171538261494591a9536d5f1ea3536c8a399b21778ca9.jpg",
+      "text": "🏷️ Private Sector\n\n🏢 Company: Addis Management System PLC\n🏬 About: A private Ethiopian company providing management system solutions and services.\n\n💼 Positions:\n1. Senior Finance Officer\n   📍 Location: Addis Ababa (Estimated)\n   🎓 Requirements:\n   - BA Degree in Accounting, Finance, or Accounting & Finance from a recognized institution\n   - Minimum 5 years proven experience in financial management, accounting, and tax compliance\n   - Preferred: experience in service‑oriented organizations\n   - Proficiency in accounting software (e.g., Peachtree/Sage, QuickBooks) and IFRS reporting\n   - Strong communication skills and attention to detail\n\n📅 Deadline: February 1st, 2027\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: hr.addismanagementsystem@gmail.com",
+      "posted": "2027-01-01T12:00:49.049761Z"
+    },
     {
       "id": "4eb96f88ce39b5adce46786082eb31d227330e6e64dcfa9e279385169d166f85",
       "company": "Let Me Be A Child",
@@ -7962,29 +7984,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/f84ab4593e4b08b9c9808eda31994bfe4ca4aef71da4d78660094cef4dc32f78.jpg",
       "text": "🏷️ Private Sector | Technology & IT\n\n🏢 Company: Transsion Manufacturing PLC\n🏬 About: A manufacturing subsidiary of Transsion Holdings, producing mobile phones and consumer technology products in Ethiopia.\n\n💼 Positions:\n1. Graphic Designer – Brand & Marketing Communications\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree or diploma in Graphic Design, Visual Communication, Multimedia Design, or related field\n   - Minimum 2–3 years professional graphic design experience, preferably in FMCG, telecommunications, electronics, or consumer technology brands\n   - Proven experience designing BTL materials, retail branding, and marketing communication assets\n   - Strong portfolio showcasing creativity, design quality, and execution of branding projects\n   - Experience with brand guidelines and adapting global creative assets to local markets (advantageous)\n   - Proficiency in relevant design software and technical competencies\n\n📊 Vacancy Count: 2\n📅 Deadline: Dec 31, 2026\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: transsionmanufacturing@gmail.com",
       "posted": "2026-12-17T15:59:23.860758Z"
-    },
-    {
-      "id": "169d6f832ae33b0a6061a8590e4fbcf517fe8adcbc2cc4b3ae16772e2725a6ba",
-      "company": "Manufacturing Industry Development Institute",
-      "about": "A research institute dedicated to the development and promotion of Ethiopia's manufacturing sector.",
-      "positions": [
-        "Monitoring & Evaluation Officer"
-      ],
-      "category": [
-        "Technology & IT",
-        "Education"
-      ],
-      "deadline": "Dec 31, 2026",
-      "link": "",
-      "contact": "info@midi.gov.et",
-      "application_method": "Send your CV/application via email",
-      "apply_type": "email",
-      "apply_value": "info@midi.gov.et",
-      "apply_href": "mailto:info@midi.gov.et",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/169d6f832ae33b0a6061a8590e4fbcf517fe8adcbc2cc4b3ae16772e2725a6ba.jpg",
-      "text": "🏷️ Government\n\n🏢 Company: Manufacturing Industry Development Institute\n🏬 About: A research institute dedicated to the development and promotion of Ethiopia's manufacturing sector.\n\n💼 Positions:\n1. Monitoring & Evaluation Officer\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Master's degree (MA/MSc) or PhD in Statistics, Economics, Project Management, Environmental Studies, or a related field\n   - Minimum of five (5) years of relevant professional experience in monitoring and evaluation of development or environmental projects\n   - Strong knowledge of results‑based management approaches, logical frameworks, performance indicators, and project monitoring methodologies\n   - Proficiency in standard office applications, analytical tools, and project management software\n   - Knowledge of data collection, validation, management, and reporting systems\n   - Good understanding of monitoring and evaluation policies and procedures of United Nations organizations\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 31, 2026\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: info@midi.gov.et",
-      "posted": "2026-12-17T15:58:58.532251Z"
     }
   ]
 }
