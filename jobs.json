@@ -1,6 +1,35 @@
 {
-  "updated": "2027-01-01T12:36:28.882561Z",
+  "updated": "2027-01-01T12:39:05.581311Z",
   "jobs": [
+    {
+      "id": "320c5b35404848961d043b2df3f77d43fd4d4148171959c52aa6cf57e2f25995",
+      "company": "Catholic Relief Services (CRS)",
+      "about": "Catholic Relief Services is a global humanitarian organization that implements development and relief programs worldwide, including in Ethiopia.",
+      "positions": [
+        "Warehouse Officer",
+        "LMIS Assistant",
+        "Logistics Management Information Systems Officer",
+        "Program Manager I – Safeguarding and Protection Mainstreaming",
+        "Program Manager Sr – Project Lead",
+        "Program Manager I – MEL",
+        "Technical Advisor I – DRM & Early Warning System"
+      ],
+      "category": [
+        "NGO / International",
+        "Logistics & Supply Chain"
+      ],
+      "deadline": "",
+      "link": "",
+      "contact": "globalhotline@oneacrefund.org",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "globalhotline@oneacrefund.org",
+      "apply_href": "mailto:globalhotline@oneacrefund.org",
+      "source_url": "https://www.harmeejobs.com",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/320c5b35404848961d043b2df3f77d43fd4d4148171959c52aa6cf57e2f25995.jpg",
+      "text": "🏷️ NGO / International\n\n🏢 Company: Catholic Relief Services (CRS)\n🏬 About: Catholic Relief Services is a global humanitarian organization that implements development and relief programs worldwide, including in Ethiopia.\n\n💼 Positions:\n1. Warehouse Officer\n\n2. LMIS Assistant\n\n3. Logistics Management Information Systems Officer\n\n4. Program Manager I – Safeguarding and Protection Mainstreaming\n\n5. Program Manager Sr – Project Lead\n\n6. Program Manager I – MEL\n\n7. Technical Advisor I – DRM & Early Warning System\n\n📝 Description: Catholic Relief Services is seeking qualified candidates for multiple positions across logistics, program management, and technical advisory roles.\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: globalhotline@oneacrefund.org",
+      "posted": "2027-01-01T12:39:00.857500Z"
+    },
     {
       "id": "d98f08deccc7ea1a7eadbabdfa9d54fd0cba6e3938ef74d257abc39784f41d67",
       "company": "East Africa Bottling Share Company - Coca Cola Company",
@@ -8231,28 +8260,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/af39da2992d7fdd8e7c6a8cdb432ab8c2fc8cb10f2130f18899af6e62b63f847.jpg",
       "text": "🏷️ Logistics & Supply Chain | Private Sector\n\n🏢 Company: Yekatit Paper Converting PLC\n🏬 About: Yekatit Paper Converting PLC is a manufacturing company within the Great Abyssinia Group, producing paper products in Ethiopia.\n\n💼 Positions:\n1. General Service Supervisor\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - BA Degree or Diploma in Management, Business Administration, Logistics and Supply Chain Management, or related fields\n   - Minimum 7 years of relevant work experience in general services, facilities administration, or administrative support, preferably in a manufacturing or industrial environment\n   - Previous supervisory experience (advantage)\n   - Good knowledge of fleet management, facility administration, maintenance coordination, and general service operations\n   - Strong organizational, coordination, communication, and problem‑solving skills\n   - Ability to supervise support staff, manage service providers, and prepare administrative reports\n   - Basic computer skills\n\n📊 Vacancy Count: 1\n📅 Deadline: Jan 02, 2027\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_589552",
       "posted": "2026-12-18T04:42:39.604620Z"
-    },
-    {
-      "id": "29903e50e60001af4c2ad6dc43c5c78b6f7f1c7223ef5414fba6a99415583cd5",
-      "company": "Ethio Impact Consulting",
-      "about": "Ethio Impact Consulting is a private consulting firm offering advisory services in human resources and development projects across Ethiopia.",
-      "positions": [
-        "Placement Officer"
-      ],
-      "category": [
-        "Private Sector"
-      ],
-      "deadline": "Dec 26, 2026",
-      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_589932",
-      "contact": "",
-      "application_method": "Open the vacancy on the job site",
-      "apply_type": "bot_link",
-      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_589932",
-      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_589932",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/29903e50e60001af4c2ad6dc43c5c78b6f7f1c7223ef5414fba6a99415583cd5.jpg",
-      "text": "🏷️ Private Sector\n\n🏢 Company: Ethio Impact Consulting\n🏬 About: Ethio Impact Consulting is a private consulting firm offering advisory services in human resources and development projects across Ethiopia.\n\n💼 Positions:\n1. Placement Officer\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Diploma or Bachelor's degree in Human Resource Management, Business Administration, Management, Marketing, Social Sciences, or related fields.\n   - At least one year of experience in recruitment, HR, employment placement, sales, marketing, or employer engagement.\n   - Experience with youth employment, livelihood, or skills development projects is an advantage.\n   - Good understanding of the Addis Ababa employment market.\n   - Excellent communication and interpersonal skills.\n   - Strong networking and employer engagement abilities.\n   - Good negotiation and coordination skills.\n   - Ability to identify employment opportunities and match candidates with suitable positions.\n   - Strong reporting and documentation skills.\n   - Ability to conduct field visits and work independently.\n\n📍 Location: Addis Ababa\n📝 Description: The Placement Officer will manage recruitment processes, engage employers, and match candidates to suitable job opportunities, supporting youth employment initiatives.\n📊 Vacancy Count: 1\n📅 Deadline: Dec 26, 2026\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_589932",
-      "posted": "2026-12-18T04:42:08.607615Z"
     }
   ]
 }
