@@ -1,6 +1,28 @@
 {
-  "updated": "2027-01-01T12:39:49.045020Z",
+  "updated": "2027-01-01T12:41:02.458790Z",
   "jobs": [
+    {
+      "id": "e16d668a309c4c1f6388091a254af9089296f3133dd24285557829efa71bd56b",
+      "company": "Yemaryam Import and Export",
+      "about": "A private company engaged in import and export activities in Ethiopia.",
+      "positions": [
+        "Accountant"
+      ],
+      "category": [
+        "Logistics & Supply Chain"
+      ],
+      "deadline": "",
+      "link": "",
+      "contact": "@samionline",
+      "application_method": "Apply by contacting via Telegram",
+      "apply_type": "telegram",
+      "apply_value": "@samionline",
+      "apply_href": "https://t.me/samionline",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/e16d668a309c4c1f6388091a254af9089296f3133dd24285557829efa71bd56b.jpg",
+      "text": "🏷️ Logistics & Supply Chain\n\n🏢 Company: Yemaryam Import and Export  \n🏬 About: A private company engaged in import and export activities in Ethiopia.  \n\n💼 Positions:  \n1. Accountant  \n   📍 Location: Addis Ababa (Estimated)  \n   🎓 Requirements:  \n   - BA Degree or Diploma in Accounting, Finance, or a related field.  \n   - Minimum 2–4 years relevant experience as an accountant (import/export experience advantageous)  \n   - Good understanding of Ethiopian tax laws, VAT, withholding tax, and income tax  \n   - Proficiency in Microsoft Excel, Word, and email; experience with accounting software (Peachtree/Sage 50 or QuickBooks) is a plus  \n   - Languages: Amharic (required), English (basic/good)  \n   💰 Salary: Negotiable\n\n📝 Application Method: Apply by contacting via Telegram\n📞 Contact: @samionline",
+      "posted": "2027-01-01T12:40:59.483835Z"
+    },
     {
       "id": "ce2159065770c7ed9040dd91edc3745f0fb647f033df75fd6695ee95df0e85b9",
       "company": "Ethio Telecom",
@@ -8240,29 +8262,6 @@
       "image": null,
       "text": "🏷️ Private Sector | Executive\n\n🏢 Company: Organic Liquid Fertilizer Producing PLC (EcoGreen)\n🏬 About: A manufacturing company producing organic liquid fertilizers, operating under the EcoGreen brand in Ethiopia.\n\n💼 Positions:\n1. Senior Accountant (Finance Head)\n   📍 Location: Addis Ababa, Ethiopia\n   🎓 Requirements:\n   - Minimum 3 years of proven practical experience as a Finance Head, Head of Finance, or equivalent senior financial leadership role\n   - Professional qualification such as ACCA, CPA, CMA, CA or equivalent\n   - Strong expertise in IFRS/IAS financial reporting and accounting standards\n   - Experience in financial modelling, forecasting, and Financial Planning & Analysis (FP&A)\n   - Proven ERP knowledge and experience in ERP transformation or implementation\n   - Advanced Excel skills; Power BI or similar tools are an advantage\n   - Understanding of manufacturing finance, production costing, inventory, and unit economics\n   - Demonstrated cash‑flow and working‑capital management capability\n   - Strategic thinking and business‑partnering skills\n   - Leadership experience building accountable finance teams\n   - High integrity and ability to challenge senior management when needed\n   - Preferred experience in manufacturing, agricultural inputs, fertilizer production, FMCG, or related sectors\n\n📝 Description: The Finance Head will build strong financial systems, drive business performance, and translate financial data into actionable business decisions to support EcoGreen’s growth.\n\n📅 Deadline: December 30th, 2026\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: ecogreenagr@gmail.com",
       "posted": "2026-12-18T04:43:14.573350Z"
-    },
-    {
-      "id": "9443e0ce183795f020d6a18e688083f2c5029079eb46861c688a11ed5ae05de6",
-      "company": "CESVI",
-      "about": "CESVI is an international non-governmental organization that implements humanitarian and development projects worldwide.",
-      "positions": [
-        "Field Finance Officer"
-      ],
-      "category": [
-        "NGO / International",
-        "Banking & Finance"
-      ],
-      "deadline": "Dec 22, 2026",
-      "link": "https://ethiojobs.net/job/lUxoL4FQdx-field-finance-officer",
-      "contact": "",
-      "application_method": "Apply on EthioJobs",
-      "apply_type": "link",
-      "apply_value": "https://ethiojobs.net/job/lUxoL4FQdx-field-finance-officer",
-      "apply_href": "https://ethiojobs.net/job/lUxoL4FQdx-field-finance-officer",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/9443e0ce183795f020d6a18e688083f2c5029079eb46861c688a11ed5ae05de6.jpg",
-      "text": "🏷️ NGO / International\n\n🏢 Company: CESVI\n🏬 About: CESVI is an international non-governmental organization that implements humanitarian and development projects worldwide.\n\n💼 Positions:\n1. Field Finance Officer\n   📍 Location: Gode\n   🎓 Requirements:\n   - University degree in accounting, finance, economics, business administration or a related field\n   - At least three years of relevant accounting or finance experience, including support for humanitarian or development projects within NGOs/INGOs\n   - Experience in bookkeeping, cash and bank reconciliations, payment processing, budget monitoring, financial reporting and supporting documentation\n   - Good understanding of donor financial requirements, internal controls, procurement documentation, and Ethiopian tax and payroll regulations\n   - Proficiency in accounting software and Microsoft Excel, including formulas, reconciliations, and financial data analysis\n   - High level of integrity, accuracy, confidentiality, and attention to detail\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 22, 2026\n\n📝 Application Method: Apply on EthioJobs\n🔗 Link: https://ethiojobs.net/job/lUxoL4FQdx-field-finance-officer",
-      "posted": "2026-12-18T04:42:56.933527Z"
     }
   ]
 }
