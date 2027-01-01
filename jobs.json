@@ -1,6 +1,29 @@
 {
-  "updated": "2027-01-01T11:37:26.243921Z",
+  "updated": "2027-01-01T11:38:20.826090Z",
   "jobs": [
+    {
+      "id": "eecde2e2da5be94d8bb4a33d9c1436375dd69c504c3bea155efdd6fbe67caec9",
+      "company": "Cobuild Solutions",
+      "about": "Cobuild Solutions is a private company operating in Ethiopia's FMCG manufacturing sector, producing food products such as potato chips.",
+      "positions": [
+        "Laboratory Technician (Laboratorist)",
+        "Production Supervisor – Afri Chips Manufacturing"
+      ],
+      "category": [
+        "Construction & Engineering"
+      ],
+      "deadline": "Jan 06, 2027",
+      "link": "https://t.me/sikiih",
+      "contact": "",
+      "application_method": "Apply using the link below",
+      "apply_type": "telegram",
+      "apply_value": "https://t.me/sikiih",
+      "apply_href": "https://t.me/sikiih",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/eecde2e2da5be94d8bb4a33d9c1436375dd69c504c3bea155efdd6fbe67caec9.jpg",
+      "text": "🏷️ Construction & Engineering\n\n🏢 Company: Cobuild Solutions\n🏬 About: Cobuild Solutions is a private company operating in Ethiopia's FMCG manufacturing sector, producing food products such as potato chips.\n\n💼 Positions:\n1. Laboratory Technician (Laboratorist)\n   📍 Location: Addis Ababa (Estimated)\n   🎓 Requirements:\n   - Bachelor’s degree or diploma in Food Science and Technology, Food Engineering, Chemistry, Biology, Microbiology, or a related field\n   - Minimum 3 years of relevant experience in potato chips manufacturing\n   - Practical experience in food quality control and laboratory testing\n   - Additional training in food quality control, laboratory testing, or food safety is an advantage\n\n2. Production Supervisor – Afri Chips Manufacturing\n   📍 Location: Bulbula Integrated Industry Park, Addis Ababa (Estimated)\n   🎓 Requirements:\n   - Bachelor’s degree or diploma in Food Science, Food Technology, Industrial Engineering, Manufacturing, or a related field\n   - At least 5 years of relevant work experience\n   - Experience in potato chips manufacturing is required\n\n💰 Salary: Negotiable (housing included)\n📅 Deadline: Jan 06, 2027\n📝 Application Method: Apply using the link below\n🔗 Link: https://t.me/sikiih",
+      "posted": "2027-01-01T11:38:17.057240Z"
+    },
     {
       "id": "73b18bda1b76e3594795ab14b746bf7a480cb8a86766061e9848d4f02770b7a1",
       "company": "Ana Trading Group PLC",
@@ -7961,28 +7984,6 @@
       "image": null,
       "text": "🏷️ Private Sector\n\n🏢 Company: Baijia Ceramic Manufacturing Co., Ltd\n🏬 About: A ceramic manufacturing company operating in Ethiopia.\n\n💼 Positions:\n1. Human Resource Specialist\n   📍 Location: Amhara Region, North Shewa Tulefa\n   🎓 Requirements:\n   - Relevant HR work experience\n   - Good knowledge of Ethiopian labor law\n   - Creativity\n   - Strong coordination and networking skills\n   - Female candidates only\n\n📝 Description: Manage employee recruitment, selection and hiring processes, prepare employment contracts and personal documents, and handle employee complaints.\n\n📅 Deadline: January 9th, 2027\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: etabezgeremew53@gmail.com",
       "posted": "2026-12-11T14:30:04.489138Z"
-    },
-    {
-      "id": "d9a6f9fbd84e9f932dd2d98ef35ba6fce64f4dd79b34aa69c6176557a52a04bb",
-      "company": "Individual/Private Employer",
-      "about": "A private employer operating in the furniture retail sector in Ethiopia.",
-      "positions": [
-        "Furniture Sales Representative"
-      ],
-      "category": [
-        "Private Sector"
-      ],
-      "deadline": "",
-      "link": "",
-      "contact": "251984217657",
-      "application_method": "",
-      "apply_type": "phone",
-      "apply_value": "251984217657",
-      "apply_href": "tel:251984217657",
-      "source_url": "",
-      "image": null,
-      "text": "🏷️ Private Sector\n\n🏢 Company: Individual/Private Employer\n🏬 About: A private employer operating in the furniture retail sector in Ethiopia.\n\n💼 Positions:\n1. Furniture Sales Representative\n   📍 Location: Meskel Falawer newspaper area\n   🎓 Requirements:\n   - Minimum 2 years experience in furniture sales.\n   - Strong customer service and sales skills.\n   - Ability to work diligently to achieve sales targets.\n   - Ability to clearly explain product features, quality, and price.\n   - Team‑player, reliable and responsible.\n   - Ability to understand customer needs and recommend appropriate furniture products.\n\n📝 Description: Responsible for presenting and selling furniture to customers, acquiring new clients, meeting sales targets, building strong customer relationships, and providing feedback for product and service improvements.\n\n📞 Contact: 251984217657",
-      "posted": "2026-12-11T14:23:32.179439Z"
     }
   ]
 }
