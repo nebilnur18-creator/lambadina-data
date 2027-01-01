@@ -1,6 +1,29 @@
 {
-  "updated": "2027-01-01T12:01:33.730911Z",
+  "updated": "2027-01-01T12:01:58.534743Z",
   "jobs": [
+    {
+      "id": "5249f2dee89655dd1de434b117543a11e0cdca9346dd239896e0849dbf61b88f",
+      "company": "Repi Soap & Detergent PLC",
+      "about": "A public limited company manufacturing soap and detergent products in Ethiopia.",
+      "positions": [
+        "Senior IT Administrator"
+      ],
+      "category": [
+        "Construction & Engineering",
+        "Technology & IT"
+      ],
+      "deadline": "Jan 15, 2027",
+      "link": "",
+      "contact": "hana.seyum@et.wilmar-intl.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "hana.seyum@et.wilmar-intl.com",
+      "apply_href": "mailto:hana.seyum@et.wilmar-intl.com",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/5249f2dee89655dd1de434b117543a11e0cdca9346dd239896e0849dbf61b88f.jpg",
+      "text": "🏷️ Technology & IT | Private Sector\n\n🏢 Company: Repi Soap & Detergent PLC\n🏬 About: A public limited company manufacturing soap and detergent products in Ethiopia.\n\n💼 Positions:\n1. Senior IT Administrator\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s Degree in Computer Science, Computer Engineering, Communications Engineering, Software Engineering, Information Technology, Information Systems, or a related field\n   - Minimum of 5 years of relevant experience in IT infrastructure administration, system and network support, IT helpdesk operations, and business application support\n   - At least 2 years of experience in a senior role\n\n📊 Vacancy Count: 1\n📅 Deadline: Jan 15, 2027\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: hana.seyum@et.wilmar-intl.com",
+      "posted": "2027-01-01T12:01:53.574452Z"
+    },
     {
       "id": "451bee4f98dbaccd863c9a05130bd30a28e5e49a9b1c63e846cc1988e32facf0",
       "company": "Century Addis Construction Pvt.Ltd.Co",
@@ -7962,29 +7985,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/c88cc8921a5bec2649ff962d03a98b0cac4814f7ae66b11a508e94585ab3815e.jpg",
       "text": "🏷️ Healthcare\n\n🏢 Company: MeQrez Health services\n🏬 About: MeQrez Health Services is a private healthcare provider offering medical services in Ethiopia.\n\n💼 Positions:\n1. Internal Medicine Medical Specialist\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Medical Specialty with active license\n   - 1-3 years of experience (Junior Level)\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 24, 2026\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: hrd@meqrezhealth.com.et",
       "posted": "2026-12-17T15:59:56.057296Z"
-    },
-    {
-      "id": "541d5b0614090f99a17622dcefee4db167314fd4bc4031bcd03c73e3e85a2976",
-      "company": "Ethio Friends Foundation for Refugees",
-      "about": "An Ethiopian non‑governmental organization dedicated to supporting refugees and displaced communities through humanitarian programs.",
-      "positions": [
-        "Media and Communications Officer"
-      ],
-      "category": [
-        "NGO / International",
-        "Technology & IT"
-      ],
-      "deadline": "Dec 24, 2026",
-      "link": "",
-      "contact": "ethiofriendsfoundation@gmail.com",
-      "application_method": "Send your CV/application via email",
-      "apply_type": "email",
-      "apply_value": "ethiofriendsfoundation@gmail.com",
-      "apply_href": "mailto:ethiofriendsfoundation@gmail.com",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/541d5b0614090f99a17622dcefee4db167314fd4bc4031bcd03c73e3e85a2976.jpg",
-      "text": "🏷️ NGO / International | Executive\n\n🏢 Company: Ethio Friends Foundation for Refugees\n🏬 About: An Ethiopian non‑governmental organization dedicated to supporting refugees and displaced communities through humanitarian programs.\n\n💼 Positions:\n1. Media and Communications Officer\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree in Journalism, Mass Communication, Media Studies, Film Production, Multimedia, Digital Communications, or a related field.\n   - At least 3 years of professional experience in media production, photography, videography, digital communications, or social media management.\n   - Demonstrated experience in professional photography and video production.\n   - Proven experience managing organizational or institutional social media accounts.\n   - Experience producing documentaries, promotional videos, interviews, and digital storytelling content.\n   - Experience working with NGOs, humanitarian organizations, development programmes, or community‑based organizations.\n\n📍 Location: Addis Ababa\n📅 Deadline: Dec 24, 2026\n📊 Vacancy Count: 1\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: ethiofriendsfoundation@gmail.com",
-      "posted": "2026-12-17T15:59:40.457446Z"
     }
   ]
 }
