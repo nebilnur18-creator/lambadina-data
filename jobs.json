@@ -1,6 +1,29 @@
 {
-  "updated": "2027-01-01T11:42:21.604237Z",
+  "updated": "2027-01-01T11:42:51.958585Z",
   "jobs": [
+    {
+      "id": "e35476fcf2118829cc5384e444a7e99b8cc7e5893115ea78f2602af11c1f9470",
+      "company": "Beta Technology and solution S.C.",
+      "about": "A private technology company providing IT solutions and services in Ethiopia.",
+      "positions": [
+        "Senior Security Engineer, Security Architecture and Design (DevOps Engineer)"
+      ],
+      "category": [
+        "Construction & Engineering",
+        "Technology & IT"
+      ],
+      "deadline": "Jan 05, 2027",
+      "link": "",
+      "contact": "info@betatechhub.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "info@betatechhub.com",
+      "apply_href": "mailto:info@betatechhub.com",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/e35476fcf2118829cc5384e444a7e99b8cc7e5893115ea78f2602af11c1f9470.jpg",
+      "text": "🏷️ Technology & IT | Private Sector\n\n🏢 Company: Beta Technology and solution S.C.\n🏬 About: A private technology company providing IT solutions and services in Ethiopia.\n\n💼 Positions:\n1. Senior Security Engineer, Security Architecture and Design (DevOps Engineer)\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - B.Sc. or M.Sc. in Computer Science, Cybersecurity, Information Technology, Information Systems, or related field\n   - Minimum 5 years experience in security engineering or architecture\n   - Expert scripting and automation (Python, Bash, PowerShell)\n   - Advanced CI/CD pipeline design and implementation (Jenkins, GitLab CI/CD, Azure DevOps)\n   - Deep knowledge of container orchestration and management (Docker, Kubernetes)\n   - Proficient in Infrastructure as Code (Terraform, Ansible, CloudFormation)\n   - Strong cloud platform expertise (AWS, Azure, GCP) with focus on secure architectures\n   - Experience integrating security scanning tools into development pipelines\n\n📊 Vacancy Count: 1\n📅 Deadline: Jan 05, 2027\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: info@betatechhub.com",
+      "posted": "2027-01-01T11:42:49.325427Z"
+    },
     {
       "id": "3290cb11a9fca0afe3e75cbc183ca4c1a87d59fbc76ca97bf235a32a4cf3960b",
       "company": "Glorious PLC",
@@ -7969,28 +7992,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/4e00f24ff3bf55a0c7304726d9218e6ce668ecd5c79b4f8fbd6eeed6fc8f2b01.jpg",
       "text": "🏷️ Education | NGO / International\n\n🏢 Company: Kelem International School (KIS)\n🏬 About: Kelem International School (KIS) is an international K-12 school in Addis Ababa offering a Swedish‑based curriculum.\n\n💼 Positions:\n1. Learning Support Teacher / Assistant – Middle & High School\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - BSc/MSc in Psychology or related fields\n   - Minimum 5 years of relevant experience\n   - Experience in learning support or similar role, preferably in an international school\n   - Strong knowledge of curriculum development and alignment processes\n   - Familiarity with childcare and special needs education\n   - Excellent interpersonal and communication skills for collaboration with faculty, parents, and students\n   - Ability to train and support faculty, adapting instructional strategies to diverse learning needs\n   - Strong organizational and documentation skills\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 26, 2026\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: hr@scsaddis.com",
       "posted": "2026-12-17T15:50:21.443823Z"
-    },
-    {
-      "id": "d9330427f2c7e90ccdbc948ce81726985d1faa38543db4edec2aa20768462b09",
-      "company": "Miyane Trading",
-      "about": "Miyane Trading is a private company operating in the garment textile sector in Ethiopia.",
-      "positions": [
-        "Garment Textile Worker"
-      ],
-      "category": [
-        "Private Sector"
-      ],
-      "deadline": "",
-      "link": "https://t.me/melat_nigussie_16/2803",
-      "contact": "",
-      "application_method": "Send CV to the Telegram username @miriam_seble",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/melat_nigussie_16/2803",
-      "apply_href": "https://t.me/melat_nigussie_16/2803",
-      "source_url": "",
-      "image": null,
-      "text": "🏷️ Private Sector\n\n🏢 Company: Miyane Trading\n🏬 About: Miyane Trading is a private company operating in the garment textile sector in Ethiopia.\n\n💼 Positions:\n1. Garment Textile Worker\n   📍 Location: Golagol, Addis Ababa\n   🎓 Requirements:\n   - Minimum two years experience in any garment organization\n   - No gender restriction\n   - Preference for candidates residing near the workplace\n\n📝 Application Method: Send CV to the Telegram username @miriam_seble\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/melat_nigussie_16/2803",
-      "posted": "2026-12-11T14:49:54.435011Z"
     }
   ]
 }
