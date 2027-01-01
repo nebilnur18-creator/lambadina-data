@@ -1,6 +1,29 @@
 {
-  "updated": "2027-01-01T11:35:26.748267Z",
+  "updated": "2027-01-01T11:36:09.495007Z",
   "jobs": [
+    {
+      "id": "c2f51840fc50fddde48032790e4500986c8a2b83abbb7030b57ee90ecad997bd",
+      "company": "Earth Core Trading PLC",
+      "about": "Earth Core Trading PLC is a private trading company operating in Ethiopia.",
+      "positions": [
+        "Office Transport Service Driver",
+        "Motorcyclist"
+      ],
+      "category": [
+        "Logistics & Supply Chain"
+      ],
+      "deadline": "Jan 09, 2027",
+      "link": "",
+      "contact": "earthcoret@gmail.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "earthcoret@gmail.com",
+      "apply_href": "mailto:earthcoret@gmail.com",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/c2f51840fc50fddde48032790e4500986c8a2b83abbb7030b57ee90ecad997bd.jpg",
+      "text": "🏷️ Logistics & Supply Chain\n\n🏢 Company: Earth Core Trading PLC  \n🏬 About: Earth Core Trading PLC is a private trading company operating in Ethiopia.  \n\n💼 Positions:  \n1. Office Transport Service Driver  \n   📍 Location: Addis Ababa (Estimated)  \n   🎓 Requirements:  \n   - Completed 10th or 12th grade with Grade 3/public 1 valid driving license  \n   - 2–4 years of professional driving experience  \n   - Experience as a liaison officer is preferred  \n\n2. Motorcyclist  \n   📍 Location: Addis Ababa (Estimated)  \n   🎓 Requirements:  \n   - Completed 10th or 12th grade with Grade 3/public 1 valid driving license  \n   - 2–4 years of professional driving experience  \n   - Experience as a liaison officer is preferred  \n\n📅 Deadline: Jan 09, 2027  \n\n📝 Application Method: Send your CV/application via email  \n📞 Contact: earthcoret@gmail.com",
+      "posted": "2027-01-01T11:36:06.104174Z"
+    },
     {
       "id": "3ff8bd74953fde05a9c66fbb3d887ec9d01a5e8ca068ebced924473edd3a7620",
       "company": "Elegance Import and Export PLC (Yango Elegance)",
@@ -7961,47 +7984,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/f331784687ae2fa0367f7ad58296edeec8a1ac6d6f6eb05aa7c23efeb88ee97e.jpg",
       "text": "🏷️ Private Sector\n\n🏢 Company: AWASH YANGO\n🏬 About: A private company operating in the consulting and training sector in Ethiopia.\n\n💼 Positions:\n1. Remote Call Operator\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Good communication and interpersonal skills\n   - Strong organizational and coordination abilities\n   - Honesty, commitment, and professional work ethics\n   - Relevant qualifications and experience are an advantage\n   - Ability to work under pressure and meet targets\n\n📊 Vacancy Count: 1\n📅 Deadline: Jan 11, 2027\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_589389",
       "posted": "2026-12-11T14:22:51.857516Z"
-    },
-    {
-      "id": "986be8d54cc1c5674de247d0146698536705e3783057b8271d2c834a8c442fa0",
-      "type": "opportunity",
-      "company": "Alenelachehu Charitable Organization",
-      "positions": [
-        "Sexual Violence Panel Discussion – Addis Ababa"
-      ],
-      "title": "Sexual Violence Panel Discussion – Addis Ababa",
-      "organizer": "Alenelachehu Charitable Organization",
-      "about": "Insightful panel on psychological, social, and behavioral factors of sexual violence, part of 16 Days of Activism.",
-      "category": [
-        "Competition & Award"
-      ],
-      "benefits": [
-        "Network with mental‑health and research experts",
-        "Learn evidence‑based prevention strategies",
-        "Hear lived‑experience stories",
-        "Explore positive masculinity concepts",
-        "Understand gender‑equality approaches"
-      ],
-      "eligibility": [
-        "Anyone interested in gender equality & human rights",
-        "Students, professionals, community members",
-        "Interest in psychology, mental health, social research"
-      ],
-      "location": "Addis Ababa, Ethiopia (Jazz Coffee, Mekanisa)",
-      "funding": "free",
-      "duration": "3 hours",
-      "deadline": "",
-      "application_method": "Apply by filling out the Google Form",
-      "link": "https://forms.gle/SuvzX89wEKW4668K8",
-      "contact": "",
-      "apply_type": "form",
-      "apply_value": "https://forms.gle/SuvzX89wEKW4668K8",
-      "apply_href": "https://forms.gle/SuvzX89wEKW4668K8",
-      "source_url": "",
-      "telegram_post": "https://t.me/opportunity_alerts/3167",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/986be8d54cc1c5674de247d0146698536705e3783057b8271d2c834a8c442fa0.jpg",
-      "text": "🏷️ Conference & Event\n\n🎓 Title: Sexual Violence Panel Discussion – Addis Ababa  \n🏫 Organizer: Alenelachehu Charitable Organization  \n📖 About: Insightful panel on psychological, social, and behavioral factors of sexual violence, part of 16 Days of Activism.  \n🎁 Benefits:  \n- Network with mental‑health and research experts  \n- Learn evidence‑based prevention strategies  \n- Hear lived‑experience stories  \n- Explore positive masculinity concepts  \n- Understand gender‑equality approaches  \n✅ Eligibility:  \n- Anyone interested in gender equality & human rights  \n- Students, professionals, community members  \n- Interest in psychology, mental health, social research  \n🌍 Location: Addis Ababa, Ethiopia (Jazz Coffee, Mekanisa)  \n💰 Funding: free  \n⏳ Duration: 3 hours\n\n📝 Application Method: Apply by filling out the Google Form\n🔗 Link: https://forms.gle/SuvzX89wEKW4668K8",
-      "posted": "2026-12-11T14:12:00.013948Z"
     }
   ]
 }
