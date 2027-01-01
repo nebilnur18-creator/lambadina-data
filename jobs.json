@@ -1,6 +1,28 @@
 {
-  "updated": "2027-01-01T11:40:20.630624Z",
+  "updated": "2027-01-01T11:41:57.012677Z",
   "jobs": [
+    {
+      "id": "0a2b655e694be7e22ec6d911035072437b81948f4fa6634962bef9f2f48c6384",
+      "company": "BITMAS General Trading PLC",
+      "about": "BITMAS General Trading PLC is a private trading company in Ethiopia that deals in consumer goods such as cosmetics and jewelry.",
+      "positions": [
+        "Cosmo and Jewelry Shop Sales"
+      ],
+      "category": [
+        "Private Sector"
+      ],
+      "deadline": "Jan 06, 2027",
+      "link": "",
+      "contact": "dereje.bitmasplc@gmail.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "dereje.bitmasplc@gmail.com",
+      "apply_href": "mailto:dereje.bitmasplc@gmail.com",
+      "source_url": "",
+      "image": null,
+      "text": "🏷️ Private Sector\n\n🏢 Company: BITMAS General Trading PLC\n🏬 About: BITMAS General Trading PLC is a private trading company in Ethiopia that deals in consumer goods such as cosmetics and jewelry.\n\n💼 Positions:\n1. Cosmo and Jewelry Shop Sales\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - At least 1 year of proven experience in cosmetics or retail sales, preferably including jewelry or souvenir shops\n   - Strong knowledge of beauty products, perfumes, and skincare brands\n   - Basic understanding of jewelry types, local handmade crafts, and tourist‑oriented goods\n   - Excellent customer service and communication skills\n   - Presentable, reliable, and approachable personality\n   - Willingness to work flexible hours including evenings, weekends, and holidays\n   - Sex: optional (female)\n\n💰 Salary: Negotiable and attractive\n📝 Description: Responsible for selling cosmetics, beauty products, and jewelry, delivering excellent customer service, and maintaining an appealing store environment.\n📊 Vacancy Count: 1\n📅 Deadline: Jan 06, 2027\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: dereje.bitmasplc@gmail.com",
+      "posted": "2027-01-01T11:41:53.951680Z"
+    },
     {
       "id": "328ab924acbb769112724c49f185dd4601c908ab3fb2861717a7920729324a34",
       "company": "Ethio-Empretecos SACCO",
@@ -7964,28 +7986,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/3e817a76c978a701b48d037b4b78fa75a66bdaa4e7729722ed8de844fec4534a.jpg",
       "text": "🏷️ NGO / International | Fresh Graduate\n\n🏢 Company: UNHCR\n🏬 About: UNHCR is the United Nations agency mandated to protect and support refugees worldwide.\n\n💼 Positions:\n1. Partnerships and Innovations Intern\n   🎓 Requirements:\n   - Recent graduate (within two years) with an undergraduate or graduate degree from an IAU/UNESCO‑accredited institution.\n   - Completed at least three years of undergraduate study in a field relevant to UNHCR.\n   - Relevant fields include Business, Economics, Development Studies, ICT, Data Science, AI, Public Policy, Social Sciences, Communications, Agriculture, Environmental Studies, or related disciplines.\n\n📝 Description: Internship focusing on partnerships and innovation initiatives within UNHCR.\n💼 Employment Type: Internship\n📅 Deadline: December 19, 2026\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://ethiojobshub.com/unhcr-intern-vacancy/",
       "posted": "2026-12-11T14:49:39.747274Z"
-    },
-    {
-      "id": "c11e562a01913eeee7ea9221e1ccf8d6159bb23fc43a9a84fb1dc72ee9765b45",
-      "company": "Amazing Promotion and Events",
-      "about": "A private company specializing in promotion and event management services.",
-      "positions": [
-        "Marketing and Sales Specialist"
-      ],
-      "category": [
-        "Private Sector"
-      ],
-      "deadline": "",
-      "link": "",
-      "contact": "hiwot3442@gmail.com",
-      "application_method": "Send your CV/application via email",
-      "apply_type": "email",
-      "apply_value": "hiwot3442@gmail.com",
-      "apply_href": "mailto:hiwot3442@gmail.com",
-      "source_url": "",
-      "image": null,
-      "text": "🏷️ Private Sector\n\n🏢 Company: Amazing Promotion and Events\n🏬 About: A private company specializing in promotion and event management services.\n\n💼 Positions:\n1. Marketing and Sales Specialist\n   🎓 Requirements:\n   - Bachelor’s degree in Marketing or Sales.\n   - Minimum of one year relevant work experience.\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: hiwot3442@gmail.com",
-      "posted": "2026-12-11T14:49:05.816684Z"
     }
   ]
 }
