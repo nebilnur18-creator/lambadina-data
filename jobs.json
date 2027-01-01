@@ -1,6 +1,29 @@
 {
-  "updated": "2027-01-01T12:34:08.834101Z",
+  "updated": "2027-01-01T12:36:28.882561Z",
   "jobs": [
+    {
+      "id": "d98f08deccc7ea1a7eadbabdfa9d54fd0cba6e3938ef74d257abc39784f41d67",
+      "company": "East Africa Bottling Share Company - Coca Cola Company",
+      "about": "A bottling partner of The Coca‑Cola Company operating in Ethiopia, producing and distributing beverage brands nationwide.",
+      "positions": [
+        "Talent Acceleration and Projects",
+        "Learning and Development Specialist"
+      ],
+      "category": [
+        "NGO / International"
+      ],
+      "deadline": "",
+      "link": "",
+      "contact": "globalhotline@oneacrefund.org",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "globalhotline@oneacrefund.org",
+      "apply_href": "mailto:globalhotline@oneacrefund.org",
+      "source_url": "https://harmeejobs.com",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/d98f08deccc7ea1a7eadbabdfa9d54fd0cba6e3938ef74d257abc39784f41d67.jpg",
+      "text": "🏷️ Private Sector\n\n🏢 Company: East Africa Bottling Share Company - Coca Cola Company\n🏬 About: A bottling partner of The Coca‑Cola Company operating in Ethiopia, producing and distributing beverage brands nationwide.\n\n💼 Positions:\n1. Talent Acceleration and Projects\n   📍 Location: Addis Ababa (Estimated)\n   🎓 Requirements:\n   - Bachelor’s degree in Human Resource Management, Human Resources, Business Administration, Industrial Psychology, or a related field.\n\n2. Learning and Development Specialist\n   📍 Location: Addis Ababa (Estimated)\n   🎓 Requirements:\n   - Bachelor’s degree in Human Resource Management, Human Resources, Business Administration, Industrial Psychology, or a related field.\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: globalhotline@oneacrefund.org",
+      "posted": "2027-01-01T12:36:16.913377Z"
+    },
     {
       "id": "1a51bb29860c6b41de1d659d08c218ea5cf0ddfc121923ecfa39b29103ed4b13",
       "company": "The Children’s Investment Fund Foundation (CIFF)",
@@ -8230,28 +8253,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/29903e50e60001af4c2ad6dc43c5c78b6f7f1c7223ef5414fba6a99415583cd5.jpg",
       "text": "🏷️ Private Sector\n\n🏢 Company: Ethio Impact Consulting\n🏬 About: Ethio Impact Consulting is a private consulting firm offering advisory services in human resources and development projects across Ethiopia.\n\n💼 Positions:\n1. Placement Officer\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Diploma or Bachelor's degree in Human Resource Management, Business Administration, Management, Marketing, Social Sciences, or related fields.\n   - At least one year of experience in recruitment, HR, employment placement, sales, marketing, or employer engagement.\n   - Experience with youth employment, livelihood, or skills development projects is an advantage.\n   - Good understanding of the Addis Ababa employment market.\n   - Excellent communication and interpersonal skills.\n   - Strong networking and employer engagement abilities.\n   - Good negotiation and coordination skills.\n   - Ability to identify employment opportunities and match candidates with suitable positions.\n   - Strong reporting and documentation skills.\n   - Ability to conduct field visits and work independently.\n\n📍 Location: Addis Ababa\n📝 Description: The Placement Officer will manage recruitment processes, engage employers, and match candidates to suitable job opportunities, supporting youth employment initiatives.\n📊 Vacancy Count: 1\n📅 Deadline: Dec 26, 2026\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_589932",
       "posted": "2026-12-18T04:42:08.607615Z"
-    },
-    {
-      "id": "1e6ba87a47d1e8e6064e69cf18ca0ce3032ac4422513b9d407e1db6d82ef2db1",
-      "company": "Alvima Foods Complex PLC",
-      "about": "A private company operating in the food manufacturing sector in Ethiopia.",
-      "positions": [
-        "Sales Representative"
-      ],
-      "category": [
-        "Private Sector"
-      ],
-      "deadline": "Dec 22, 2026",
-      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_589931",
-      "contact": "",
-      "application_method": "Open the vacancy on the job site",
-      "apply_type": "bot_link",
-      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_589931",
-      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_589931",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/1e6ba87a47d1e8e6064e69cf18ca0ce3032ac4422513b9d407e1db6d82ef2db1.jpg",
-      "text": "🏷️ Private Sector\n\n🏢 Company: Alvima Foods Complex PLC\n🏬 About: A private company operating in the food manufacturing sector in Ethiopia.\n\n💼 Positions:\n1. Sales Representative\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - BA degree in Marketing and Sales, Marketing Management, Accounting, or a related field.\n   - Minimum 2 years of experience, preferably in a food manufacturing or water bottling industry.\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 22, 2026\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_589931",
-      "posted": "2026-12-18T04:41:51.596660Z"
     }
   ]
 }
