@@ -1,6 +1,33 @@
 {
-  "updated": "2027-01-01T11:41:57.012677Z",
+  "updated": "2027-01-01T11:42:21.604237Z",
   "jobs": [
+    {
+      "id": "3290cb11a9fca0afe3e75cbc183ca4c1a87d59fbc76ca97bf235a32a4cf3960b",
+      "company": "Glorious PLC",
+      "about": "Glorious PLC is a private Ethiopian company engaged in import, wholesale, and sales operations.",
+      "positions": [
+        "Import Officer",
+        "Wholesale Officer",
+        "Warehouse (Store Head)",
+        "Assistant Manager",
+        "Sales Head"
+      ],
+      "category": [
+        "Logistics & Supply Chain",
+        "Executive"
+      ],
+      "deadline": "January 13, 2027",
+      "link": "",
+      "contact": "kidist.m@glorious-plc.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "kidist.m@glorious-plc.com",
+      "apply_href": "mailto:kidist.m@glorious-plc.com",
+      "source_url": "https://ethiojobshub.com/glorious-plc-job-vacancy-2027/",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/3290cb11a9fca0afe3e75cbc183ca4c1a87d59fbc76ca97bf235a32a4cf3960b.jpg",
+      "text": "🏷️ Logistics & Supply Chain | Executive\n\n🏢 Company: Glorious PLC\n🏬 About: Glorious PLC is a private Ethiopian company engaged in import, wholesale, and sales operations.\n\n💼 Positions:\n1. Import Officer\n   📍 Location: Addis Ababa (Estimated)\n   🎓 Requirements:\n   - BA degree in Supply Chain Management, Logistics, International Trade, or a related field\n   - 2–3 years of experience in import operations and customs clearance\n2. Wholesale Officer\n   📍 Location: Addis Ababa (Estimated)\n   🎓 Requirements:\n   - BA degree in Marketing, Sales Management, Business Administration, or a related field\n   - 2–3 years of experience in wholesale, B2B sales, or distribution\n3. Warehouse (Store Head)\n   📍 Location: Addis Ababa (Estimated)\n   🎓 Requirements:\n   - BA degree or Diploma in Logistics, Supply Chain Management, Materials Management, or a related field\n   - 3–4 years of experience in warehouse management or as a Store Head\n4. Assistant Manager\n   📍 Location: Addis Ababa (Estimated)\n   🎓 Requirements:\n   - BA degree in Business Administration, Management, or a related field\n   - 3–5 years of experience in office administration, executive support, or a similar management role\n5. Sales Head\n   📍 Location: Addis Ababa (Estimated)\n   🎓 Requirements:\n   - BA/MA degree in Marketing, Business Administration, or a related field\n   - Minimum 5 years of experience in sales, including at least 2 years in a leadership role\n\n📅 Deadline: January 13, 2027\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: kidist.m@glorious-plc.com",
+      "posted": "2027-01-01T11:42:18.156571Z"
+    },
     {
       "id": "0a2b655e694be7e22ec6d911035072437b81948f4fa6634962bef9f2f48c6384",
       "company": "BITMAS General Trading PLC",
@@ -7964,28 +7991,6 @@
       "image": null,
       "text": "🏷️ Private Sector\n\n🏢 Company: Miyane Trading\n🏬 About: Miyane Trading is a private company operating in the garment textile sector in Ethiopia.\n\n💼 Positions:\n1. Garment Textile Worker\n   📍 Location: Golagol, Addis Ababa\n   🎓 Requirements:\n   - Minimum two years experience in any garment organization\n   - No gender restriction\n   - Preference for candidates residing near the workplace\n\n📝 Application Method: Send CV to the Telegram username @miriam_seble\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/melat_nigussie_16/2803",
       "posted": "2026-12-11T14:49:54.435011Z"
-    },
-    {
-      "id": "3e817a76c978a701b48d037b4b78fa75a66bdaa4e7729722ed8de844fec4534a",
-      "company": "UNHCR",
-      "about": "UNHCR is the United Nations agency mandated to protect and support refugees worldwide.",
-      "positions": [
-        "Partnerships and Innovations Intern"
-      ],
-      "category": [
-        "Education"
-      ],
-      "deadline": "December 19, 2026",
-      "link": "https://ethiojobshub.com/unhcr-intern-vacancy/",
-      "contact": "",
-      "application_method": "Apply via source job page",
-      "apply_type": "link",
-      "apply_value": "https://ethiojobshub.com/unhcr-intern-vacancy/",
-      "apply_href": "https://ethiojobshub.com/unhcr-intern-vacancy/",
-      "source_url": "https://ethiojobshub.com/unhcr-intern-vacancy/",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/3e817a76c978a701b48d037b4b78fa75a66bdaa4e7729722ed8de844fec4534a.jpg",
-      "text": "🏷️ NGO / International | Fresh Graduate\n\n🏢 Company: UNHCR\n🏬 About: UNHCR is the United Nations agency mandated to protect and support refugees worldwide.\n\n💼 Positions:\n1. Partnerships and Innovations Intern\n   🎓 Requirements:\n   - Recent graduate (within two years) with an undergraduate or graduate degree from an IAU/UNESCO‑accredited institution.\n   - Completed at least three years of undergraduate study in a field relevant to UNHCR.\n   - Relevant fields include Business, Economics, Development Studies, ICT, Data Science, AI, Public Policy, Social Sciences, Communications, Agriculture, Environmental Studies, or related disciplines.\n\n📝 Description: Internship focusing on partnerships and innovation initiatives within UNHCR.\n💼 Employment Type: Internship\n📅 Deadline: December 19, 2026\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://ethiojobshub.com/unhcr-intern-vacancy/",
-      "posted": "2026-12-11T14:49:39.747274Z"
     }
   ]
 }
