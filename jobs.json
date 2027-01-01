@@ -1,6 +1,28 @@
 {
-  "updated": "2027-01-01T11:38:51.769953Z",
+  "updated": "2027-01-01T11:39:41.354427Z",
   "jobs": [
+    {
+      "id": "d75926d71075514d2f8bc373e16bd389e479ff7988b32b48ee2db303bdf6601d",
+      "company": "Ethio-Asian Industries S.C.",
+      "about": "Ethio-Asian Industries S.C. is a private manufacturing company operating in Ethiopia.",
+      "positions": [
+        "Finished goods Storekeeper"
+      ],
+      "category": [
+        "Technology & IT"
+      ],
+      "deadline": "Jan 31, 2027",
+      "link": "",
+      "contact": "andarge.k@ethioasian.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "andarge.k@ethioasian.com",
+      "apply_href": "mailto:andarge.k@ethioasian.com",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/d75926d71075514d2f8bc373e16bd389e479ff7988b32b48ee2db303bdf6601d.jpg",
+      "text": "🏷️ Private Sector\n\n🏢 Company: Ethio-Asian Industries S.C.\n🏬 About: Ethio-Asian Industries S.C. is a private manufacturing company operating in Ethiopia.\n\n💼 Positions:\n1. Finished goods Storekeeper\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Diploma/TVET Level 4 in Management\n   - 4 years experience in procurement/purchasing\n   - Communication skills\n   - Inventory control\n   - Regulatory compliance\n   - Safety procedures\n   - Computer software for data processing\n\n📊 Vacancy Count: 1\n📅 Deadline: Jan 31, 2027\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: andarge.k@ethioasian.com",
+      "posted": "2027-01-01T11:39:24.306761Z"
+    },
     {
       "id": "e533ae610d5a1c7106f6532663c9ef2271f571cdc07ac3d7bf393171ec59debd",
       "company": "Transsion Manufacturing PLC",
@@ -7963,28 +7985,6 @@
       "image": null,
       "text": "🏷️ Private Sector\n\n🏢 Company: EthioChicken\n🏬 About: EthioChicken is a poultry production and distribution company operating in Ethiopia.\n\n💼 Positions:\n1. Accountant (Account Receivable)\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree in Accounting and Finance.\n   - Minimum 1 year of experience in finance, accounts receivable, or related field.\n   - Experience in accounts receivable, sales order processing, and reconciliation (preferred).\n   - Proficiency in Microsoft Dynamics 365 ERP system (preferred).\n   - Competency in Microsoft Excel.\n   - Strong attention to detail and problem‑solving skills.\n   - Strong interpersonal skills for collaboration with internal teams and external customers.\n   - Ability to coordinate multiple tasks and work under pressure.\n   - Excellent communication, analytical, and reporting abilities.\n\n📍 Location: Addis Ababa\n📝 Description: Responsible for customer collections, posting receipts, sales order processing, invoicing, and related duties using the ERP system, ensuring accurate allocation, compliance, and timely issue resolution.\n📅 Deadline: December 16th, 2026\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: careers@ethiochicken.com",
       "posted": "2026-12-11T14:48:34.255195Z"
-    },
-    {
-      "id": "2f24e98acfa694ba3ae21040e77b32e8e1e27985d924c712871f66c753ba64cd",
-      "company": "Addis Ababa Fire and Disaster Management Commission",
-      "about": "A government agency responsible for fire safety, emergency response, and disaster management in Addis Ababa.",
-      "positions": [
-        "Contractor (Various)"
-      ],
-      "category": [
-        "Private Sector"
-      ],
-      "deadline": "",
-      "link": "https://t.me/elelanajobs/25361",
-      "contact": "",
-      "application_method": "See the original vacancy announcement",
-      "apply_type": "original_post",
-      "apply_value": "https://t.me/elelanajobs/25361",
-      "apply_href": "https://t.me/elelanajobs/25361",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/2f24e98acfa694ba3ae21040e77b32e8e1e27985d924c712871f66c753ba64cd.jpg",
-      "text": "🏷️ Government\n\n🏢 Company: Addis Ababa Fire and Disaster Management Commission\n🏬 About: A government agency responsible for fire safety, emergency response, and disaster management in Addis Ababa.\n\n💼 Positions:\n1. Contractor (Various)\n   📍 Location: Addis Ababa\n\n📝 Application Method: See the original vacancy announcement\n🔗 Link: https://t.me/elelanajobs/25361",
-      "posted": "2026-12-11T14:30:38.800403Z"
     }
   ]
 }
