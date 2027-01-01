@@ -1,6 +1,29 @@
 {
-  "updated": "2027-01-01T12:00:57.349544Z",
+  "updated": "2027-01-01T12:01:33.730911Z",
   "jobs": [
+    {
+      "id": "451bee4f98dbaccd863c9a05130bd30a28e5e49a9b1c63e846cc1988e32facf0",
+      "company": "Century Addis Construction Pvt.Ltd.Co",
+      "about": "A private construction company operating in Ethiopia, specializing in building projects and related services.",
+      "positions": [
+        "Batching Plant Manager"
+      ],
+      "category": [
+        "Construction & Engineering",
+        "Executive"
+      ],
+      "deadline": "Jan 11, 2027",
+      "link": "",
+      "contact": "hrd@steelyrmiplc.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "hrd@steelyrmiplc.com",
+      "apply_href": "mailto:hrd@steelyrmiplc.com",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/451bee4f98dbaccd863c9a05130bd30a28e5e49a9b1c63e846cc1988e32facf0.jpg",
+      "text": "🏷️ Construction & Engineering\n\n🏢 Company: Century Addis Construction Pvt.Ltd.Co\n🏬 About: A private construction company operating in Ethiopia, specializing in building projects and related services.\n\n💼 Positions:\n1. Batching Plant Manager\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - MSc/BSc Degree in Civil Engineering, Mechanical Engineering, or related fields\n   - 11–12 years of relevant experience, preferably in ready‑mix concrete production, batching plant operations, equipment management, and quality control\n\n📊 Vacancy Count: 1\n📅 Deadline: Jan 11, 2027\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: hrd@steelyrmiplc.com",
+      "posted": "2027-01-01T12:01:28.932658Z"
+    },
     {
       "id": "965c2e79f8b2df86773171538261494591a9536d5f1ea3536c8a399b21778ca9",
       "company": "Addis Management System PLC",
@@ -7962,28 +7985,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/541d5b0614090f99a17622dcefee4db167314fd4bc4031bcd03c73e3e85a2976.jpg",
       "text": "🏷️ NGO / International | Executive\n\n🏢 Company: Ethio Friends Foundation for Refugees\n🏬 About: An Ethiopian non‑governmental organization dedicated to supporting refugees and displaced communities through humanitarian programs.\n\n💼 Positions:\n1. Media and Communications Officer\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree in Journalism, Mass Communication, Media Studies, Film Production, Multimedia, Digital Communications, or a related field.\n   - At least 3 years of professional experience in media production, photography, videography, digital communications, or social media management.\n   - Demonstrated experience in professional photography and video production.\n   - Proven experience managing organizational or institutional social media accounts.\n   - Experience producing documentaries, promotional videos, interviews, and digital storytelling content.\n   - Experience working with NGOs, humanitarian organizations, development programmes, or community‑based organizations.\n\n📍 Location: Addis Ababa\n📅 Deadline: Dec 24, 2026\n📊 Vacancy Count: 1\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: ethiofriendsfoundation@gmail.com",
       "posted": "2026-12-17T15:59:40.457446Z"
-    },
-    {
-      "id": "f84ab4593e4b08b9c9808eda31994bfe4ca4aef71da4d78660094cef4dc32f78",
-      "company": "Transsion Manufacturing PLC",
-      "about": "A manufacturing subsidiary of Transsion Holdings, producing mobile phones and consumer technology products in Ethiopia.",
-      "positions": [
-        "Graphic Designer – Brand & Marketing Communications"
-      ],
-      "category": [
-        "Private Sector"
-      ],
-      "deadline": "Dec 31, 2026",
-      "link": "",
-      "contact": "transsionmanufacturing@gmail.com",
-      "application_method": "Send your CV/application via email",
-      "apply_type": "email",
-      "apply_value": "transsionmanufacturing@gmail.com",
-      "apply_href": "mailto:transsionmanufacturing@gmail.com",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/f84ab4593e4b08b9c9808eda31994bfe4ca4aef71da4d78660094cef4dc32f78.jpg",
-      "text": "🏷️ Private Sector | Technology & IT\n\n🏢 Company: Transsion Manufacturing PLC\n🏬 About: A manufacturing subsidiary of Transsion Holdings, producing mobile phones and consumer technology products in Ethiopia.\n\n💼 Positions:\n1. Graphic Designer – Brand & Marketing Communications\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree or diploma in Graphic Design, Visual Communication, Multimedia Design, or related field\n   - Minimum 2–3 years professional graphic design experience, preferably in FMCG, telecommunications, electronics, or consumer technology brands\n   - Proven experience designing BTL materials, retail branding, and marketing communication assets\n   - Strong portfolio showcasing creativity, design quality, and execution of branding projects\n   - Experience with brand guidelines and adapting global creative assets to local markets (advantageous)\n   - Proficiency in relevant design software and technical competencies\n\n📊 Vacancy Count: 2\n📅 Deadline: Dec 31, 2026\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: transsionmanufacturing@gmail.com",
-      "posted": "2026-12-17T15:59:23.860758Z"
     }
   ]
 }
