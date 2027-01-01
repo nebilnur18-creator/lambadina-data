@@ -1,6 +1,29 @@
 {
-  "updated": "2027-01-01T11:39:41.354427Z",
+  "updated": "2027-01-01T11:40:20.630624Z",
   "jobs": [
+    {
+      "id": "328ab924acbb769112724c49f185dd4601c908ab3fb2861717a7920729324a34",
+      "company": "Ethio-Empretecos SACCO",
+      "about": "A savings and credit cooperative in Ethiopia offering financial services to its members.",
+      "positions": [
+        "Operations Manager"
+      ],
+      "category": [
+        "Banking & Finance",
+        "Technology & IT"
+      ],
+      "deadline": "Jan 11, 2027",
+      "link": "",
+      "contact": "ethioempretecossacco@gmail.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "ethioempretecossacco@gmail.com",
+      "apply_href": "mailto:ethioempretecossacco@gmail.com",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/328ab924acbb769112724c49f185dd4601c908ab3fb2861717a7920729324a34.jpg",
+      "text": "🏷️ Banking & Finance | Private Sector\n\n🏢 Company: Ethio-Empretecos SACCO\n🏬 About: A savings and credit cooperative in Ethiopia offering financial services to its members.\n\n💼 Positions:\n1. Operations Manager\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree in Accounting, Finance, Banking, Economics, Management, Business Administration, or a closely related field from a recognized institution.\n   - Master’s degree in Finance, Accounting, Business Administration, Economics, Management, or a related discipline is a strong advantage.\n   - Professional training or certification in financial management, cooperative management, credit administration, risk management, or digital financial services is desirable.\n   - Minimum of ten (10) years of relevant professional experience in financial services, banking, micro‑finance, cooperative management, financial operations, or related fields.\n   - At least three (3) years of experience in a senior managerial or executive role.\n\n📊 Vacancy Count: 1\n💼 Employment Type: Executive\n📅 Deadline: Jan 11, 2027\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: ethioempretecossacco@gmail.com",
+      "posted": "2027-01-01T11:40:16.777134Z"
+    },
     {
       "id": "d75926d71075514d2f8bc373e16bd389e479ff7988b32b48ee2db303bdf6601d",
       "company": "Ethio-Asian Industries S.C.",
@@ -7963,28 +7986,6 @@
       "image": null,
       "text": "🏷️ Private Sector\n\n🏢 Company: Amazing Promotion and Events\n🏬 About: A private company specializing in promotion and event management services.\n\n💼 Positions:\n1. Marketing and Sales Specialist\n   🎓 Requirements:\n   - Bachelor’s degree in Marketing or Sales.\n   - Minimum of one year relevant work experience.\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: hiwot3442@gmail.com",
       "posted": "2026-12-11T14:49:05.816684Z"
-    },
-    {
-      "id": "6459fba877148b9b84eedcf5b409825fc5287af92857d428aed1366c476f14dc",
-      "company": "EthioChicken",
-      "about": "EthioChicken is a poultry production and distribution company operating in Ethiopia.",
-      "positions": [
-        "Accountant (Account Receivable)"
-      ],
-      "category": [
-        "Private Sector"
-      ],
-      "deadline": "December 16th, 2026",
-      "link": "",
-      "contact": "careers@ethiochicken.com",
-      "application_method": "Send your CV/application via email",
-      "apply_type": "email",
-      "apply_value": "careers@ethiochicken.com",
-      "apply_href": "mailto:careers@ethiochicken.com",
-      "source_url": "https://elelanajobs.com/2026/12/10/ethiochicken/",
-      "image": null,
-      "text": "🏷️ Private Sector\n\n🏢 Company: EthioChicken\n🏬 About: EthioChicken is a poultry production and distribution company operating in Ethiopia.\n\n💼 Positions:\n1. Accountant (Account Receivable)\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Bachelor’s degree in Accounting and Finance.\n   - Minimum 1 year of experience in finance, accounts receivable, or related field.\n   - Experience in accounts receivable, sales order processing, and reconciliation (preferred).\n   - Proficiency in Microsoft Dynamics 365 ERP system (preferred).\n   - Competency in Microsoft Excel.\n   - Strong attention to detail and problem‑solving skills.\n   - Strong interpersonal skills for collaboration with internal teams and external customers.\n   - Ability to coordinate multiple tasks and work under pressure.\n   - Excellent communication, analytical, and reporting abilities.\n\n📍 Location: Addis Ababa\n📝 Description: Responsible for customer collections, posting receipts, sales order processing, invoicing, and related duties using the ERP system, ensuring accurate allocation, compliance, and timely issue resolution.\n📅 Deadline: December 16th, 2026\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: careers@ethiochicken.com",
-      "posted": "2026-12-11T14:48:34.255195Z"
     }
   ]
 }
