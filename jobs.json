@@ -1,6 +1,29 @@
 {
-  "updated": "2027-01-01T12:54:50.862519Z",
+  "updated": "2027-01-01T12:55:43.916702Z",
   "jobs": [
+    {
+      "id": "bba7fe2a56490418b6814270bd785f3176b28585162b78d8a4d92aef4cca139f",
+      "company": "Digaf & Micro-Credit Provider SC",
+      "about": "A microfinance institution providing credit services across Ethiopia.",
+      "positions": [
+        "Branch Manager"
+      ],
+      "category": [
+        "Banking & Finance",
+        "Executive"
+      ],
+      "deadline": "January 6th, 2027",
+      "link": "https://hrm.digafmfi.et/careers/digaf/jobs/33",
+      "contact": "",
+      "application_method": "Apply using the link below",
+      "apply_type": "link",
+      "apply_value": "https://hrm.digafmfi.et/careers/digaf/jobs/33",
+      "apply_href": "https://hrm.digafmfi.et/careers/digaf/jobs/33",
+      "source_url": "https://elelanajobs.com/2026/12/30/digaf-micro-credit-provider-sc-7/",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/bba7fe2a56490418b6814270bd785f3176b28585162b78d8a4d92aef4cca139f.jpg",
+      "text": "🏷️ Banking & Finance | Private Sector\n\n🏢 Company: Digaf & Micro-Credit Provider SC\n🏬 About: A microfinance institution providing credit services across Ethiopia.\n\n💼 Positions:\n1. Branch Manager\n   📍 Location: Mojo, Harar, Jijiga, Fiche, Batu, Shashemene, Arba Minch, Injibara, Shola/Megenagna, Addis Ababa, Sululta, Burayu, Bale, Robe, Bonga, Gambella, Assosa, Mekelle\n   🎓 Requirements:\n   - Minimum 3‑5 years experience in micro‑finance institutions or banks\n   - At least 1 year of managerial experience\n   - Skills in Customer Relationship Management, Leadership, Financial Management\n   - Proficiency with Microsoft Office (Word, Excel, Access, Publisher, Outlook, PowerPoint)\n\n📅 Deadline: January 6th, 2027\n\n📝 Application Method: Apply using the link below\n🔗 Link: https://hrm.digafmfi.et/careers/digaf/jobs/33",
+      "posted": "2027-01-01T12:55:38.721586Z"
+    },
     {
       "id": "87cd79a6a5bb8ff3bfb7eb330f576ddcab6b6abb6b46e536911d563dea29f764",
       "company": "FRI-EL Ethiopia Farming and Processing PLC",
@@ -8242,29 +8265,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/c0e670126fe77a71d0917fd071143f4bafa3c9deb40ca1d14fce46a45c79389d.jpg",
       "text": "🏷️ Executive | Private Sector\n\n🏢 Company: Addis Ababa University General Trading One Member Plc\n🏬 About: A trading subsidiary of Addis Ababa University operating as a private limited company.\n\n💼 Positions:\n1. Consultant\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - At least 10 years of experience in a senior leadership or management role in a company\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 24, 2026\n\n📝 Application Method: Apply using the link below\n🔗 Link: https://jobs.minayegroup.com/jobs/detail/project-manager-595",
       "posted": "2026-12-18T04:47:10.037668Z"
-    },
-    {
-      "id": "a47538ee877838e89281873b7d14d3f6be1078f9caa2dd90fd91b2ffa302078b",
-      "company": "DABASE BUSINESS GROUP PLC",
-      "about": "A private company operating in the business and finance sector in Ethiopia.",
-      "positions": [
-        "Junior Accountant"
-      ],
-      "category": [
-        "Government",
-        "Banking & Finance"
-      ],
-      "deadline": "Jan 17, 2027",
-      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_590035",
-      "contact": "",
-      "application_method": "Open the vacancy on the job site",
-      "apply_type": "bot_link",
-      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_590035",
-      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_590035",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/a47538ee877838e89281873b7d14d3f6be1078f9caa2dd90fd91b2ffa302078b.jpg",
-      "text": "🏷️ Banking & Finance | Private Sector\n\n🏢 Company: DABASE BUSINESS GROUP PLC\n🏬 About: A private company operating in the business and finance sector in Ethiopia.\n\n💼 Positions:\n1. Junior Accountant\n   📍 Location: Nazareth (Adama)\n   🎓 Requirements:\n   - BA Degree in Accounting from a government university, minimum GPA 3.6\n   - Fluent in Amharic and English (spoken and written); Afaan Oromo is an advantage\n   - Strong communication skills to explain financial information to colleagues, banks, and auditors\n   - Analytical skills with strong numerical ability, attention to detail, and error correction\n   - Proficient in MS Excel and Word; knowledge of accounting software such as Peachtree is an advantage\n\n📊 Vacancy Count: 1\n📅 Deadline: Jan 17, 2027\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_590035",
-      "posted": "2026-12-18T04:46:53.591886Z"
     }
   ]
 }
