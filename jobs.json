@@ -1,6 +1,31 @@
 {
-  "updated": "2027-01-01T12:32:53.090839Z",
+  "updated": "2027-01-01T12:34:08.834101Z",
   "jobs": [
+    {
+      "id": "1a51bb29860c6b41de1d659d08c218ea5cf0ddfc121923ecfa39b29103ed4b13",
+      "company": "The Children’s Investment Fund Foundation (CIFF)",
+      "about": "A global charitable foundation focused on improving the lives of children in developing countries through strategic investments.",
+      "positions": [
+        "Senior Manager, Child Protection & Ending Violence Against Children (2 Year FTC)",
+        "Director, Property Development & Operations",
+        "Senior Manager, Construction, Engineering & Technical Delivery, Africa"
+      ],
+      "category": [
+        "NGO / International",
+        "Construction & Engineering"
+      ],
+      "deadline": "",
+      "link": "https://apply.workable.com/ciff/j/41A27CC0DD/apply/",
+      "contact": "",
+      "application_method": "Apply using the link below",
+      "apply_type": "link",
+      "apply_value": "https://apply.workable.com/ciff/j/41A27CC0DD/apply/",
+      "apply_href": "https://apply.workable.com/ciff/j/41A27CC0DD/apply/",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/1a51bb29860c6b41de1d659d08c218ea5cf0ddfc121923ecfa39b29103ed4b13.jpg",
+      "text": "🏷️ NGO / International\n\n🏢 Company: The Children’s Investment Fund Foundation (CIFF)\n🏬 About: A global charitable foundation focused on improving the lives of children in developing countries through strategic investments.\n\n💼 Positions:\n1. Senior Manager, Child Protection & Ending Violence Against Children (2 Year FTC)\n\n2. Director, Property Development & Operations\n\n3. Senior Manager, Construction, Engineering & Technical Delivery, Africa\n\n📝 Application Method: Apply using the link below\n🔗 Link: https://apply.workable.com/ciff/j/41A27CC0DD/apply/",
+      "posted": "2027-01-01T12:34:03.665746Z"
+    },
     {
       "id": "0301647fda0e5d8f2f171dab6155fdb4e67386df5cfb4af3b97f8e3a0e16c9dd",
       "company": "Norwegian Refugee Council",
@@ -8227,29 +8252,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/1e6ba87a47d1e8e6064e69cf18ca0ce3032ac4422513b9d407e1db6d82ef2db1.jpg",
       "text": "🏷️ Private Sector\n\n🏢 Company: Alvima Foods Complex PLC\n🏬 About: A private company operating in the food manufacturing sector in Ethiopia.\n\n💼 Positions:\n1. Sales Representative\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - BA degree in Marketing and Sales, Marketing Management, Accounting, or a related field.\n   - Minimum 2 years of experience, preferably in a food manufacturing or water bottling industry.\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 22, 2026\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_589931",
       "posted": "2026-12-18T04:41:51.596660Z"
-    },
-    {
-      "id": "88d89eb06b51f71db494b4a30d24a6acc8ad54e0969fc4abe91f7dcc63a5295a",
-      "company": "Médecins Sans Frontières - Holland",
-      "about": "An international humanitarian organization delivering medical assistance to populations in crisis worldwide.",
-      "positions": [
-        "Recruiter"
-      ],
-      "category": [
-        "NGO / International",
-        "Technology & IT"
-      ],
-      "deadline": "Dec 25, 2026",
-      "link": "https://ethiojobs.net/job/b4UNJbNm3X-recruiter",
-      "contact": "",
-      "application_method": "Apply on EthioJobs",
-      "apply_type": "link",
-      "apply_value": "https://ethiojobs.net/job/b4UNJbNm3X-recruiter",
-      "apply_href": "https://ethiojobs.net/job/b4UNJbNm3X-recruiter",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/88d89eb06b51f71db494b4a30d24a6acc8ad54e0969fc4abe91f7dcc63a5295a.jpg",
-      "text": "🏷️ NGO / International\n\n🏢 Company: Médecins Sans Frontières - Holland\n🏬 About: An international humanitarian organization delivering medical assistance to populations in crisis worldwide.\n\n💼 Positions:\n1. Recruiter\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Degree in Management, Business Administration, Human Resource Management or related field; Master’s degree is a plus\n   - Minimum three years of experience in selection and recruitment, preferably in high‑volume, fast‑paced environments\n   - Ability to work under pressure with multiple competing deadlines and in teams\n   - Proficiency in Microsoft Office and recruitment software (ATS preferred)\n   - Experience in the humanitarian sector is desirable\n   - Fluency in English and Amharic\n   - Commitment to MSF’s principles and cross‑cultural competence\n\n📊 Vacancy Count: 1\n📅 Deadline: Dec 25, 2026\n\n📝 Application Method: Apply on EthioJobs\n🔗 Link: https://ethiojobs.net/job/b4UNJbNm3X-recruiter",
-      "posted": "2026-12-18T04:41:35.014759Z"
     }
   ]
 }
