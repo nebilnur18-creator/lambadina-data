@@ -1,6 +1,29 @@
 {
-  "updated": "2027-01-01T11:36:09.495007Z",
+  "updated": "2027-01-01T11:36:39.258388Z",
   "jobs": [
+    {
+      "id": "890c6628f36616cb31d055da0b90190a7558e6209dfd0b3a5f5aa234131576d4",
+      "company": "Dox Consultants One Member PLC",
+      "about": "A consulting firm operating in Ethiopia, providing professional services.",
+      "positions": [
+        "IELTS Instructor"
+      ],
+      "category": [
+        "Fresh Graduate",
+        "Education"
+      ],
+      "deadline": "Jan 31, 2027",
+      "link": "",
+      "contact": "careers@doxconsultancy.com",
+      "application_method": "Send your CV/application via email",
+      "apply_type": "email",
+      "apply_value": "careers@doxconsultancy.com",
+      "apply_href": "mailto:careers@doxconsultancy.com",
+      "source_url": "",
+      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/890c6628f36616cb31d055da0b90190a7558e6209dfd0b3a5f5aa234131576d4.jpg",
+      "text": "🏷️ Fresh Graduate | Education\n\n🏢 Company: Dox Consultants One Member PLC\n🏬 About: A consulting firm operating in Ethiopia, providing professional services.\n\n💼 Positions:\n1. IELTS Instructor\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Recent graduate (within the last year) with a university transcript\n   - IELTS overall band score of 7.5 or higher, no individual skill below 6.5\n   - Fluent English speaker with strong written and verbal communication skills\n   - Comfortable lecturing and managing a classroom of students\n   - Patient, supportive, and dedicated to mentoring students\n   - Strong academic standing\n   - Active reader with excellent comprehension, vocabulary, and critical thinking skills\n\n📍 Location: Addis Ababa\n📅 Deadline: Jan 31, 2027\n\n📝 Application Method: Send your CV/application via email\n📞 Contact: careers@doxconsultancy.com",
+      "posted": "2027-01-01T11:36:35.424580Z"
+    },
     {
       "id": "c2f51840fc50fddde48032790e4500986c8a2b83abbb7030b57ee90ecad997bd",
       "company": "Earth Core Trading PLC",
@@ -7962,28 +7985,6 @@
       "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/adbc5380fa8155d08a9ea467b19ac0a37594932a09702cb7972514c0dd8af2a2.jpg",
       "text": "🏷️ Government\n\n🏢 Company: Engineering Corporation of Oromia\n🏬 About: A regional engineering corporation in Oromia, Ethiopia, delivering construction and infrastructure services.\n\n💼 Positions:\n1. Quality Engineer\n2. Office Engineer\n3. Material Engineer\n4. Project Manager\n5. Senior Structural Engineer\n\n📝 Description: Engineering Corporation of Oromia invites qualified professionals for various engineering positions.\n\n📅 Deadline: December 14, 2026\n\n📝 Application Method: Apply via source job page\n🔗 Link: https://ethiojobshub.com/engineering-corporation-of-oromia-vacancy-6/",
       "posted": "2026-12-11T14:23:13.463930Z"
-    },
-    {
-      "id": "f331784687ae2fa0367f7ad58296edeec8a1ac6d6f6eb05aa7c23efeb88ee97e",
-      "company": "AWASH YANGO",
-      "about": "A private company operating in the consulting and training sector in Ethiopia.",
-      "positions": [
-        "Remote Call Operator"
-      ],
-      "category": [
-        "NGO / International"
-      ],
-      "deadline": "Jan 11, 2027",
-      "link": "https://t.me/ethiojobs_netbot?startapp=job_id_589389",
-      "contact": "",
-      "application_method": "Open the vacancy on the job site",
-      "apply_type": "bot_link",
-      "apply_value": "https://t.me/ethiojobs_netbot?startapp=job_id_589389",
-      "apply_href": "https://t.me/ethiojobs_netbot?startapp=job_id_589389",
-      "source_url": "",
-      "image": "https://raw.githubusercontent.com/nebilnur18-creator/lambadina-data/main/logos/f331784687ae2fa0367f7ad58296edeec8a1ac6d6f6eb05aa7c23efeb88ee97e.jpg",
-      "text": "🏷️ Private Sector\n\n🏢 Company: AWASH YANGO\n🏬 About: A private company operating in the consulting and training sector in Ethiopia.\n\n💼 Positions:\n1. Remote Call Operator\n   📍 Location: Addis Ababa\n   🎓 Requirements:\n   - Good communication and interpersonal skills\n   - Strong organizational and coordination abilities\n   - Honesty, commitment, and professional work ethics\n   - Relevant qualifications and experience are an advantage\n   - Ability to work under pressure and meet targets\n\n📊 Vacancy Count: 1\n📅 Deadline: Jan 11, 2027\n\n📝 Application Method: Open the vacancy on the job site\n🔗 Link: https://t.me/ethiojobs_netbot?startapp=job_id_589389",
-      "posted": "2026-12-11T14:22:51.857516Z"
     }
   ]
 }
